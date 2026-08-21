@@ -10,6 +10,30 @@
 // cannot do: listen(), static uploads (S3/R2 used instead), Swagger
 // (production-only here), and PM2 shutdown hooks.
 
+const Module = require('module');
+const path = require('path');
+
+// @paralleldrive/cuid2 and file-type are ESM-only, but the compiled app
+// (dist/) is CommonJS and Vercel's runtime rejects require() of ESM.
+// Redirect both specifiers to committed CJS builds (esbuild --format=cjs)
+// under vendor/. The static requires below are what makes Vercel's file
+// tracer include the vendor files in the lambda bundle.
+require('../vendor/cuid2/index.cjs');
+require('../vendor/file-type/index.cjs');
+
+const esmRedirects = {
+  '@paralleldrive/cuid2': path.join(__dirname, '..', 'vendor', 'cuid2', 'index.cjs'),
+  'file-type': path.join(__dirname, '..', 'vendor', 'file-type', 'index.cjs'),
+};
+const resolveFilename = Module._resolveFilename;
+Module._resolveFilename = function (request, ...args) {
+  const redirect = esmRedirects[request];
+  if (redirect) {
+    return redirect;
+  }
+  return resolveFilename.call(this, request, ...args);
+};
+
 const { NestFactory } = require('@nestjs/core');
 const { ExpressAdapter } = require('@nestjs/platform-express');
 const { ValidationPipe } = require('@nestjs/common');
