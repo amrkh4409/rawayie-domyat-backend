@@ -52,6 +52,11 @@ describe('JwtAuthGuard global registration', () => {
             'jwt.accessSecret': 'test-access-secret',
             'jwt.refreshSecret': 'test-refresh-secret',
             argon2: { memoryCost: 1, timeCost: 1, parallelism: 1 },
+            // AuthModule pulls in MailModule, whose factory eagerly
+            // constructs `new Resend(apiKey)` — without a non-empty value
+            // the Resend constructor throws at module compile time. No
+            // email flow runs in this spec, so a dummy key is enough.
+            'mail.resendApiKey': 'test-resend-key',
           };
           return values[key];
         }),
