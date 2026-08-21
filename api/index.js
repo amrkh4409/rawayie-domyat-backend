@@ -13,17 +13,19 @@
 const Module = require('module');
 const path = require('path');
 
-// @paralleldrive/cuid2 and file-type are ESM-only, but the compiled app
-// (dist/) is CommonJS and Vercel's runtime rejects require() of ESM.
-// Redirect both specifiers to committed CJS builds (esbuild --format=cjs)
-// under vendor/. The static requires below are what makes Vercel's file
-// tracer include the vendor files in the lambda bundle.
+// @paralleldrive/cuid2, file-type and htmlparser2 are ESM-only, but the
+// compiled app (dist/) is CommonJS and Vercel's runtime rejects require()
+// of ESM. Redirect all three specifiers to committed CJS builds
+// (esbuild --format=cjs) under vendor/. The static requires below are what
+// makes Vercel's file tracer include the vendor files in the lambda bundle.
 require('../vendor/cuid2/index.cjs');
 require('../vendor/file-type/index.cjs');
+require('../vendor/htmlparser2/index.cjs');
 
 const esmRedirects = {
   '@paralleldrive/cuid2': path.join(__dirname, '..', 'vendor', 'cuid2', 'index.cjs'),
   'file-type': path.join(__dirname, '..', 'vendor', 'file-type', 'index.cjs'),
+  htmlparser2: path.join(__dirname, '..', 'vendor', 'htmlparser2', 'index.cjs'),
 };
 const resolveFilename = Module._resolveFilename;
 Module._resolveFilename = function (request, ...args) {
