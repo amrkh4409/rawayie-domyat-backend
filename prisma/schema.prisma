@@ -1,0 +1,340 @@
+// Rawayie Domyat — Prisma Schema (Prisma ORM 7)
+// Provider: PostgreSQL hosted on Supabase
+//
+// Prisma 7 change: the datasource block below no longer holds the
+// connection URL — that now lives in `prisma.config.ts` (CLI/migrations)
+// and is passed explicitly via a driver adapter when the app instantiates
+// PrismaClient (runtime). See prisma.config.ts and lib/prisma.ts, and
+// SUPABASE_SETUP.md for the full explanation.
+//
+// Connection strategy (Supabase-specific), same two URLs as before, just
+// wired in differently under Prisma 7:
+// - DATABASE_URL -> POOLED connection (port 6543, Supavisor/PgBouncer,
+//                   "Transaction" mode, `?pgbouncer=true`). Passed to the
+//                   @prisma/adapter-pg driver adapter at runtime.
+// - DIRECT_URL    -> DIRECT connection (port 5432, no pooler). Used by
+//                   `prisma.config.ts` for `prisma migrate` / `prisma db push`.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+  moduleFormat = "cjs"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+// Enums
+// ─────────────────────────────────────────────────────────────────────────
+
+enum Role {
+  USER
+  AUTHOR
+  EDITOR
+  ADMIN
+  SUPER_ADMIN
+}
+
+enum Locale {
+  AR
+  EN
+}
+
+enum ArticleStatus {
+  DRAFT
+  PENDING_REVIEW
+  PUBLISHED
+  SCHEDULED
+  ARCHIVED
+  REJECTED
+}
+
+enum CommentStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  SPAM
+}
+
+enum NotificationType {
+  COMMENT_REPLY
+  ARTICLE_PUBLISHED
+  COMMENT_MODERATED
+  ARTICLE_APPROVED
+  SYSTEM
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+// Auth / Users
+// ─────────────────────────────────────────────────────────────────────────
+// Note: this app manages its own User table and JWT auth (per the backend
+// plan) rather than using Supabase Auth. Supabase here is used purely as a
+// managed Postgres instance. If you later want Supabase Auth or RLS-gated
+// direct client access, see SUPABASE_SETUP.md for what that would require.
+
+model User {
+  id              String    @id @default(cuid())
+  email           String    @unique
+  passwordHash    String    @map("password_hash")
+  name            String
+  avatarUrl       String?   @map("avatar_url")
+  bio             String?
+  role            Role      @default(USER)
+  isActive        Boolean   @default(true) @map("is_active")
+  isBanned        Boolean   @default(false) @map("is_banned")
+  emailVerifiedAt DateTime? @map("email_verified_at")
+  createdAt       DateTime  @default(now()) @map("created_at")
+  updatedAt       DateTime  @updatedAt @map("updated_at")
+  deletedAt       DateTime? @map("deleted_at")
+
+  articles          Article[]      @relation("ArticleAuthor")
+  comments          Comment[]      @relation("CommentAuthor")
+  moderatedComments Comment[]      @relation("CommentModerator")
+  bookmarks         Bookmark[]
+  notifications     Notification[]
+  refreshTokens     RefreshToken[]
+  auditLogs         AuditLog[]     @relation("AuditActor")
+  media             Media[]
+
+  @@map("users")
+}
+
+model RefreshToken {
+  id        String    @id @default(cuid())
+  userId    String    @map("user_id")
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String    @unique @map("token_hash")
+  userAgent String?   @map("user_agent")
+  ip        String?
+  expiresAt DateTime  @map("expires_at")
+  usedAt    DateTime? @map("used_at")
+  revokedAt DateTime? @map("revoked_at")
+
+  // Logical pointer to the token this one was rotated into. Kept as a plain
+  // id (no FK) to avoid self-relation cascade complexity — the auth service
+  // reads/writes this directly for reuse-detection.
+  replacedByTokenId String? @map("replaced_by_token_id")
+
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([userId])
+  @@map("refresh_tokens")
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+// Taxonomy (translatable)
+// ─────────────────────────────────────────────────────────────────────────
+
+model Category {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  parentId  String?  @map("parent_id")
+  parent    Category?  @relation("CategoryHierarchy", fields: [parentId], references: [id], onDelete: SetNull)
+  children  Category[] @relation("CategoryHierarchy")
+  order     Int      @default(0)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  translations CategoryTranslation[]
+  articles     Article[]
+
+  @@index([parentId])
+  @@map("categories")
+}
+
+model CategoryTranslation {
+  id          String   @id @default(cuid())
+  categoryId  String   @map("category_id")
+  category    Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  locale      Locale
+  name        String
+  description String?
+
+  @@unique([categoryId, locale])
+  @@map("category_translations")
+}
+
+model Tag {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  createdAt DateTime @default(now()) @map("created_at")
+
+  translations TagTranslation[]
+  articles     ArticleTag[]
+
+  @@map("tags")
+}
+
+model TagTranslation {
+  id     String @id @default(cuid())
+  tagId  String @map("tag_id")
+  tag    Tag    @relation(fields: [tagId], references: [id], onDelete: Cascade)
+  locale Locale
+  name   String
+
+  @@unique([tagId, locale])
+  @@map("tag_translations")
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+// Articles (translatable)
+// ─────────────────────────────────────────────────────────────────────────
+
+model Article {
+  id           String        @id @default(cuid())
+  slug         String        @unique
+  coverImageId String?       @map("cover_image_id")
+  coverImage   Media?        @relation("ArticleCoverImage", fields: [coverImageId], references: [id], onDelete: SetNull)
+  authorId     String        @map("author_id")
+  author       User          @relation("ArticleAuthor", fields: [authorId], references: [id], onDelete: Restrict)
+  categoryId   String?       @map("category_id")
+  category     Category?     @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  status       ArticleStatus @default(DRAFT)
+  publishedAt  DateTime?     @map("published_at")
+  scheduledAt  DateTime?     @map("scheduled_at")
+  viewCount    Int           @default(0) @map("view_count")
+  isFeatured   Boolean       @default(false) @map("is_featured")
+  createdAt    DateTime      @default(now()) @map("created_at")
+  updatedAt    DateTime      @updatedAt @map("updated_at")
+  deletedAt    DateTime?     @map("deleted_at")
+
+  translations ArticleTranslation[]
+  tags         ArticleTag[]
+  comments     Comment[]
+  bookmarks    Bookmark[]
+
+  @@index([status])
+  @@index([status, publishedAt])
+  @@index([categoryId])
+  @@index([authorId])
+  @@map("articles")
+}
+
+model ArticleTranslation {
+  id                 String  @id @default(cuid())
+  articleId          String  @map("article_id")
+  article            Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  locale             Locale
+  title              String
+  excerpt            String?
+  content            String
+  readingTimeMinutes Int?    @map("reading_time_minutes")
+
+  // A generated tsvector + GIN index per locale gives real full-text search.
+  // Prisma's schema language can't express a generated tsvector column, so
+  // this is added via a raw SQL migration after `prisma migrate dev` —
+  // see SUPABASE_SETUP.md §"Full-text search" for the exact statement.
+
+  @@unique([articleId, locale])
+  @@map("article_translations")
+}
+
+model ArticleTag {
+  articleId String  @map("article_id")
+  article   Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  tagId     String  @map("tag_id")
+  tag       Tag     @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([articleId, tagId])
+  @@map("article_tags")
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+// Comments
+// ─────────────────────────────────────────────────────────────────────────
+
+model Comment {
+  id        String        @id @default(cuid())
+  content   String
+  authorId  String        @map("author_id")
+  author    User          @relation("CommentAuthor", fields: [authorId], references: [id], onDelete: Cascade)
+  articleId String        @map("article_id")
+  article   Article       @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  parentId  String?       @map("parent_id")
+  parent    Comment?      @relation("CommentReplies", fields: [parentId], references: [id], onDelete: Cascade)
+  replies   Comment[]     @relation("CommentReplies")
+
+  status        CommentStatus @default(PENDING)
+  moderatedById String?       @map("moderated_by_id")
+  moderatedBy   User?         @relation("CommentModerator", fields: [moderatedById], references: [id], onDelete: SetNull)
+  moderatedAt   DateTime?     @map("moderated_at")
+
+  createdAt DateTime  @default(now()) @map("created_at")
+  updatedAt DateTime  @updatedAt @map("updated_at")
+  deletedAt DateTime? @map("deleted_at")
+
+  @@index([articleId, status])
+  @@index([parentId])
+  @@index([authorId])
+  @@map("comments")
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+// Media
+// ─────────────────────────────────────────────────────────────────────────
+
+model Media {
+  id           String   @id @default(cuid())
+  url          String
+  storageKey   String   @map("storage_key")
+  mimeType     String   @map("mime_type")
+  size         Int
+  width        Int?
+  height       Int?
+  alt          String?
+  uploadedById String   @map("uploaded_by_id")
+  uploadedBy   User     @relation(fields: [uploadedById], references: [id], onDelete: Cascade)
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  articleCovers Article[] @relation("ArticleCoverImage")
+
+  @@index([uploadedById])
+  @@map("media")
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+// Bookmarks / Notifications / Audit
+// ─────────────────────────────────────────────────────────────────────────
+
+model Bookmark {
+  id        String   @id @default(cuid())
+  userId    String   @map("user_id")
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  articleId String   @map("article_id")
+  article   Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@unique([userId, articleId])
+  @@map("bookmarks")
+}
+
+model Notification {
+  id        String           @id @default(cuid())
+  userId    String           @map("user_id")
+  user      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type      NotificationType
+  payload   Json
+  isRead    Boolean          @default(false) @map("is_read")
+  createdAt DateTime         @default(now()) @map("created_at")
+
+  @@index([userId, isRead])
+  @@map("notifications")
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  actorId    String?  @map("actor_id")
+  actor      User?    @relation("AuditActor", fields: [actorId], references: [id], onDelete: SetNull)
+  action     String
+  entityType String   @map("entity_type")
+  entityId   String   @map("entity_id")
+  metadata   Json?
+  ip         String?
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  @@index([entityType, entityId])
+  @@index([actorId])
+  @@map("audit_logs")
+}

@@ -1,0 +1,14 @@
+process.env.NODE_ENV = 'test';
+process.env.DATABASE_URL = 'postgresql://e2e:test@localhost:5432/e2e';
+process.env.DIRECT_URL = process.env.DATABASE_URL;
+process.env.JWT_ACCESS_SECRET = 'e2e-access-secret';
+process.env.JWT_REFRESH_SECRET = 'e2e-refresh-secret';
+process.env.JWT_EMAIL_VERIFY_SECRET = 'e2e-email-verify-secret';
+process.env.JWT_PASSWORD_RESET_SECRET = 'e2e-password-reset-secret';
+process.env.CORS_ORIGIN = 'http://localhost:3000';
+process.env.ARGON2_MEMORY_COST = '1024';
+process.env.ARGON2_TIME_COST = '1';
+process.env.ARGON2_PARALLELISM = '1';
+process.env.STORAGE_PROVIDER = 'local';
+process.env.STORAGE_LOCAL_DIR = 'uploads';
+process.env.STORAGE_PUBLIC_BASE_URL = 'http://127.0.0.1:3000/uploads';
