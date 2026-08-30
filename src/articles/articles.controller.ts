@@ -181,6 +181,26 @@ export class ArticlesController {
     return this.articlesService.findMine(user, query, locale);
   }
 
+  @ApiBearerAuth()
+  @ApiCookieAuth(ACCESS_COOKIE_SECURITY)
+  @ApiOperation({
+    summary:
+      "Every author's articles across all statuses (EDITOR+) — closes the §39.1 admin-listing gap",
+  })
+  @ApiOkResponse({ description: 'Paginated article list (all authors, all statuses)' })
+  @ApiUnauthorizedResponse({ description: 'Missing/invalid access token' })
+  @ApiForbiddenResponse({ description: 'Requires EDITOR or above' })
+  @ApiQueryArticleDto()
+  @UseGuards(RolesGuard)
+  @MinRole(Role.EDITOR)
+  @Get('admin')
+  adminList(
+    @Query() query: QueryArticleDto,
+    @Locale() locale: ResolvedLocale,
+  ) {
+    return this.articlesService.findAllAdmin(query, locale);
+  }
+
   @ApiOperation({ summary: 'Get a published article by slug' })
   @ApiOkResponse({ description: 'Article detail' })
   @ApiQuery({

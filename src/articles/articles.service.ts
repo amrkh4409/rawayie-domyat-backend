@@ -263,6 +263,60 @@ export class ArticlesService {
   }
 
   /**
+   * GET /articles/admin — EDITOR+. Every author's articles across ALL statuses
+   * (DRAFT/PENDING_REVIEW/PUBLISHED/SCHEDULED/REJECTED/ARCHIVED), not just the
+   * caller's own. This is findMine() with the `authorId: user.sub` filter
+   * removed — closing the §39.1 admin-listing gap that forced the frontend to
+   * fall back on /articles/mine. Soft-deleted rows are still excluded. Same
+   * { data, meta } envelope; ?locale=all returns the full admin view.
+   */
+  async findAllAdmin(
+    query: QueryArticleDto,
+    locale: ResolvedLocale,
+  ): Promise<PaginatedArticles> {
+    const page = query.page ?? 1;
+    const limit = query.limit ?? 20;
+
+    const where: Prisma.ArticleWhereInput = {
+      deletedAt: null,
+    };
+    if (query.categoryId !== undefined) {
+      where.categoryId = query.categoryId;
+    }
+    if (query.tagId !== undefined) {
+      where.tags = { some: { tagId: query.tagId } };
+    }
+    // query.search intentionally not wired here for the same reason as
+    // findMine(): searchPublishedArticleIds() only matches PUBLISHED rows,
+    // which would contradict this endpoint's all-statuses contract.
+
+    const [rows, total] = await this.prisma.$transaction([
+      this.prisma.article.findMany({
+        where,
+        include: ARTICLE_LIST_INCLUDE,
+        orderBy: this.orderByFor(query.sort ?? 'newest'),
+        skip: (page - 1) * limit,
+        take: limit,
+      }),
+      this.prisma.article.count({ where }),
+    ]);
+
+    return {
+      data: rows.map((row) =>
+        locale === LOCALE_ALL
+          ? this.toAdminView(row)
+          : this.toFlatView(row, locale),
+      ),
+      meta: {
+        page,
+        limit,
+        total,
+        totalPages: Math.max(1, Math.ceil(total / limit)),
+      },
+    };
+  }
+
+  /**
    * GET /articles/:slug — public PUBLISHED detail, resolved to `locale`.
    * Same base filter as list(): only PUBLISHED, non-deleted rows are visible
    * here, so a draft or in-review article is a 404 even if its slug is known —
