@@ -629,6 +629,9 @@ export class InMemoryPrisma {
       .filter((t) => t.articleId === row.id)
       .map((t) => ({ ...t }));
     copy.author = this.users.get(row.authorId as string) ?? null;
+    copy.coverImage = row.coverImageId
+      ? (this.mediaRows.get(row.coverImageId as string) ?? null)
+      : null;
     return copy;
   }
 
@@ -715,6 +718,9 @@ export class InMemoryPrisma {
       }
       return this.insertArticleTag({ articleId: row.id, tagId });
     });
+    row.coverImage = row.coverImageId
+      ? this.mediaRows.get(row.coverImageId as string) ?? null
+      : null;
     this.articles.set(row.id as string, row);
     return project(row, args.select);
   }

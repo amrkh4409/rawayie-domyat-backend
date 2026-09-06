@@ -29,6 +29,9 @@
 //   7. viewCount — GET /articles/:slug increments the counter, and the read
 //      still 200s when the fire-and-forget increment write is simulated to
 //      fail (never 500s the article being read)
+//   8. cover — the PUBLIC feed + detail resolve `coverImageId` into a
+//      `{ id, url, alt }` object (and null when no cover is set); the admin
+//      view keeps `coverImageId` and adds `cover` (§39.15)
 //
 // Run: npm run test:e2e
 
@@ -63,6 +66,12 @@ function accessTokenFor(sub: string, email: string, role: Role): string {
   });
 }
 
+interface CoverBody {
+  id: string;
+  url: string;
+  alt: string | null;
+}
+
 interface ArticleAdminBody {
   id: string;
   slug: string;
@@ -70,6 +79,7 @@ interface ArticleAdminBody {
   authorId: string;
   categoryId: string | null;
   coverImageId: string | null;
+  cover: CoverBody | null;
   translations: Array<{
     locale: Locale;
     title: string;
@@ -90,6 +100,7 @@ interface FlatArticle {
   status: ArticleStatus;
   author: { id: string; name: string };
   categoryId: string | null;
+  cover: CoverBody | null;
   title: string | null;
   excerpt: string | null;
   publishedAt: string | null;
@@ -407,6 +418,84 @@ describe('M3 articles & editorial workflow (e2e)', () => {
         expect(item.status).not.toBe(ArticleStatus.DRAFT);
         expect(item.status).not.toBe(ArticleStatus.PENDING_REVIEW);
       }
+    });
+  });
+
+  describe('public cover image', () => {
+    it('resolves the cover media into ArticleFlatView and ArticleDetailView', async () => {
+      const coverMediaId = genId();
+      const coverUrl = 'https://cdn.example.com/covers/hero.webp';
+      prisma.seedMedia({
+        id: coverMediaId,
+        url: coverUrl,
+        storageKey: 'covers/hero.webp',
+        mimeType: 'image/webp',
+        alt: 'Damietta Corniche',
+        uploadedById: authorIdA,
+      });
+      prisma.seedArticle({
+        slug: 'cover-feature',
+        authorId: authorIdA,
+        status: ArticleStatus.PUBLISHED,
+        coverImageId: coverMediaId,
+        publishedAt: new Date('2026-08-06T10:00:00.000Z'),
+        translations: [
+          { locale: Locale.EN, title: 'Cover Feature', content: 'body' },
+        ],
+      });
+
+      const expectedCover: CoverBody = {
+        id: coverMediaId,
+        url: coverUrl,
+        alt: 'Damietta Corniche',
+      };
+
+      // The public feed carries the resolved cover on each flat item.
+      const feed = await request(server).get('/articles').expect(200);
+      const item = (feed.body as ArticleListBody).data.find(
+        (a) => a.slug === 'cover-feature',
+      );
+      expect(item).toBeDefined();
+      expect(item!.cover).toEqual(expectedCover);
+
+      // The public detail view carries it too — as `cover`, never a raw ID.
+      const detail = await request(server)
+        .get('/articles/cover-feature')
+        .expect(200);
+      expect(detail.body.cover).toEqual(expectedCover);
+      expect(detail.body.coverImageId).toBeUndefined();
+
+      // The admin view (locale=all) keeps coverImageId AND adds `cover`.
+      const admin = await request(server)
+        .get('/articles/cover-feature')
+        .query({ locale: 'all' })
+        .expect(200);
+      expect((admin.body as ArticleAdminBody).coverImageId).toBe(coverMediaId);
+      expect((admin.body as ArticleAdminBody).cover).toEqual(expectedCover);
+    });
+
+    it('returns cover: null for an article without a cover', async () => {
+      prisma.seedArticle({
+        slug: 'no-cover',
+        authorId: authorIdA,
+        status: ArticleStatus.PUBLISHED,
+        publishedAt: new Date('2026-08-07T10:00:00.000Z'),
+        translations: [
+          { locale: Locale.EN, title: 'Bare', content: 'no cover' },
+        ],
+      });
+
+      const feed = await request(server).get('/articles').expect(200);
+      const item = (feed.body as ArticleListBody).data.find(
+        (a) => a.slug === 'no-cover',
+      );
+      expect(item).toBeDefined();
+      expect(item!.cover).toBeNull();
+
+      const detail = await request(server)
+        .get('/articles/no-cover')
+        .expect(200);
+      expect(detail.body.cover).toBeNull();
     });
   });
 

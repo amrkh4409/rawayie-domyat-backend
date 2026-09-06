@@ -67,6 +67,15 @@ interface MediaListResponse {
   meta: { total: number; page: number };
 }
 
+interface FlatArticleItem {
+  slug: string;
+  cover: { id: string; url: string; alt: string | null } | null;
+}
+
+interface ArticleListBody {
+  data: FlatArticleItem[];
+}
+
 function accessTokenFor(sub: string, email: string, role: Role): string {
   return sign({ sub, email, role, tokenType: 'access' }, ACCESS_SECRET, {
     expiresIn: '15m',
@@ -433,7 +442,7 @@ describe('M4 media uploads (e2e)', () => {
 
   // ── Scenario 7: article with coverImageId → working URL ─────────────
   describe('article cover image URL', () => {
-    it('GET /articles/:slug returns the cover image URL for an article with a coverImageId', async () => {
+    it('GET /articles/:slug and GET /articles expose the resolved cover object', async () => {
       // Seed a media record directly
       const coverMediaId = genId();
       const coverKey = `cover-${coverMediaId}.png`;
@@ -443,6 +452,7 @@ describe('M4 media uploads (e2e)', () => {
         url: coverUrl,
         storageKey: coverKey,
         mimeType: 'image/webp',
+        alt: 'Sunset over the Nile',
         uploadedById: authorId,
       });
 
@@ -459,17 +469,37 @@ describe('M4 media uploads (e2e)', () => {
         ],
       });
 
-      // Fetch the article detail (locale=all returns admin view with coverImageId)
-      const res = await request(server)
+      const expectedCover = {
+        id: coverMediaId,
+        url: coverUrl,
+        alt: 'Sunset over the Nile',
+      };
+
+      // The public detail view (no locale → flattened ArticleDetailView)
+      // carries the resolved `cover` object, not the raw ID.
+      const detailRes = await request(server)
+        .get(`/articles/${slug}`)
+        .expect(200);
+      expect(detailRes.body.cover).toEqual(expectedCover);
+      expect(detailRes.body.coverImageId).toBeUndefined();
+
+      // The public feed carries the same object on every flat item.
+      const feedRes = await request(server).get('/articles').expect(200);
+      const feedItem = (feedRes.body as ArticleListBody).data.find(
+        (item) => item.slug === slug,
+      );
+      expect(feedItem).toBeDefined();
+      expect(feedItem!.cover).toEqual(expectedCover);
+
+      // The admin view (?locale=all) keeps coverImageId AND adds `cover`.
+      const adminRes = await request(server)
         .get(`/articles/${slug}`)
         .query({ locale: 'all' })
         .expect(200);
+      expect(adminRes.body.coverImageId).toBe(coverMediaId);
+      expect(adminRes.body.cover).toEqual(expectedCover);
 
-      // The article should have the coverImageId in its data
-      expect((res.body as { coverImageId: string }).coverImageId).toBe(
-        coverMediaId,
-      );
-      // The cover image should exist and have a valid URL
+      // The cover media record itself still resolves independently.
       const mediaRes = await request(server)
         .get(`/media/${coverMediaId}`)
         .expect(200);

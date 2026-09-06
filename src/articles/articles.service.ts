@@ -48,18 +48,23 @@ import { RejectArticleDto } from './dto/reject-article.dto';
 import { ALLOWED_TRANSITIONS } from './article-status.transitions';
 
 // Everything create/update must return to build the admin view: all
-// translations (for per-locale flattening + isComplete) and the tag ids.
+// translations (for per-locale flattening + isComplete), the tag ids, and the
+// resolved cover media fields (`cover` — §11.6).
 const ARTICLE_ADMIN_INCLUDE = {
   translations: true,
   tags: { select: { tagId: true } },
+  coverImage: { select: { id: true, url: true, alt: true } },
 } as const;
 
 // The full rows the public feed needs: every translation (flattening + admin
-// view), the author (flat view name), and the tag ids (admin view).
+// view), the author (flat view name), the tag ids (admin view), and the
+// resolved cover media fields so ArticleFlatView can expose `cover` without an
+// N+1 lookup (§39.15).
 const ARTICLE_LIST_INCLUDE = {
   translations: true,
   author: { select: { id: true, name: true } },
   tags: { select: { tagId: true } },
+  coverImage: { select: { id: true, url: true, alt: true } },
 } as const;
 
 type ArticleListRow = Prisma.ArticleGetPayload<{
@@ -85,12 +90,20 @@ export interface ArticleTranslationView {
   readingTimeMinutes: number | null;
 }
 
+/** Resolved cover media fields on the article views (§11.6 / §39.15). */
+export interface CoverImageView {
+  id: string;
+  url: string;
+  alt: string | null;
+}
+
 export interface ArticleFlatView {
   id: string;
   slug: string;
   status: ArticleStatus;
   author: { id: string; name: string };
   categoryId: string | null;
+  cover: CoverImageView | null;
   title: string | null;
   excerpt: string | null;
   publishedAt: Date | null;
@@ -106,6 +119,7 @@ export interface ArticleAdminView {
   authorId: string;
   categoryId: string | null;
   coverImageId: string | null;
+  cover: CoverImageView | null;
   translations: ArticleTranslationView[];
   tagIds: string[];
   isComplete: boolean;
@@ -632,6 +646,7 @@ export class ArticlesService {
       status: row.status,
       author: { id: row.author.id, name: row.author.name },
       categoryId: row.categoryId,
+      cover: this.toCoverView(row.coverImage),
       title: used?.title ?? null,
       excerpt: used?.excerpt ?? null,
       publishedAt: row.publishedAt,
@@ -709,6 +724,7 @@ export class ArticlesService {
       authorId: row.authorId,
       categoryId: row.categoryId,
       coverImageId: row.coverImageId,
+      cover: this.toCoverView(row.coverImage),
       translations: row.translations.map((t) => ({
         locale: t.locale,
         title: t.title,
@@ -724,5 +740,18 @@ export class ArticlesService {
       scheduledAt: row.scheduledAt,
       isFeatured: row.isFeatured,
     };
+  }
+
+  /**
+   * Maps the (already selected) `coverImage` relation to the public
+   * `{ id, url, alt }` shape, or null when no cover is attached. The select in
+   * ARTICLE_LIST_INCLUDE/ARTICLE_ADMIN_INCLUDE already limits the JOIN to
+   * these three columns, so building the flat view never triggers an extra
+   * query per row (§39.15).
+   */
+  private toCoverView(
+    image: ArticleListRow['coverImage'],
+  ): CoverImageView | null {
+    return image ? { id: image.id, url: image.url, alt: image.alt } : null;
   }
 }
