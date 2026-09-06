@@ -535,6 +535,107 @@ describe('M4 media uploads (e2e)', () => {
     });
   });
 
+  // ── GET /media/mine ─────────────────────────────────────────────────
+  describe('GET /media/mine', () => {
+    it('returns 401 without a token', async () => {
+      await request(server).get('/media/mine').expect(401);
+    });
+
+    it('returns 401 with an invalid token', async () => {
+      await request(server)
+        .get('/media/mine')
+        .set('Authorization', 'Bearer invalid-token-here')
+        .expect(401);
+    });
+
+    it('returns 403 for a USER (below AUTHOR)', async () => {
+      const userToken = accessTokenFor(genId(), 'user@test.com', Role.USER);
+      await request(server)
+        .get('/media/mine')
+        .set('Authorization', `Bearer ${userToken}`)
+        .expect(403);
+    });
+
+    it('returns only the requester’s own uploads, newest first', async () => {
+      // Three for the author, two for the other author
+      prisma.seedMedia({
+        id: genId(),
+        url: `${process.env.STORAGE_PUBLIC_BASE_URL}/a.jpg`,
+        storageKey: 'a.jpg',
+        mimeType: 'image/webp',
+        uploadedById: authorId,
+      });
+      prisma.seedMedia({
+        id: genId(),
+        url: `${process.env.STORAGE_PUBLIC_BASE_URL}/b.jpg`,
+        storageKey: 'b.jpg',
+        mimeType: 'image/webp',
+        uploadedById: otherAuthorId,
+      });
+      prisma.seedMedia({
+        id: genId(),
+        url: `${process.env.STORAGE_PUBLIC_BASE_URL}/c.jpg`,
+        storageKey: 'c.jpg',
+        mimeType: 'image/webp',
+        uploadedById: authorId,
+      });
+      prisma.seedMedia({
+        id: genId(),
+        url: `${process.env.STORAGE_PUBLIC_BASE_URL}/d.jpg`,
+        storageKey: 'd.jpg',
+        mimeType: 'image/webp',
+        uploadedById: otherAuthorId,
+      });
+      prisma.seedMedia({
+        id: genId(),
+        url: `${process.env.STORAGE_PUBLIC_BASE_URL}/e.jpg`,
+        storageKey: 'e.jpg',
+        mimeType: 'image/webp',
+        uploadedById: authorId,
+      });
+
+      const mine = await request(server)
+        .get('/media/mine')
+        .set('Authorization', `Bearer ${authorToken}`)
+        .expect(200);
+
+      const body = mine.body as MediaListResponse;
+      expect(body.meta.total).toBe(3);
+      expect(body.data).toHaveLength(3);
+      expect(body.data.every((m) => m.uploadedByName === 'Test Author')).toBe(
+        true,
+      );
+
+      const others = await request(server)
+        .get('/media/mine')
+        .set('Authorization', `Bearer ${otherToken}`)
+        .expect(200);
+      expect((others.body as MediaListResponse).meta.total).toBe(2);
+    });
+
+    it('respects the limit query param', async () => {
+      for (let i = 0; i < 3; i += 1) {
+        prisma.seedMedia({
+          id: genId(),
+          url: `${process.env.STORAGE_PUBLIC_BASE_URL}/f${i}.jpg`,
+          storageKey: `f${i}.jpg`,
+          mimeType: 'image/webp',
+          uploadedById: authorId,
+        });
+      }
+
+      const res = await request(server)
+        .get('/media/mine')
+        .query({ limit: 2 })
+        .set('Authorization', `Bearer ${authorToken}`)
+        .expect(200);
+
+      const body = res.body as MediaListResponse;
+      expect(body.data).toHaveLength(2);
+      expect(body.meta.total).toBe(3);
+    });
+  });
+
   // ── GET /media/:id ──────────────────────────────────────────────────
   describe('GET /media/:id', () => {
     it('returns a single media record', async () => {

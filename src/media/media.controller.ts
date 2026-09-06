@@ -46,12 +46,14 @@ import { MediaResponseDto } from './dto/media-response.dto';
 import { CurrentUser } from '../common/decorators/current-user.decorator';
 import { Public } from '../common/decorators/public.decorator';
 import { Roles } from '../common/decorators/roles.decorator';
+import { MinRole } from '../common/decorators/min-role.decorator';
 import { OwnerLookup } from '../common/decorators/owner-lookup.decorator';
 import { RolesGuard } from '../common/guards/roles.guard';
 import { CsrfGuard } from '../common/guards/csrf.guard';
 import { OwnerOrRolesGuard } from '../common/guards/owner-or-roles.guard';
 import { ParseCuidPipe } from '../common/pipes/parse-cuid.pipe';
 import { Audited } from '../common/decorators/audited.decorator';
+import type { JwtPayload } from '../common/interfaces/jwt-payload.interface';
 import { MEDIA_UPLOAD_THROTTLE } from '../config/throttle.config';
 
 const ACCESS_COOKIE_SECURITY = 'access_token';
@@ -113,6 +115,32 @@ export class MediaController {
   @Get()
   findAll(@Query('page') page?: string, @Query('limit') limit?: string) {
     return this.mediaService.findAll(
+      page ? parseInt(page, 10) : 1,
+      limit ? parseInt(limit, 10) : 20,
+    );
+  }
+
+  // ── GET /media/mine ──────────────────────────────────────────────────
+  // Route order matters: must be declared BEFORE /media/:id so the string
+  // "mine" is never parsed as a cuid (same convention as articles).
+  @ApiBearerAuth()
+  @ApiCookieAuth(ACCESS_COOKIE_SECURITY)
+  @ApiOperation({ summary: "The requester's own uploaded media (AUTHOR+)" })
+  @ApiOkResponse({ description: 'Paginated media list' })
+  @ApiUnauthorizedResponse({ description: 'Missing/invalid access token' })
+  @ApiForbiddenResponse({ description: 'Requires AUTHOR or above' })
+  @ApiQuery({ name: 'page', type: Number, required: false, default: 1 })
+  @ApiQuery({ name: 'limit', type: Number, required: false, default: 20 })
+  @UseGuards(RolesGuard)
+  @MinRole(Role.AUTHOR)
+  @Get('mine')
+  mine(
+    @CurrentUser() user: JwtPayload,
+    @Query('page') page?: string,
+    @Query('limit') limit?: string,
+  ) {
+    return this.mediaService.findMine(
+      user.sub,
       page ? parseInt(page, 10) : 1,
       limit ? parseInt(limit, 10) : 20,
     );

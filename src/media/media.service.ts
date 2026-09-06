@@ -121,32 +121,27 @@ export class MediaService {
   }
 
   /**
-   * GET /media — paginated list of all media (public for now; tighten later).
+   * GET /media ? paginated list of ALL media (public for now; tighten later).
    */
   async findAll(
     page = 1,
     limit = 20,
   ): Promise<{ data: MediaResponseDto[]; meta: PaginationMeta }> {
-    const skip = (page - 1) * limit;
-    const [rows, total] = await this.prisma.$transaction([
-      this.prisma.media.findMany({
-        orderBy: { createdAt: 'desc' },
-        skip,
-        take: limit,
-        include: { uploadedBy: { select: { name: true } } },
-      }),
-      this.prisma.media.count(),
-    ]);
+    return this.paginate({}, page, limit);
+  }
 
-    return {
-      data: rows.map((r) => this.toDto(r)),
-      meta: {
-        page,
-        limit,
-        total,
-        totalPages: Math.max(1, Math.ceil(total / limit)),
-      },
-    };
+  /**
+   * GET /media/mine ? paginated list of the authenticated user's OWN uploads,
+   * newest first. Mirrors the GET /articles/mine convention so the author
+   * studio can show "my uploaded images" without leaking other users' media
+   * (the public GET /media returns everything).
+   */
+  async findMine(
+    uploadedById: string,
+    page = 1,
+    limit = 20,
+  ): Promise<{ data: MediaResponseDto[]; meta: PaginationMeta }> {
+    return this.paginate({ uploadedById }, page, limit);
   }
 
   /**
@@ -176,6 +171,40 @@ export class MediaService {
   }
 
   // ── helpers ──────────────────────────────────────────────────────────
+
+  /**
+   * Shared pagination for the media list endpoints. Runs the query + count
+   * in one transaction so page metadata always matches the returned rows.
+   * Uses the interactive transaction form so PrismaPromise typing works.
+   */
+  private async paginate(
+    where: Record<string, unknown>,
+    page = 1,
+    limit = 20,
+  ): Promise<{ data: MediaResponseDto[]; meta: PaginationMeta }> {
+    const skip = (page - 1) * limit;
+    const [rows, total] = await this.prisma.$transaction(async (tx) => {
+      const data = await tx.media.findMany({
+        where,
+        orderBy: { createdAt: 'desc' },
+        skip,
+        take: limit,
+        include: { uploadedBy: { select: { name: true } } },
+      });
+      const count = await tx.media.count({ where });
+      return [data, count] as const;
+    });
+
+    return {
+      data: rows.map((r) => this.toDto(r)),
+      meta: {
+        page,
+        limit,
+        total,
+        totalPages: Math.max(1, Math.ceil(total / limit)),
+      },
+    };
+  }
 
   private toDto(row: {
     id: string;
