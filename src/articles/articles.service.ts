@@ -32,6 +32,7 @@ import { EventEmitter2 } from '@nestjs/event-emitter';
 import {
   DOMAIN_EVENTS,
   type ArticlePublishedEvent,
+  type ArticleRejectedEvent,
 } from '../common/events/domain-events';
 import {
   LOCALE_ALL,
@@ -558,10 +559,11 @@ export class ArticlesService {
    * PATCH /articles/:id/reject — EDITOR+. PENDING_REVIEW → REJECTED per
    * ALLOWED_TRANSITIONS; 409 on any other status. The mandatory reason
    * (RejectArticleDto) is NOT persisted yet — that decision (schema column vs
-   * audit log) is still open.
+   * audit log) is still open. It IS forwarded to the rejected notification so
+   * the author sees why.
    */
-  reject(id: string, _dto: RejectArticleDto): Promise<ArticleAdminView> {
-    return this.transition(id, ArticleStatus.REJECTED, 'reject');
+  reject(id: string, dto: RejectArticleDto): Promise<ArticleAdminView> {
+    return this.transition(id, ArticleStatus.REJECTED, 'reject', dto.reason);
   }
 
   /**
@@ -583,6 +585,7 @@ export class ArticlesService {
     id: string,
     target: ArticleStatus,
     action: string,
+    reason?: string,
   ): Promise<ArticleAdminView> {
     const existing = await this.prisma.article.findFirst({
       where: { id, deletedAt: null },
@@ -616,6 +619,16 @@ export class ArticlesService {
         authorId: existing.authorId,
         slug: existing.slug,
       } satisfies ArticlePublishedEvent);
+    }
+
+    // Emit article.rejected so the author is notified (M10).
+    if (target === ArticleStatus.REJECTED) {
+      this.events.emit(DOMAIN_EVENTS.ARTICLE_REJECTED, {
+        articleId: id,
+        authorId: existing.authorId,
+        slug: existing.slug,
+        reason,
+      } satisfies ArticleRejectedEvent);
     }
 
     return this.toAdminView(updated);

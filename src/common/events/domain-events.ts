@@ -7,7 +7,9 @@
 
 export const DOMAIN_EVENTS = {
   ARTICLE_PUBLISHED: 'article.published',
+  ARTICLE_REJECTED: 'article.rejected',
   COMMENT_APPROVED: 'comment.approved',
+  COMMENT_REJECTED: 'comment.rejected',
   COMMENT_REPLY: 'comment.reply',
 } as const;
 
@@ -17,11 +19,25 @@ export interface ArticlePublishedEvent {
   slug: string;
 }
 
+export interface ArticleRejectedEvent {
+  articleId: string;
+  authorId: string;
+  slug: string;
+  reason?: string;
+}
+
 export interface CommentApprovedEvent {
   commentId: string;
   articleId: string;
   articleAuthorId: string;
   commentAuthorId: string;
+}
+
+export interface CommentRejectedEvent {
+  commentId: string;
+  articleId: string;
+  commentAuthorId: string;
+  reason?: string;
 }
 
 export interface CommentReplyEvent {

@@ -39,6 +39,7 @@ import {
   DOMAIN_EVENTS,
   type CommentApprovedEvent,
   type CommentReplyEvent,
+  type CommentRejectedEvent,
 } from '../common/events/domain-events';
 
 // Edit window for approved comments (15 minutes). After this, editing is
@@ -403,7 +404,8 @@ export class CommentsService {
 
   /**
    * PATCH /comments/:id/reject — EDITOR+. Transitions PENDING → REJECTED
-   * (or PENDING → SPAM if dto.markAsSpam is set).
+   * (or PENDING → SPAM if dto.markAsSpam is set). The optional reason is
+   * forwarded to the rejected notification so the commenter sees why.
    */
   async reject(
     id: string,
@@ -411,7 +413,7 @@ export class CommentsService {
     moderatorId: string,
   ): Promise<CommentView> {
     const target = dto.markAsSpam ? CommentStatus.SPAM : CommentStatus.REJECTED;
-    return this.transition(id, target, 'reject', moderatorId);
+    return this.transition(id, target, 'reject', moderatorId, dto.reason);
   }
 
   // ── Private helpers ──────────────────────────────────────────────────
@@ -429,6 +431,7 @@ export class CommentsService {
     target: CommentStatus,
     action: string,
     moderatorId: string,
+    reason?: string,
   ): Promise<CommentView> {
     const existing = await this.prisma.comment.findFirst({
       where: { id, deletedAt: null },
@@ -485,6 +488,18 @@ export class CommentsService {
           commentAuthorId: existing.authorId,
         } satisfies CommentReplyEvent);
       }
+    }
+
+    // Emit comment.rejected so the commenter is notified their comment was
+    // rejected or flagged as spam (M10). Notifies the comment's author, not
+    // the article's — unlike the approval path which goes to the article author.
+    if (target === CommentStatus.REJECTED || target === CommentStatus.SPAM) {
+      this.events.emit(DOMAIN_EVENTS.COMMENT_REJECTED, {
+        commentId: row.id,
+        articleId: existing.articleId,
+        commentAuthorId: existing.authorId,
+        reason,
+      } satisfies CommentRejectedEvent);
     }
 
     return this.toView(row);
