@@ -348,7 +348,7 @@ export class ArticlesService {
     locale: ResolvedLocale,
   ): Promise<ArticleDetailView> {
     const row = await this.prisma.article.findFirst({
-      where: { slug, status: ArticleStatus.PUBLISHED, deletedAt: null },
+      where: { OR: [{ slug }, { id: slug }], status: ArticleStatus.PUBLISHED, deletedAt: null },
       include: ARTICLE_LIST_INCLUDE,
     });
     if (!row) {

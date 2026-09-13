@@ -68,6 +68,23 @@ enum NotificationType {
   SYSTEM
 }
 
+enum PlaceStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum PlaceMediaType {
+  IMAGE
+  VIDEO
+}
+
+enum PlaceMediaProvider {
+  UPLOAD
+  YOUTUBE
+  EXTERNAL
+}
+
 // ─────────────────────────────────────────────────────────────────────────
 // Auth / Users
 // ─────────────────────────────────────────────────────────────────────────
@@ -99,6 +116,7 @@ model User {
   refreshTokens     RefreshToken[]
   auditLogs         AuditLog[]     @relation("AuditActor")
   media             Media[]
+  places            Place[]        @relation("PlaceCreator")
 
   @@map("users")
 }
@@ -290,7 +308,9 @@ model Media {
   uploadedBy   User     @relation(fields: [uploadedById], references: [id], onDelete: Cascade)
   createdAt    DateTime @default(now()) @map("created_at")
 
-  articleCovers Article[] @relation("ArticleCoverImage")
+  articleCovers   Article[]    @relation("ArticleCoverImage")
+  placeCovers     Place[]      @relation("PlaceCoverImage")
+  placeMediaItems PlaceMedia[]
 
   @@index([uploadedById])
   @@map("media")
@@ -339,4 +359,121 @@ model AuditLog {
   @@index([entityType, entityId])
   @@index([actorId])
   @@map("audit_logs")
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+// Places & Maps
+// ─────────────────────────────────────────────────────────────────────────
+
+model PlaceCategory {
+  id        String    @id @default(cuid())
+  slug      String    @unique
+  icon      String
+  color     String?
+  order     Int       @default(0)
+  parentId  String?   @map("parent_id")
+  parent    PlaceCategory?  @relation("PlaceCategoryHierarchy", fields: [parentId], references: [id], onDelete: SetNull)
+  children  PlaceCategory[] @relation("PlaceCategoryHierarchy")
+  createdAt DateTime  @default(now()) @map("created_at")
+  updatedAt DateTime  @updatedAt @map("updated_at")
+
+  translations PlaceCategoryTranslation[]
+  places       Place[]
+
+  @@index([parentId])
+  @@map("place_categories")
+}
+
+model PlaceCategoryTranslation {
+  id          String        @id @default(cuid())
+  categoryId  String        @map("category_id")
+  category    PlaceCategory @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  locale      Locale
+  name        String
+  description String?
+
+  @@unique([categoryId, locale])
+  @@map("place_category_translations")
+}
+
+model Place {
+  id            String      @id @default(cuid())
+  slug          String      @unique
+  status        PlaceStatus @default(PUBLISHED)
+
+  latitude      Float
+  longitude     Float
+
+  phone         String?
+  email         String?
+  website       String?
+  facebook      String?
+  instagram     String?
+  googleMapsUrl String?     @map("google_maps_url")
+
+  openingHours  Json?       @map("opening_hours")
+
+  isFeatured    Boolean     @default(false) @map("is_featured")
+  isVerified    Boolean     @default(false) @map("is_verified")
+  viewCount     Int         @default(0) @map("view_count")
+
+  categoryId    String      @map("category_id")
+  category      PlaceCategory @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  coverImageId  String?     @map("cover_image_id")
+  coverImage    Media?      @relation("PlaceCoverImage", fields: [coverImageId], references: [id], onDelete: SetNull)
+
+  createdById   String      @map("created_by_id")
+  createdBy     User        @relation("PlaceCreator", fields: [createdById], references: [id], onDelete: Restrict)
+
+  createdAt     DateTime    @default(now()) @map("created_at")
+  updatedAt     DateTime    @updatedAt @map("updated_at")
+  deletedAt     DateTime?   @map("deleted_at")
+
+  translations  PlaceTranslation[]
+  media         PlaceMedia[]
+
+  @@index([status])
+  @@index([categoryId])
+  @@index([latitude, longitude])
+  @@map("places")
+}
+
+model PlaceTranslation {
+  id               String   @id @default(cuid())
+  placeId          String   @map("place_id")
+  place            Place    @relation(fields: [placeId], references: [id], onDelete: Cascade)
+  locale           Locale
+  name             String
+  shortDescription String?  @map("short_description")
+  description      String?
+  address          String?
+  extraInfo        Json?    @map("extra_info")
+
+  @@unique([placeId, locale])
+  @@map("place_translations")
+}
+
+model PlaceMedia {
+  id           String             @id @default(cuid())
+  placeId      String             @map("place_id")
+  place        Place              @relation(fields: [placeId], references: [id], onDelete: Cascade)
+
+  type         PlaceMediaType     @default(IMAGE)
+  provider     PlaceMediaProvider @default(UPLOAD)
+
+  url          String
+  thumbnailUrl String?            @map("thumbnail_url")
+  title        String?
+  caption      String?
+  sortOrder    Int                @default(0) @map("sort_order")
+  metadata     Json?
+
+  mediaId      String?            @map("media_id")
+  media        Media?             @relation(fields: [mediaId], references: [id], onDelete: SetNull)
+
+  createdAt    DateTime           @default(now()) @map("created_at")
+  updatedAt    DateTime           @updatedAt @map("updated_at")
+
+  @@index([placeId, sortOrder])
+  @@map("place_media")
 }
