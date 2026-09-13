@@ -26,4 +26,9 @@ export class QueryPlaceCategoryDto {
   @Min(1)
   @Max(100)
   limit?: number = 50;
+
+  @ApiPropertyOptional({ description: 'Response language (ar | en)' })
+  @IsOptional()
+  @IsString()
+  locale?: string;
 }

@@ -80,4 +80,9 @@ export class QueryPlacesDto {
   @IsOptional()
   @IsEnum(PlaceSortOption)
   sort?: PlaceSortOption = PlaceSortOption.NEWEST;
+
+  @ApiPropertyOptional({ description: 'Response language (ar | en)' })
+  @IsOptional()
+  @IsString()
+  locale?: string;
 }

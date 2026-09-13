@@ -3,7 +3,12 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { PlacesService } from './places.service';
 import { PrismaService } from '../prisma/prisma.service';
-import { Locale, PlaceMediaType, PlaceMediaProvider, PlaceStatus } from 'generated/prisma/client';
+import {
+  Locale,
+  PlaceMediaType,
+  PlaceMediaProvider,
+  PlaceStatus,
+} from 'generated/prisma/client';
 
 describe('PlacesService', () => {
   let service: PlacesService;
@@ -53,8 +58,10 @@ describe('PlacesService', () => {
         placeId: 'cmfx0plc00010000000000001',
         locale: Locale.AR,
         name: 'منارة رأس البر',
-        shortDescription: 'منارة تاريخية عند نقطة التقاء النيل بالبحر المتوسط (اللسان)',
-        description: 'منارة رأس البر الشهيرة تقع عند منطقة اللسان بمدينة رأس البر...',
+        shortDescription:
+          'منارة تاريخية عند نقطة التقاء النيل بالبحر المتوسط (اللسان)',
+        description:
+          'منارة رأس البر الشهيرة تقع عند منطقة اللسان بمدينة رأس البر...',
         address: 'منطقة اللسان، رأس البر، دمياط',
         extraInfo: { ticketPrice: 'مجاني' },
       },
@@ -63,7 +70,8 @@ describe('PlacesService', () => {
         placeId: 'cmfx0plc00010000000000001',
         locale: Locale.EN,
         name: 'Ras El Bar Lighthouse',
-        shortDescription: 'Historic lighthouse where the Nile meets the Mediterranean',
+        shortDescription:
+          'Historic lighthouse where the Nile meets the Mediterranean',
         description: 'The famous Ras El Bar Lighthouse at El Lessan...',
         address: 'El Lessan, Ras El Bar, Damietta',
         extraInfo: { ticketPrice: 'Free' },
@@ -107,7 +115,9 @@ describe('PlacesService', () => {
       update: jest.fn().mockResolvedValue(mockPlaceRow),
     },
     placeCategory: {
-      findUnique: jest.fn().mockResolvedValue({ id: 'cmfx0cat00010000000000001' }),
+      findUnique: jest
+        .fn()
+        .mockResolvedValue({ id: 'cmfx0cat00010000000000001' }),
     },
     placeMedia: {
       create: jest.fn(),
