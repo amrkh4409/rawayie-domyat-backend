@@ -1,7 +1,10 @@
 // place-categories/place-categories.service.spec.ts
 
 import { Test, TestingModule } from '@nestjs/testing';
-import { PlaceCategoriesService } from './place-categories.service';
+import {
+  PlaceCategoriesService,
+  PlaceCategoryFlatView,
+} from './place-categories.service';
 import { PrismaService } from '../prisma/prisma.service';
 import { Locale } from 'generated/prisma/client';
 
@@ -70,11 +73,12 @@ describe('PlaceCategoriesService', () => {
     prismaMock.placeCategory.findMany.mockResolvedValue([mockCategoryRow]);
     prismaMock.placeCategory.count.mockResolvedValue(1);
 
-    const result = await service.list({}, 'ar');
+    const result = await service.list({}, Locale.AR);
 
+    const flatItem = result.data[0] as PlaceCategoryFlatView;
     expect(result.data).toHaveLength(1);
-    expect(result.data[0].name).toBe('مستشفيات وعيادات');
-    expect(result.data[0].placeCount).toBe(5);
+    expect(flatItem.name).toBe('مستشفيات وعيادات');
+    expect(flatItem.placeCount).toBe(5);
     expect(result.meta.total).toBe(1);
   });
 
@@ -82,9 +86,10 @@ describe('PlaceCategoriesService', () => {
     prismaMock.placeCategory.findMany.mockResolvedValue([mockCategoryRow]);
     prismaMock.placeCategory.count.mockResolvedValue(1);
 
-    const result = await service.list({}, 'en');
+    const result = await service.list({}, Locale.EN);
 
-    expect(result.data[0].name).toBe('Hospitals & Clinics');
+    const flatItem = result.data[0] as PlaceCategoryFlatView;
+    expect(flatItem.name).toBe('Hospitals & Clinics');
   });
 
   it('should return admin view with all translations when locale is "all"', async () => {
@@ -102,7 +107,7 @@ describe('PlaceCategoriesService', () => {
   it('should find single category by slug', async () => {
     prismaMock.placeCategory.findUnique.mockResolvedValue(mockCategoryRow);
 
-    const result = await service.findBySlug('hospitals', 'ar');
+    const result = (await service.findBySlug('hospitals', Locale.AR)) as PlaceCategoryFlatView;
 
     expect(result.slug).toBe('hospitals');
     expect(result.name).toBe('مستشفيات وعيادات');

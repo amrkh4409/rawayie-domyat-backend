@@ -138,7 +138,7 @@ describe('PlacesService', () => {
     prismaMock.place.findMany.mockResolvedValue([mockPlaceRow]);
     prismaMock.place.count.mockResolvedValue(1);
 
-    const result = await service.list({}, 'ar');
+    const result = await service.list({}, Locale.AR);
 
     expect(result.data).toHaveLength(1);
     expect(result.data[0].name).toBe('منارة رأس البر');
@@ -150,7 +150,7 @@ describe('PlacesService', () => {
     prismaMock.place.findFirst.mockResolvedValue(mockPlaceRow);
     prismaMock.place.update.mockResolvedValue(mockPlaceRow);
 
-    const result = await service.findBySlug('ras-el-bar-lighthouse', 'ar');
+    const result = await service.findBySlug('ras-el-bar-lighthouse', Locale.AR);
 
     expect(result.slug).toBe('ras-el-bar-lighthouse');
     expect(result.name).toBe('منارة رأس البر');
