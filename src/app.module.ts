@@ -23,6 +23,7 @@ import { AuditLogModule } from './audit-log/audit-log.module';
 import { DashboardModule } from './dashboard/dashboard.module';
 import { PlaceCategoriesModule } from './place-categories/place-categories.module';
 import { PlacesModule } from './places/places.module';
+import { TransportModule } from './transport/transport.module';
 import { AuditInterceptor } from './common/interceptors/audit.interceptor';
 import { LoggingInterceptor } from './common/interceptors/logging.interceptor';
 import { AllExceptionsFilter } from './common/filters/all-exceptions.filter';
@@ -102,6 +103,7 @@ import { ThrottlerStorageRedisService } from '@nest-lab/throttler-storage-redis'
     DashboardModule,
     PlaceCategoriesModule,
     PlacesModule,
+    TransportModule,
   ],
   controllers: [AppController],
   providers: [

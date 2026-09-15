@@ -117,6 +117,7 @@ model User {
   auditLogs         AuditLog[]     @relation("AuditActor")
   media             Media[]
   places            Place[]        @relation("PlaceCreator")
+  createdRoutes     TransportRoute[] @relation("RouteCreator")
 
   @@map("users")
 }
@@ -435,6 +436,10 @@ model Place {
   @@index([status])
   @@index([categoryId])
   @@index([latitude, longitude])
+  originRoutes      TransportRoute[] @relation("RouteOrigin")
+  destinationRoutes TransportRoute[] @relation("RouteDestination")
+  routeStops        RouteStop[]      @relation("StopPlace")
+
   @@map("places")
 }
 
@@ -476,4 +481,95 @@ model PlaceMedia {
 
   @@index([placeId, sortOrder])
   @@map("place_media")
+}
+
+
+// ──────────────────────────────────────────────
+// Transport Network (Hubs, Routes & Stops)
+// ──────────────────────────────────────────────
+
+enum TransportType {
+  BUS
+  MICROBUS
+  TRAIN
+  FERRY
+  MINIBUS
+  TAXI
+  OTHER
+}
+
+enum RouteStopType {
+  ORIGIN
+  REGULAR
+  TRANSFER
+  DESTINATION
+}
+
+model TransportRoute {
+  id                 String                      @id @default(cuid())
+  slug               String                      @unique
+  transportType      TransportType               @default(MICROBUS) @map("transport_type")
+  status             PlaceStatus                 @default(PUBLISHED)
+
+  originPlaceId      String                      @map("origin_place_id")
+  originPlace        Place                       @relation("RouteOrigin", fields: [originPlaceId], references: [id], onDelete: Restrict)
+  destinationPlaceId String                      @map("destination_place_id")
+  destinationPlace   Place                       @relation("RouteDestination", fields: [destinationPlaceId], references: [id], onDelete: Restrict)
+
+  // Universal Provider-Independent GeoJSON LineString:
+  // { "type": "LineString", "coordinates": [[lng, lat], [lng, lat], ...] }
+  geometry           Json
+
+  distanceKm         Float?                      @map("distance_km")
+  durationMinutes    Int?                        @map("duration_minutes")
+  fare               Float?
+  currency           String                      @default("EGP")
+  color              String?
+
+  createdById        String                      @map("created_by_id")
+  createdBy          User                        @relation("RouteCreator", fields: [createdById], references: [id], onDelete: Restrict)
+
+  createdAt          DateTime                    @default(now()) @map("created_at")
+  updatedAt          DateTime                    @updatedAt @map("updated_at")
+  deletedAt          DateTime?                   @map("deleted_at")
+
+  translations       TransportRouteTranslation[]
+  stops              RouteStop[]
+
+  @@index([transportType, status])
+  @@index([originPlaceId])
+  @@index([destinationPlaceId])
+  @@map("transport_routes")
+}
+
+model TransportRouteTranslation {
+  id           String         @id @default(cuid())
+  routeId      String         @map("route_id")
+  route        TransportRoute @relation(fields: [routeId], references: [id], onDelete: Cascade)
+  locale       Locale
+  name         String
+  description  String?
+  scheduleInfo String?        @map("schedule_info")
+  via          String?
+
+  @@unique([routeId, locale])
+  @@map("transport_route_translations")
+}
+
+model RouteStop {
+  id                   String         @id @default(cuid())
+  routeId              String         @map("route_id")
+  route                TransportRoute @relation(fields: [routeId], references: [id], onDelete: Cascade)
+  placeId              String         @map("place_id")
+  place                Place          @relation("StopPlace", fields: [placeId], references: [id], onDelete: Restrict)
+  sequence             Int
+  stopType             RouteStopType  @default(REGULAR) @map("stop_type")
+  timeFromStartMinutes Int?           @map("time_from_start_minutes")
+  fareFromOrigin       Float?         @map("fare_from_origin")
+  notes                String?
+
+  @@unique([routeId, sequence])
+  @@index([routeId, sequence])
+  @@index([placeId])
+  @@map("route_stops")
 }
