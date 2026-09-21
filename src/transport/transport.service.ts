@@ -348,6 +348,9 @@ export class TransportService {
       });
 
       return created;
+    }, {
+      maxWait: 10000,
+      timeout: 30000,
     });
 
     return this.toDetailView(row, Locale.AR);
@@ -441,6 +444,9 @@ export class TransportService {
       });
 
       return updated;
+    }, {
+      maxWait: 10000,
+      timeout: 30000,
     });
 
     return this.toDetailView(row, Locale.AR);
@@ -494,6 +500,9 @@ export class TransportService {
           })),
         });
       }
+    }, {
+      maxWait: 10000,
+      timeout: 30000,
     });
 
     const updatedStops = await this.prisma.routeStop.findMany({

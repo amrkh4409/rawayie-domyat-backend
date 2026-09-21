@@ -9,7 +9,7 @@
 
 import { BadRequestException, Injectable, PipeTransform } from '@nestjs/common';
 
-const CUID_REGEX = /^c[0-9a-z]{24}$/;
+const CUID_REGEX = /^(c[0-9a-z]{24}|tr_[0-9a-zA-Z_-]+)$/;
 
 @Injectable()
 export class ParseCuidPipe implements PipeTransform<string, string> {
