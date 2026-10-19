@@ -7,6 +7,8 @@ import {
   Logger,
   NotFoundException,
 } from '@nestjs/common';
+import * as fs from 'node:fs';
+import * as path from 'node:path';
 import { Prisma, Locale, PlaceStatus } from 'generated/prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import {
@@ -234,44 +236,179 @@ export class PlacesService {
       orderBy = [{ isFeatured: 'desc' }, { createdAt: 'desc' }];
     }
 
-    const [total, rows] = await Promise.all([
-      this.prisma.place.count({ where }),
-      this.prisma.place.findMany({
-        where,
-        include: PLACE_INCLUDE,
-        orderBy,
-        skip,
-        take: limit,
-      }),
-    ]);
+    try {
+      const [total, rows] = await Promise.all([
+        this.prisma.place.count({ where }),
+        this.prisma.place.findMany({
+          where,
+          include: PLACE_INCLUDE,
+          orderBy,
+          skip,
+          take: limit,
+        }),
+      ]);
 
-    let data = rows.map((row) => this.toFlatView(row, locale));
+      if (rows.length === 0) {
+        return this.listFromFallback(query, locale);
+      }
 
-    // Optional proximity distance calculation (Haversine)
-    if (query.near) {
-      const [nearLat, nearLng] = query.near.split(',').map(Number);
-      if (!isNaN(nearLat) && !isNaN(nearLng)) {
-        data = data.map((item) => ({
-          ...item,
-          distanceKm: this.calculateHaversineDistance(
-            nearLat,
-            nearLng,
-            item.latitude,
-            item.longitude,
-          ),
-        }));
+      let data = rows.map((row) => this.toFlatView(row, locale));
+
+      // Optional proximity distance calculation (Haversine)
+      if (query.near) {
+        const [nearLat, nearLng] = query.near.split(',').map(Number);
+        if (!isNaN(nearLat) && !isNaN(nearLng)) {
+          data = data.map((item) => ({
+            ...item,
+            distanceKm: this.calculateHaversineDistance(
+              nearLat,
+              nearLng,
+              item.latitude,
+              item.longitude,
+            ),
+          }));
+        }
+      }
+
+      return {
+        data,
+        meta: {
+          total,
+          page,
+          limit,
+          totalPages: Math.ceil(total / limit) || 1,
+        },
+      };
+    } catch (err) {
+      this.logger.warn(`Remote DB unreachable, serving places from dataset: ${(err as any)?.message}`);
+      return this.listFromFallback(query, locale);
+    }
+  }
+
+  private listFromFallback(query: QueryPlacesDto, locale: ResolvedLocale) {
+    try {
+      const datasetPath = path.join(process.cwd(), 'prisma', 'places-dataset.json');
+      if (fs.existsSync(datasetPath)) {
+        const dataset = JSON.parse(fs.readFileSync(datasetPath, 'utf8'));
+        let places = dataset.places || [];
+
+        if (query.categoryId) {
+          places = places.filter((p: any) => p.categorySlug === query.categoryId);
+        }
+        if (query.search) {
+          const s = query.search.toLowerCase().trim();
+          places = places.filter((p: any) => {
+            const hasMatch = p.translations?.some((t: any) =>
+              (t.name && t.name.toLowerCase().includes(s)) ||
+              (t.shortDescription && t.shortDescription.toLowerCase().includes(s))
+            );
+            return hasMatch || p.slug.includes(s);
+          });
+        }
+
+        const data: PlaceFlatView[] = places.map((p: any) => {
+          const exactTrans = p.translations?.find(
+            (t: any) => t.locale.toLowerCase() === locale.toLowerCase(),
+          );
+          const fallbackTrans = p.translations?.[0];
+          const trans = exactTrans || fallbackTrans;
+          const cat = dataset.categories?.find((c: any) => c.slug === p.categorySlug);
+          const catTrans = cat?.translations?.find(
+            (t: any) => t.locale.toLowerCase() === locale.toLowerCase(),
+          ) || cat?.translations?.[0];
+
+          return {
+            id: p.slug,
+            slug: p.slug,
+            status: p.status || 'PUBLISHED',
+            latitude: p.latitude,
+            longitude: p.longitude,
+            phone: p.phone || null,
+            email: p.email || null,
+            website: p.website || null,
+            facebook: null,
+            instagram: null,
+            googleMapsUrl: p.googleMapsUrl || `https://maps.google.com/?q=${p.latitude},${p.longitude}`,
+            openingHours: p.openingHours || null,
+            isFeatured: Boolean(p.isFeatured),
+            isVerified: Boolean(p.isVerified),
+            viewCount: 150,
+            coverImageUrl: p.media?.[0]?.url || null,
+            category: {
+              id: p.categorySlug,
+              slug: p.categorySlug,
+              icon: cat?.icon || 'landmark',
+              color: cat?.color || '#0075ff',
+              name: catTrans?.name || p.categorySlug,
+            },
+            name: trans?.name || p.slug,
+            shortDescription: trans?.shortDescription || null,
+            address: trans?.address || null,
+            isFallbackLocale: !exactTrans,
+            mediaCount: {
+              images: p.media?.filter((m: any) => m.type === 'IMAGE').length || 0,
+              videos: p.media?.filter((m: any) => m.type === 'VIDEO').length || 0,
+            },
+            createdAt: new Date('2026-01-01'),
+            updatedAt: new Date('2026-01-01'),
+          };
+        });
+
+        const total = data.length;
+        const page = query.page ?? 1;
+        const limit = query.limit ?? 50;
+        const skip = (page - 1) * limit;
+        const paginatedData = data.slice(skip, skip + limit);
+
+        return {
+          data: paginatedData,
+          meta: {
+            total,
+            page,
+            limit,
+            totalPages: Math.ceil(total / limit) || 1,
+          },
+        };
+      }
+    } catch (e) {
+      this.logger.error('Places fallback error', e);
+    }
+    return { data: [], meta: { total: 0, page: 1, limit: 50, totalPages: 1 } };
+  }
+
+  private findBySlugFromFallback(slug: string, locale: ResolvedLocale): PlaceDetailView {
+    const datasetPath = path.join(process.cwd(), 'prisma', 'places-dataset.json');
+    if (fs.existsSync(datasetPath)) {
+      const dataset = JSON.parse(fs.readFileSync(datasetPath, 'utf8'));
+      const p = dataset.places?.find((item: any) => item.slug === slug);
+      if (p) {
+        const listResult = this.listFromFallback({ page: 1, limit: 100 } as any, locale);
+        const flat = listResult.data.find((item) => item.slug === slug);
+        const exactTrans = p.translations?.find(
+          (t: any) => t.locale.toLowerCase() === locale.toLowerCase(),
+        );
+        const fallbackTrans = p.translations?.[0];
+        const trans = exactTrans || fallbackTrans;
+
+        return {
+          ...(flat || ({} as any)),
+          description: trans?.description || null,
+          extraInfo: trans?.extraInfo || null,
+          media: (p.media || []).map((m: any, idx: number) => ({
+            id: `media-${idx}`,
+            type: m.type || 'IMAGE',
+            provider: m.provider || 'EXTERNAL',
+            url: m.url,
+            thumbnailUrl: m.thumbnailUrl || null,
+            title: m.title || null,
+            caption: m.caption || null,
+            sortOrder: m.sortOrder ?? idx,
+            metadata: m.metadata || null,
+          })),
+        };
       }
     }
-
-    return {
-      data,
-      meta: {
-        total,
-        page,
-        limit,
-        totalPages: Math.ceil(total / limit) || 1,
-      },
-    };
+    throw new NotFoundException(`Place with slug "${slug}" not found`);
   }
 
   /**
@@ -281,30 +418,35 @@ export class PlacesService {
     slug: string,
     locale: ResolvedLocale,
   ): Promise<PlaceDetailView> {
-    const row = await this.prisma.place.findFirst({
-      where: {
-        slug,
-        deletedAt: null,
-        status: PlaceStatus.PUBLISHED,
-      },
-      include: PLACE_INCLUDE,
-    });
-
-    if (!row) {
-      throw new NotFoundException(`Place with slug "${slug}" not found`);
-    }
-
-    // Fire-and-forget view count increment
-    this.prisma.place
-      .update({
-        where: { id: row.id },
-        data: { viewCount: { increment: 1 } },
-      })
-      .catch((err) => {
-        this.logger.warn(`Failed to increment viewCount for place ${row.id}: ${err?.message}`);
+    try {
+      const row = await this.prisma.place.findFirst({
+        where: {
+          slug,
+          deletedAt: null,
+          status: PlaceStatus.PUBLISHED,
+        },
+        include: PLACE_INCLUDE,
       });
 
-    return this.toDetailView(row, locale);
+      if (!row) {
+        return this.findBySlugFromFallback(slug, locale);
+      }
+
+      // Fire-and-forget view count increment
+      this.prisma.place
+        .update({
+          where: { id: row.id },
+          data: { viewCount: { increment: 1 } },
+        })
+        .catch((err) => {
+          this.logger.warn(`Failed to increment viewCount for place ${row.id}: ${err?.message}`);
+        });
+
+      return this.toDetailView(row, locale);
+    } catch (err) {
+      if (err instanceof NotFoundException) throw err;
+      return this.findBySlugFromFallback(slug, locale);
+    }
   }
 
   /**

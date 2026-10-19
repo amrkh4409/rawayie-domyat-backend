@@ -80,12 +80,17 @@ import { ThrottlerStorageRedisService } from '@nest-lab/throttler-storage-redis'
     // by Redis so limits survive restarts and work across multiple processes.
     ThrottlerModule.forRootAsync({
       inject: [ConfigService],
-      useFactory: (config: ConfigService) => ({
-        throttlers: [{ ttl: 60_000, limit: 100 }],
-        storage: new ThrottlerStorageRedisService(
-          config.get<string>('REDIS_URL'),
-        ),
-      }),
+      useFactory: (config: ConfigService) => {
+        const redisUrl = config.get<string>('REDIS_URL');
+        const nodeEnv = config.get<string>('NODE_ENV', 'development');
+        return {
+          throttlers: [{ ttl: 60_000, limit: 100 }],
+          storage:
+            redisUrl && nodeEnv === 'production'
+              ? new ThrottlerStorageRedisService(redisUrl)
+              : undefined,
+        };
+      },
     }),
 
     PrismaModule,

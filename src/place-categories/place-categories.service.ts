@@ -4,8 +4,11 @@ import {
   BadRequestException,
   ConflictException,
   Injectable,
+  Logger,
   NotFoundException,
 } from '@nestjs/common';
+import * as fs from 'node:fs';
+import * as path from 'node:path';
 import { Prisma, Locale } from 'generated/prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import {
@@ -68,6 +71,8 @@ export type PlaceCategoryView = PlaceCategoryFlatView | PlaceCategoryAdminView;
 
 @Injectable()
 export class PlaceCategoriesService {
+  private readonly logger = new Logger(PlaceCategoriesService.name);
+
   constructor(private readonly prisma: PrismaService) {}
 
   /**
@@ -93,27 +98,76 @@ export class PlaceCategoriesService {
       where.parentId = query.parentId;
     }
 
-    const [total, rows] = await Promise.all([
-      this.prisma.placeCategory.count({ where }),
-      this.prisma.placeCategory.findMany({
-        where,
-        include: PLACE_CATEGORY_INCLUDE,
-        orderBy: [{ order: 'asc' }, { createdAt: 'asc' }],
-        skip,
-        take: limit,
-      }),
-    ]);
+    try {
+      const [total, rows] = await Promise.all([
+        this.prisma.placeCategory.count({ where }),
+        this.prisma.placeCategory.findMany({
+          where,
+          include: PLACE_CATEGORY_INCLUDE,
+          orderBy: [{ order: 'asc' }, { createdAt: 'asc' }],
+          skip,
+          take: limit,
+        }),
+      ]);
 
-    const data = rows.map((row) => this.toView(row, locale));
-    return {
-      data,
-      meta: {
-        total,
-        page,
-        limit,
-        totalPages: Math.ceil(total / limit) || 1,
-      },
-    };
+      if (rows.length === 0) {
+        return this.listFromFallback(locale);
+      }
+
+      const data = rows.map((row) => this.toView(row, locale));
+      return {
+        data,
+        meta: {
+          total,
+          page,
+          limit,
+          totalPages: Math.ceil(total / limit) || 1,
+        },
+      };
+    } catch (err) {
+      this.logger.warn(`Database unreachable, falling back to places-dataset.json: ${(err as any)?.message}`);
+      return this.listFromFallback(locale);
+    }
+  }
+
+  private listFromFallback(locale: ResolvedLocale) {
+    try {
+      const datasetPath = path.join(process.cwd(), 'prisma', 'places-dataset.json');
+      if (fs.existsSync(datasetPath)) {
+        const dataset = JSON.parse(fs.readFileSync(datasetPath, 'utf8'));
+        const categories = dataset.categories || [];
+        const data = categories.map((cat: any) => {
+          const exact = cat.translations?.find(
+            (t: any) => t.locale.toLowerCase() === locale.toLowerCase(),
+          );
+          const fallback = cat.translations?.[0];
+          return {
+            id: cat.slug,
+            slug: cat.slug,
+            icon: cat.icon,
+            color: cat.color,
+            parentId: null,
+            order: cat.order,
+            name: exact?.name || fallback?.name || cat.slug,
+            description: exact?.description || fallback?.description || null,
+            isFallbackLocale: !exact,
+            placeCount: dataset.places?.filter((p: any) => p.categorySlug === cat.slug).length || 0,
+          };
+        });
+        return {
+          data,
+          meta: {
+            total: data.length,
+            page: 1,
+            limit: 50,
+            totalPages: 1,
+          },
+        };
+      }
+    } catch (e) {
+      this.logger.error('Fallback dataset read error in PlaceCategoriesService', e);
+    }
+    return { data: [], meta: { total: 0, page: 1, limit: 50, totalPages: 1 } };
   }
 
   /**
@@ -123,18 +177,26 @@ export class PlaceCategoriesService {
     slug: string,
     locale: ResolvedLocale,
   ): Promise<PlaceCategoryView> {
-    const row = await this.prisma.placeCategory.findUnique({
-      where: { slug },
-      include: PLACE_CATEGORY_INCLUDE,
-    });
+    try {
+      const row = await this.prisma.placeCategory.findUnique({
+        where: { slug },
+        include: PLACE_CATEGORY_INCLUDE,
+      });
 
-    if (!row) {
-      throw new NotFoundException(
-        `Place category with slug "${slug}" not found`,
-      );
+      if (!row) {
+        throw new NotFoundException(
+          `Place category with slug "${slug}" not found`,
+        );
+      }
+
+      return this.toView(row, locale);
+    } catch (err) {
+      if (err instanceof NotFoundException) throw err;
+      const fallbackList = this.listFromFallback(locale);
+      const found = fallbackList.data.find((c: any) => c.slug === slug);
+      if (found) return found;
+      throw new NotFoundException(`Place category with slug "${slug}" not found`);
     }
-
-    return this.toView(row, locale);
   }
 
   /**

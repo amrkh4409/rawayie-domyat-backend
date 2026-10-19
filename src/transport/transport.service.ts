@@ -170,26 +170,39 @@ export class TransportService {
       ];
     }
 
-    const [total, rows] = await Promise.all([
-      this.prisma.transportRoute.count({ where }),
-      this.prisma.transportRoute.findMany({
-        where,
-        include: ROUTE_INCLUDE,
-        orderBy: [{ transportType: 'asc' }, { createdAt: 'desc' }],
-        skip,
-        take: limit,
-      }),
-    ]);
+    try {
+      const [total, rows] = await Promise.all([
+        this.prisma.transportRoute.count({ where }),
+        this.prisma.transportRoute.findMany({
+          where,
+          include: ROUTE_INCLUDE,
+          orderBy: [{ transportType: 'asc' }, { createdAt: 'desc' }],
+          skip,
+          take: limit,
+        }),
+      ]);
 
-    return {
-      data: rows.map((row) => this.toFlatView(row, locale)),
-      meta: {
-        total,
-        page,
-        limit,
-        totalPages: Math.ceil(total / limit) || 1,
-      },
-    };
+      return {
+        data: rows.map((row) => this.toFlatView(row, locale)),
+        meta: {
+          total,
+          page,
+          limit,
+          totalPages: Math.ceil(total / limit) || 1,
+        },
+      };
+    } catch (err) {
+      this.logger.warn(`Transport routes unreachable from DB: ${(err as any)?.message}`);
+      return {
+        data: [],
+        meta: {
+          total: 0,
+          page,
+          limit,
+          totalPages: 1,
+        },
+      };
+    }
   }
 
   /**

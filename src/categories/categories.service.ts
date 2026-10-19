@@ -120,7 +120,7 @@ export class CategoriesService {
     const page = query.page ?? 1;
     const limit = query.limit ?? 20;
 
-    const [rows, total] = await this.prisma.$transaction([
+    const [rows, total] = await Promise.all([
       this.prisma.category.findMany({
         include: CATEGORY_LIST_INCLUDE,
         orderBy: [{ order: 'asc' }, { createdAt: 'asc' }],

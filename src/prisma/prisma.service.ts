@@ -40,7 +40,10 @@ export class PrismaService
     // URL is only ever used by prisma.config.ts for CLI migrations, never
     // by the running app.
 
-    const adapter = new PrismaPg({ connectionString });
+    const adapter = new PrismaPg({
+      connectionString,
+      connectionTimeoutMillis: 2000,
+    });
 
     super({
       adapter,

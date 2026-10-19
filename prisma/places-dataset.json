@@ -1,0 +1,3088 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-10-19T11:00:00.000Z",
+  "categories": [
+    {
+      "slug": "tourism",
+      "icon": "landmark",
+      "color": "#0284C7",
+      "order": 1,
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "معالم وسياحة",
+          "description": "أهم المزارات والمعالم السياحية والتاريخية في دمياط ورأس البر"
+        },
+        {
+          "locale": "EN",
+          "name": "Tourism & Landmarks",
+          "description": "Iconic tourist and historical landmarks in Damietta and Ras El Bar"
+        }
+      ]
+    },
+    {
+      "slug": "hospitals",
+      "icon": "hospital",
+      "color": "#E11D48",
+      "order": 2,
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مستشفيات ومراكز طبية",
+          "description": "المستشفيات والمراكز الطبية والعيادات والطوارئ"
+        },
+        {
+          "locale": "EN",
+          "name": "Hospitals & Healthcare",
+          "description": "Hospitals, medical centers, clinics, and emergency rooms"
+        }
+      ]
+    },
+    {
+      "slug": "schools-universities",
+      "icon": "graduation-cap",
+      "color": "#8B5CF6",
+      "order": 3,
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مدارس وجامعات",
+          "description": "الجامعات والكليات والمعاهد والمدارس في محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Schools & Universities",
+          "description": "Universities, colleges, and educational institutes in Damietta"
+        }
+      ]
+    },
+    {
+      "slug": "furniture",
+      "icon": "armchair",
+      "color": "#D97706",
+      "order": 4,
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "أثاث وصناعات دمياطية",
+          "description": "معارض ومصانع الأثاث ومدينة دمياط للأثاث والحرف التراثية"
+        },
+        {
+          "locale": "EN",
+          "name": "Furniture & Crafts",
+          "description": "Furniture showrooms, Damietta Furniture City, and artisan workshops"
+        }
+      ]
+    },
+    {
+      "slug": "restaurants-cafes",
+      "icon": "utensils",
+      "color": "#10B981",
+      "order": 5,
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مطاعم وحلويات ومقاهي",
+          "description": "أشهر مطاعم الأسماك والحلويات الدمياطية والمقاهي"
+        },
+        {
+          "locale": "EN",
+          "name": "Restaurants & Confectioneries",
+          "description": "Famous seafood restaurants, traditional Damietta sweets, and cafes"
+        }
+      ]
+    },
+    {
+      "slug": "transportation",
+      "icon": "bus",
+      "color": "#6366F1",
+      "order": 6,
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مواقف ومحطات النقل",
+          "description": "مواقف الميكروباص، محطات القطار، ومعديات النيل"
+        },
+        {
+          "locale": "EN",
+          "name": "Transport Hubs & Stations",
+          "description": "Microbus terminals, railway stations, and Nile ferries"
+        }
+      ]
+    },
+    {
+      "slug": "government",
+      "icon": "building",
+      "color": "#475569",
+      "order": 7,
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مصالح ومقار حكومية",
+          "description": "المقار الإدارية، الهيئات العامة، المحاكم، والمصالح الخدمية"
+        },
+        {
+          "locale": "EN",
+          "name": "Government & Civic Entities",
+          "description": "Government headquarters, civic authorities, courthouses, and municipal services"
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "slug": "damietta-governorate-headquarters",
+      "categorySlug": "government",
+      "status": "PUBLISHED",
+      "latitude": 31.4150612,
+      "longitude": 31.8053773,
+      "phone": "0572223001",
+      "email": "contact@damietta.gov.eg",
+      "website": "https://damietta.gov.eg",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%E2%80%AD/@31.4150612,31.8053773,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e57c737d0665:0x36599f0399ab202!8m2!3d31.4150612!4d31.8053773!16s%2Fg%2F11c1np7rcz?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "00:00",
+          "closed": true
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "ديوان عام محافظة دمياط",
+          "shortDescription": "المقر الإداري والقيادي الأول لمحافظة دمياط المطل مباشرة على كورنيش النيل",
+          "description": "<p>يمثل <strong>ديوان عام محافظة دمياط</strong> المركز الإداري والسيادي الأسمى في المحافظة، ويقع في موقع استراتيجي مهيب على كورنيش النيل بمدينة دمياط. يضم المبنى مكتب المحافظ، والقيادات التنفيذية، وإدارات التخطيط العمراني وخدمة المواطنين والمشروعات القومية والتنموية.</p><p>يشكل الديوان المحور الرئيسي لإدارة شؤون مدن ومراكز المحافظة والتنسيق مع كافة الوزارات والمؤسسات التنموية لتعزيز مكانة دمياط كعاصمة للصناعة والحرف والتراث.</p>",
+          "address": "شارع كورنيش النيل، أمام حديقة الخالدين، مدينة دمياط",
+          "extraInfo": {
+            "services": [
+              "مكتب خدمة المواطنين",
+              "المركز التكنولوجي لخدمات المحافظة",
+              "إدارة الاستثمار والمناطق الصناعية"
+            ],
+            "accessibility": "مجهز بممرات لذوي الاحتياجات الخاصة ومصاعد داخلية"
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Damietta Governorate Headquarters",
+          "shortDescription": "The primary administrative seat and executive authority of Damietta Governorate overlooking the Nile Corniche",
+          "description": "<p>The <strong>Damietta Governorate Headquarters</strong> serves as the principal executive and civic administration center of the governorate. Situated prominently on the scenic Nile Corniche, it houses the Governor’s executive offices, urban planning directorates, and the integrated public services center.</p><p>As the civic heartbeat of the region, it drives major infrastructure, industrial modernization, and heritage preservation initiatives across all municipal districts.</p>",
+          "address": "Nile Corniche St, Opposite Al-Khalideen Park, Damietta City",
+          "extraInfo": {
+            "services": [
+              "Citizen Service Center",
+              "Government Technology Center",
+              "Industrial & Investment Directorate"
+            ],
+            "accessibility": "Accessible ramps and public elevators available"
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmpDu6Ds7mO6pdPlwF8OjRaaDjV3ma_Qj5xiTU3j8-5wf0b0e6yxdN3jL_Jfx3NCJrRv17lhQZu51oNIJjRHm1mnnooL3MQKXtHu-9fduHNNqEyMhC74qbtqffOc1fbZJDG1rX=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmpDu6Ds7mO6pdPlwF8OjRaaDjV3ma_Qj5xiTU3j8-5wf0b0e6yxdN3jL_Jfx3NCJrRv17lhQZu51oNIJjRHm1mnnooL3MQKXtHu-9fduHNNqEyMhC74qbtqffOc1fbZJDG1rX=w1600-h1000-k-no",
+          "title": "الواجهة المعمارية لديوان عام محافظة دمياط",
+          "caption": "مقر ديوان عام محافظة دمياط المطل على ضفاف النيل",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "damietta-courts-complex",
+      "categorySlug": "government",
+      "status": "PUBLISHED",
+      "latitude": 31.4139728,
+      "longitude": 31.8613812,
+      "phone": "0572260100",
+      "website": "https://jp.gov.eg",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AC%D9%85%D8%B9+%D9%85%D8%AD%D8%A7%D9%83%D9%85+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7+%D8%A8%D8%B4%D8%B7%D8%A7%E2%80%AD/@31.4139728,31.8613812,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9ef005ad26dbb:0x72ecc559a26bcaa2!8m2!3d31.4139728!4d31.8613812!16s%2Fg%2F11n3czw_gh?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "09:00",
+          "close": "15:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "09:00",
+          "close": "15:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "09:00",
+          "close": "15:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "09:00",
+          "close": "15:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "09:00",
+          "close": "15:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "09:00",
+          "close": "15:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "00:00",
+          "closed": true
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مجمع محاكم دمياط الابتدائية بشطا",
+          "shortDescription": "الصرح القضائي الأكبر بالمحافظة الذي يضم المحاكم الابتدائية والاستئناف والنيابات العامة",
+          "description": "<p>يعد <strong>مجمع محاكم دمياط بشطا</strong> الصرح العدلي الرئيسي في محافظة دمياط، ويشتمل على دوائر المحاكم الابتدائية، الاستئنافية، محاكم الأسرة، والنيابات الكلية والجزئية، ومكاتب الشهر العقاري والتوثيق المميكنة.</p><p>يتميز المجمع بتصميمه الحديث وقاعاته المتطورة المجهزة بأنظمة التقاضي الإلكتروني والربط الرقمي لخدمة المتقاضين والمحامين بيسر وسرعة.</p>",
+          "address": "طريق دمياط - بورسعيد، منطقة شطا، مدخل مدينة دمياط",
+          "extraInfo": {
+            "facilities": [
+              "قاعات محاكم رقمية",
+              "مكتب توثيق الشهر العقاري",
+              "استراحة المحامين",
+              "مواقف سيارات واسعة"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Damietta Courts Complex (Shata)",
+          "shortDescription": "The central judicial complex housing the primary courts, prosecution offices, and appeals tribunals",
+          "description": "<p>The <strong>Damietta Courts Complex</strong> in Shata is the judicial cornerstone of the governorate, accommodating the Primary Court, Court of Appeal, Family Court, Public Prosecution chambers, and notarization offices.</p><p>The modern complex integrates digital litigation systems, specialized hearing halls, and extensive citizen support infrastructure.</p>",
+          "address": "Damietta - Port Said Highway, Shata District, Damietta",
+          "extraInfo": {
+            "facilities": [
+              "Digital courtrooms",
+              "Notary public office",
+              "Attorneys lounge",
+              "Public parking lot"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Damietta_Security_Directorate.jpg",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Damietta_Security_Directorate.jpg",
+          "title": "مجمع المحاكم والعدالة بدمياط",
+          "caption": "الصرح القضائي الرئيسي في منطقة شطا بدمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "damietta-chamber-of-commerce",
+      "categorySlug": "government",
+      "status": "PUBLISHED",
+      "latitude": 31.415101,
+      "longitude": 31.8091391,
+      "phone": "0572322300",
+      "email": "info@damietta-coc.org.eg",
+      "website": "https://damietta-coc.org.eg",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%84%D8%BA%D8%B1%D9%81%D8%A9+%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D9%87+%D8%A8%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%E2%80%AD/@31.415101,31.8091391,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e5fb71137a27:0xf30a6a761a803eea!8m2!3d31.415101!4d31.8091391!16s%2Fg%2F11g_qrvhv4?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "00:00",
+          "closed": true
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "الغرفة التجارية المصرية بمحافظة دمياط",
+          "shortDescription": "المحرك الاقتصادي والتجاري الداعم لصناع الأثاث والتجار والأنشطة الاستثمارية منذ عام 1934",
+          "description": "<p>تأسست <strong>الغرفة التجارية بدمياط</strong> لتكون البيت الأول والداعم التاريخي لقطاع التجارة وصناعة الأثاث والحلويات والشحن البحري بمحافظة دمياط. تلعب الغرفة دوراً محورياً في دعم المصدرين، وتيسير المعاملات التجارية، وإصدار شهادات المنشأ والترخيص، وتنظيم المعارض الدولية الكبرى.</p><p>تضم الغرفة شُعباً متخصصة لأهم الحرف الدمياطية التراثية والصناعية وتعمل كحلقة وصل مع الأسواق العالمية والمؤسسات الاقتصادية.</p>",
+          "address": "ميدان سرور، حي أول، وسط مدينة دمياط",
+          "extraInfo": {
+            "divisions": [
+              "شعبة صناع الأثاث",
+              "شعبة الحلويات والمواد الغذائية",
+              "شعبة التصدير والاستيراد"
+            ],
+            "establishedYear": 1934
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Damietta Chamber of Commerce",
+          "shortDescription": "The premier economic institution advocating for Damietta artisans, furniture industrialists, and global traders since 1934",
+          "description": "<p>Established in 1934, the <strong>Damietta Chamber of Commerce</strong> represents the industrial and commercial vanguard of Damietta Governorate. It provides comprehensive trade verification, export licensing, dispute resolution, and international trade fair organizing.</p><p>The chamber hosts dedicated professional syndicates for furniture manufacturers, confectioners, and maritime shipping enterprises.</p>",
+          "address": "Sorour Square, 1st District, Downtown Damietta",
+          "extraInfo": {
+            "divisions": [
+              "Furniture Makers Division",
+              "Confectionery & Food Division",
+              "Export & Logistics Division"
+            ],
+            "establishedYear": 1934
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjbUxkwHsEBjO81pfqca1cys8JnLi6vJxGITol0qt3No0Vo3GkyEjz4gvmF7VZ_bLn6rDZLklr29AngY-zj9Tr42VhJj2M_TFlzfgvYExYJGMcmPKoqink7eVIttC9ZHe79yWw=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjbUxkwHsEBjO81pfqca1cys8JnLi6vJxGITol0qt3No0Vo3GkyEjz4gvmF7VZ_bLn6rDZLklr29AngY-zj9Tr42VhJj2M_TFlzfgvYExYJGMcmPKoqink7eVIttC9ZHe79yWw=w1600-h1000-k-no",
+          "title": "مقر الغرفة التجارية بميدان سرور",
+          "caption": "المقر التاريخي للغرفة التجارية المصرية بدمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "new-damietta-development-authority",
+      "categorySlug": "government",
+      "status": "PUBLISHED",
+      "latitude": 31.4402006,
+      "longitude": 31.683084,
+      "phone": "0572400100",
+      "website": "http://www.newcities.gov.eg",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D8%AC%D9%87%D8%A7%D8%B2+%D8%AA%D8%B9%D9%85%D9%8A%D8%B1+%D9%85%D8%AF%D9%8A%D9%86%D8%A9+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%E2%80%AD/@31.4402006,31.683084,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9ef8892d5fb83:0x95f0a32dce7d3e40!8m2!3d31.4402006!4d31.683084!16s%2Fg%2F11b5pj1msn?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "08:30",
+          "close": "15:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "00:00",
+          "closed": true
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "جهاز تنمية مدينة دمياط الجديدة",
+          "shortDescription": "الهيئة العمرانية المسؤولة عن تخطيط وتطوير مدينة دمياط الجديدة والمنطقة الصناعية والاستثمارية",
+          "description": "<p>يتبع <strong>جهاز تنمية مدينة دمياط الجديدة</strong> هيئة المجتمعات العمرانية الجديدة، وهو الجهة المسؤولة عن التطوير العمراني، شبكات المرافق، وتراخيص البناء، وتنمية المناطق الصناعية والسياحية والسكنية في المدينة الساحلية الواعدة.</p><p>يوفر الجهاز مركزاً تكنولوجياً متطوراً لمعاملات المواطنين والمستثمرين، ويقود خطط التوسع في مشروعات الإسكان والحدائق والممشى السياحي الشاطئي.</p>",
+          "address": "المنطقة المركزية الأولى، بجوار البنك الأهلي، مدينة دمياط الجديدة",
+          "extraInfo": {
+            "services": [
+              "تراخيص البناء والاستثمار",
+              "المركز التكنولوجي لخدمة المستثمرين",
+              "تخصيص الأراضي والوحدات"
+            ],
+            "jurisdiction": "مدينة دمياط الجديدة والمنطقة الصناعية"
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "New Damietta City Development Authority",
+          "shortDescription": "The urban development body overseeing master planning, municipal infrastructure, and industrial zones in New Damietta",
+          "description": "<p>Operating under Egypt’s New Urban Communities Authority, the <strong>New Damietta City Development Authority</strong> orchestrates master planning, public utilities, commercial investments, and coastal promenade development across New Damietta.</p><p>It features a fully digitized citizen service hall catering to residential communities and international industrial parks.</p>",
+          "address": "1st Central Commercial District, New Damietta City",
+          "extraInfo": {
+            "services": [
+              "Building & industrial licensing",
+              "Investor technology center",
+              "Land & housing allocations"
+            ],
+            "jurisdiction": "New Damietta City & Industrial Zone"
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2cm1YLfRE6wGOpq0orfgx2fzTfbc2vtDyUYcWRh-fe3Tm_VwUS_oLxLSp9a-DTzgOtGAMAbPkCZXSB_EnVUt_DxjOqFh129m59vA9VuKzD8NoDMbO1yjE2Erb8Ff-N9ygzM1eRw=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2cm1YLfRE6wGOpq0orfgx2fzTfbc2vtDyUYcWRh-fe3Tm_VwUS_oLxLSp9a-DTzgOtGAMAbPkCZXSB_EnVUt_DxjOqFh129m59vA9VuKzD8NoDMbO1yjE2Erb8Ff-N9ygzM1eRw=w1600-h1000-k-no",
+          "title": "مقر جهاز تنمية مدينة دمياط الجديدة",
+          "caption": "الصرح الإداري والخدمي في قلب مدينة دمياط الجديدة",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "damietta-passport-office",
+      "categorySlug": "government",
+      "status": "PUBLISHED",
+      "latitude": 31.4247774,
+      "longitude": 31.6801909,
+      "phone": "0572323450",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D9%83%D8%AA%D8%A8+%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%B2%D8%A7%D8%AA+-+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%E2%80%AD/@31.4247774,31.6801909,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e55c8e0e26e3:0xf22edb58c81250f6!8m2!3d31.4247774!4d31.6801909!16s%2Fg%2F1tl5_dvb?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "08:00",
+          "close": "14:30",
+          "closed": false
+        },
+        "sunday": {
+          "open": "08:00",
+          "close": "14:30",
+          "closed": false
+        },
+        "monday": {
+          "open": "08:00",
+          "close": "14:30",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "08:00",
+          "close": "14:30",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "08:00",
+          "close": "14:30",
+          "closed": false
+        },
+        "thursday": {
+          "open": "08:00",
+          "close": "14:30",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "00:00",
+          "closed": true
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "إدارة الجوازات والهجرة والجنسية بدمياط",
+          "shortDescription": "المقر النموذجي لتقديم خدمات استخراج وتجديد جوازات السفر والإقامات ورعاية شؤون الأجانب",
+          "description": "<p>تقدم <strong>إدارة الجوازات والهجرة والجنسية بدمياط</strong> التابعة لوزارة الداخلية منظومة خدمات مميكنة وسريعة لإصدار وتجديد جوازات السفر للمواطنين، ومنح وتجديد الإقامات للأجانب والمقيمين، وخدمات إثبات الجنسية ووثائق السفر البحرية للعاملين بأسطول الصيد والملاحة.</p>",
+          "address": "شارع الأعصر، بجوار قسم أول، مدينة دمياط",
+          "extraInfo": {
+            "services": [
+              "إصدار جوازات السفر الإلكترونية",
+              "تصاريح السفر والعمل",
+              "تأشيرات وإقامات الأجانب"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Damietta Passport & Immigration Office",
+          "shortDescription": "Specialized public civil service center handling international passport issuance, visas, and residence permits",
+          "description": "<p>The <strong>Damietta Passport and Immigration Office</strong> provides digitized services for electronic passport processing, foreign national residence permits, travel endorsements, and maritime transit credentials serving Damietta’s coastal workforce.</p>",
+          "address": "Al-Aasar St, Next to 1st Police Dept, Damietta City",
+          "extraInfo": {
+            "services": [
+              "Biometric passport issuance",
+              "Foreign residency permits",
+              "Maritime transit papers"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjfiBwYwrM9Zq9g8SArjCX7CbK9KAYgNxE6_BIWLqGpuE2EqxKWRE2roB3nF-VTlzUyMFKA8MCnRajSpmSD6FNkZO-AqnplYLumm66CI6eeQ9deYnrF1uTwYW7IOwAyA4y47L1=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjfiBwYwrM9Zq9g8SArjCX7CbK9KAYgNxE6_BIWLqGpuE2EqxKWRE2roB3nF-VTlzUyMFKA8MCnRajSpmSD6FNkZO-AqnplYLumm66CI6eeQ9deYnrF1uTwYW7IOwAyA4y47L1=w1600-h1000-k-no",
+          "title": "مكتب جوازات دمياط",
+          "caption": "مقر إدارة الجوازات والهجرة والجنسية بدمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "damietta-specialized-hospital",
+      "categorySlug": "hospitals",
+      "status": "PUBLISHED",
+      "latitude": 31.4371222,
+      "longitude": 31.8014193,
+      "phone": "0572322222",
+      "googleMapsUrl": "https://www.google.com/maps/place/Damietta+Specialized+Hospital/@31.4371222,31.8014193,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e55b6b1b03ed:0xeddbb62a258babae!8m2!3d31.4371222!4d31.8014193!16s%2Fg%2F11fxz6zknt?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "sunday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "monday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "thursday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مستشفى دمياط التخصصي",
+          "shortDescription": "صرح طبي حكومي متكامل يقدم خدمات الطوارئ والجراحات الدقيقة والرعاية المركزة وقسطرة القلب",
+          "description": "<p>يقدم <strong>مستشفى دمياط التخصصي</strong> التابع لأمانة المراكز الطبية المتخصصة خدمات علاجية وجراحية متقدمة لأبناء المحافظة، ويضم أقساماً متطورة للطوارئ، العناية المركزة، جراحة القلب، وقسطرة الأوعية الدموية والمخ والجهاز الهضمي.</p><p>يعتبر المستشفى مركز التحويل المرجعي الرئيسي لحالات الطوارئ والجراحات الحرجة بفضل كوادره الطبية الاستشارية وتجهيزاته التشخيصية الحديثة.</p>",
+          "address": "شارع الأعصر، كورنيش النيل، مدينة دمياط",
+          "extraInfo": {
+            "emergency24_7": true,
+            "icuAvailable": true,
+            "departments": [
+              "قسطرة القلب",
+              "جراحة المخ والأعصاب",
+              "جراحة الأوعية الدموية",
+              "طوارئ متقدمة"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Damietta Specialized Hospital",
+          "shortDescription": "Comprehensive public tertiary healthcare facility with 24/7 emergency, cardiac catheterization, and intensive care",
+          "description": "<p><strong>Damietta Specialized Hospital</strong> delivers high-level clinical and inpatient surgical care, equipped with advanced ICUs, cardiac catheterization suites, neurosurgery theaters, and full diagnostic imaging.</p><p>As a leading referral hub in Lower Egypt, it operates uninterrupted emergency and trauma resuscitation departments around the clock.</p>",
+          "address": "Al-Aasar St, Nile Corniche, Damietta",
+          "extraInfo": {
+            "emergency24_7": true,
+            "icuAvailable": true,
+            "departments": [
+              "Interventional Cardiology",
+              "Neurosurgery",
+              "Vascular Surgery",
+              "Level-1 Emergency"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfD6R3_mIRhV9Lk8E3sIwDY2HraAKLOPsaYg5xZGs02ZDIodxDtxD2MhrYRBpkAQk8oA8BYq01_UledIqiSquSG0Q1wRSU-3fmR0a1Y2mR1wRGgDm3P-DI4SoBzlxlHHCx4BAI=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfD6R3_mIRhV9Lk8E3sIwDY2HraAKLOPsaYg5xZGs02ZDIodxDtxD2MhrYRBpkAQk8oA8BYq01_UledIqiSquSG0Q1wRSU-3fmR0a1Y2mR1wRGgDm3P-DI4SoBzlxlHHCx4BAI=w1600-h1000-k-no",
+          "title": "مستشفى دمياط التخصصي",
+          "caption": "الصرح الطبي التخصصي على ضفاف النيل بدمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "damietta-oncology-center",
+      "categorySlug": "hospitals",
+      "status": "PUBLISHED",
+      "latitude": 31.4377198,
+      "longitude": 31.8022259,
+      "phone": "0572230300",
+      "website": "https://doc.gov.eg",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B9%D9%87%D8%AF+%D8%A7%D9%84%D8%A7%D9%88%D8%B1%D8%A7%D9%85+%D8%A8%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%E2%80%AD/@31.4377198,31.8022259,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e55aff7749b5:0x6a2e1eae08f448fb!8m2!3d31.4377198!4d31.8022259!16s%2Fg%2F11cfhvsp6?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "sunday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "monday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "thursday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مركز أورام دمياط (معهد الأورام)",
+          "shortDescription": "الصرح الطبي الإقليمي الأكبر لعلاج وجراحات الأورام والعلاج الإشعاعي والكيماوي في الدلتا",
+          "description": "<p>يعد <strong>مركز أورام دمياط</strong> واحداً من أبرز وأحدث الصروح الطبية التخصصية التابعة لوزارة الصحة في مصر، حيث يقدم بروتوكولات علاج الأورام المتكاملة بالمجان ووفق أحدث المعايير الدولية.</p><p>يضم المركز وحدات متطورة للعلاج الإشعاعي الموجه بالمسرعات الخطية، وحدات العلاج الكيماوي اليومي، غرف عمليات جراحية للأورام، ووحدة الكشف المبكر والمسح الذري (PET-CT).</p>",
+          "address": "الشارع الحربي، امتداد كورنيش النيل، منطقة الأعصر، دمياط",
+          "extraInfo": {
+            "specialties": [
+              "العلاج الإشعاعي المسرّع",
+              "العلاج الكيماوي والمناعي",
+              "جراحة أورام الأطفال والبالغين",
+              "المسح الذري والتشخيص المبكر"
+            ],
+            "emergency24_7": true
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Damietta Oncology Center",
+          "shortDescription": "The premier regional cancer institute providing advanced oncology surgery, chemotherapy, and radiotherapy",
+          "description": "<p><strong>Damietta Oncology Center</strong> is a prominent government oncology institute delivering comprehensive, evidence-based cancer therapeutics for patients across the Nile Delta.</p><p>Equipped with state-of-the-art linear accelerators, nuclear medicine PET-CT scanning, specialized oncologic surgical theaters, and dedicated pediatric oncology wings.</p>",
+          "address": "Harby St, Nile Corniche Extension, Al-Aasar, Damietta",
+          "extraInfo": {
+            "specialties": [
+              "Radiation Oncology",
+              "Medical & Immuno-Oncology",
+              "Surgical Oncology",
+              "PET-CT Nuclear Medicine"
+            ],
+            "emergency24_7": true
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvVVls0r61rMuaoSA-0xhAY9IDyaSNb_F_PlqYUR2H6ve0CYbEPeNxz9ttZNUgMM90pgfB5cSjtBAI2LXapYMK_Epak7FI40XSk0KsNpHyJrbhYfHW4UGaZLKOYzbM-IrijL83=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvVVls0r61rMuaoSA-0xhAY9IDyaSNb_F_PlqYUR2H6ve0CYbEPeNxz9ttZNUgMM90pgfB5cSjtBAI2LXapYMK_Epak7FI40XSk0KsNpHyJrbhYfHW4UGaZLKOYzbM-IrijL83=w1600-h1000-k-no",
+          "title": "مركز أورام دمياط",
+          "caption": "الصرح التخصصي لعلاج الأورام بدمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "damietta-general-hospital",
+      "categorySlug": "hospitals",
+      "status": "PUBLISHED",
+      "latitude": 31.4143242,
+      "longitude": 31.8054767,
+      "phone": "0572223400",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7+%D8%A7%D9%84%D8%B9%D8%A7%D9%85%E2%80%AD/@31.4143242,31.8054767,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e57bfce038e5:0x67fe183cb787325c!8m2!3d31.4143242!4d31.8054767!16s%2Fg%2F11b6tbcpg4?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "sunday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "monday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "thursday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مستشفى دمياط العام",
+          "shortDescription": "المستشفى المركزي التاريخي الذي يقدم الرعاية الطبية الشاملة وأقسام الطوارئ والولادة والغسيل الكلوي",
+          "description": "<p>يعتبر <strong>مستشفى دمياط العام</strong> من أعرق المؤسسات الصحية في المحافظة، ويخدم مئات الآلاف من سكان مدينة دمياط والقرى المجاورة. يضم أقساماً متكاملة للاستقبال والطوارئ، العظام، الباطنة، الحضانات، الغسيل الكلوي، وجراحة الأطفال والنساء والتوليد.</p>",
+          "address": "ميدان باب الحرس، الشارع الحربي، مدينة دمياط",
+          "extraInfo": {
+            "emergency24_7": true,
+            "facilities": [
+              "وحدة غسيل كلوي",
+              "حضانات مبتسرين",
+              "بنك دم إقليمي",
+              "طوارئ حوادث"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Damietta General Hospital",
+          "shortDescription": "Landmark public hospital providing comprehensive acute clinical care, hemodialysis, and 24/7 trauma response",
+          "description": "<p><strong>Damietta General Hospital</strong> is a foundational healthcare landmark serving the general population of Damietta with comprehensive inpatient, outpatient, maternity, hemodialysis, and emergency trauma facilities.</p>",
+          "address": "Bab El-Haras Square, Harby St, Damietta City",
+          "extraInfo": {
+            "emergency24_7": true,
+            "facilities": [
+              "Dialysis wing",
+              "Neonatal intensive care",
+              "Blood bank",
+              "Trauma center"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4-AXc6djUAwFI825M9bxoeJJ5JKVcPSABlwf_ZE_lw7h2UnKgh-714hqCICBs3Hw59_e2UlQYUMwUyaATOuBXgrTNMuDXtVs9DI6Phba-bcHAUcpMPNbQ_m0ZKORAIxe6d37avw=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4-AXc6djUAwFI825M9bxoeJJ5JKVcPSABlwf_ZE_lw7h2UnKgh-714hqCICBs3Hw59_e2UlQYUMwUyaATOuBXgrTNMuDXtVs9DI6Phba-bcHAUcpMPNbQ_m0ZKORAIxe6d37avw=w1600-h1000-k-no",
+          "title": "مستشفى دمياط العام",
+          "caption": "أحد أعرق الصروح العلاجية العامة في محافظة دمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "al-azhar-university-hospital-damietta",
+      "categorySlug": "hospitals",
+      "status": "PUBLISHED",
+      "latitude": 31.4276889,
+      "longitude": 31.6833054,
+      "phone": "0572402100",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89+%D8%AC%D8%A7%D9%85%D8%B9%D8%A9+%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%E2%80%AD/@31.4276889,31.6833054,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e3b0d001b819:0x4632dfafa6eb4630!8m2!3d31.4276889!4d31.6833054!16s%2Fg%2F11r89xtvb?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "sunday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "monday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "thursday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مستشفى كلية الطب بجامعة الأزهر بدمياط الجديدة",
+          "shortDescription": "مجمع استشفائي وبحثي أكاديمي متطور يضم نخبة أساتذة الطب وجراحات المناظير والتخصصات الدقيقة",
+          "description": "<p>يقدم <strong>مستشفى جامعة الأزهر بدمياط الجديدة</strong> رعاية طبية وأكاديمية فائقة التطور، حيث يجمع بين الخبرات السريرية لأساتذة كلية الطب بجامعة الأزهر والتقنيات العلاجية الحديثة. يشتمل على مراكز لجراحة القلب والمفتوح، زراعة الكلى، جراحة المناظير المتقدمة، وقسم حروق متكامل.</p>",
+          "address": "الحي الثاني، بجوار الحرم الجامعي، مدينة دمياط الجديدة",
+          "extraInfo": {
+            "emergency24_7": true,
+            "teachingHospital": true,
+            "facilities": [
+              "غرف عمليات كبسولة رقمية",
+              "عناية مركزة تخصصية",
+              "معامل جينية وتحاليل دقيقة"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Al-Azhar University Hospital (New Damietta)",
+          "shortDescription": "Major university teaching hospital delivering specialized clinical care, academic research, and complex surgeries",
+          "description": "<p><strong>Al-Azhar University Hospital</strong> in New Damietta is a leading academic medical center blending elite professorial clinical teams with state-of-the-art diagnostic and surgical technologies, including advanced laparoscopy, cardiothoracic surgery, and organ transplantation units.</p>",
+          "address": "2nd District, University Campus Zone, New Damietta",
+          "extraInfo": {
+            "emergency24_7": true,
+            "teachingHospital": true,
+            "facilities": [
+              "Digital capsule operating rooms",
+              "Specialized intensive care",
+              "Genetics lab"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLccU9OUonWqK0P0u5VE9E0vbCZoedvSXw_mvS4H0irmklK41BGdAfAJ1GJSiqvKu9RnPIJikN3nzg_elvXprzjHqPiUQfMLnVXDORIKTvu5ICT1cgQHy4LCsF_d5juORXhkidhD=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLccU9OUonWqK0P0u5VE9E0vbCZoedvSXw_mvS4H0irmklK41BGdAfAJ1GJSiqvKu9RnPIJikN3nzg_elvXprzjHqPiUQfMLnVXDORIKTvu5ICT1cgQHy4LCsF_d5juORXhkidhD=w1600-h1000-k-no",
+          "title": "مستشفى الأزهر الجامعي بدمياط الجديدة",
+          "caption": "الصرح الاستشفائي الجامعي المتقدم",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "ras-el-bar-central-hospital",
+      "categorySlug": "hospitals",
+      "status": "PUBLISHED",
+      "latitude": 31.5159309,
+      "longitude": 31.8356207,
+      "phone": "0572522100",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89+%D8%B1%D8%A3%D8%B3+%D8%A7%D9%84%D8%A8%D8%B1+%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%89%E2%80%AD/@31.5159309,31.8356207,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9f0c9b133f481:0x45fabe96cf1c1a!8m2!3d31.5159309!4d31.8356207!16s%2Fg%2F1tgld1sw?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "sunday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "monday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "thursday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مستشفى رأس البر المركزي",
+          "shortDescription": "المركز الاستشفائي المتقدم لخدمة رواد مصيف رأس البر وسكان المدينة بحالات الطوارئ والعناية المركزة",
+          "description": "<p>يقدم <strong>مستشفى رأس البر المركزي</strong> خدمات طبية عاجلة وموسمية لخدمة ملايين الزوار والمصطافين وسكان مدينة رأس البر الساحلية، مع تركيز خاص على طوارئ الشواطئ، الإنعاش، العناية المركزة، والعيادات الخارجية متعددة التخصصات.</p>",
+          "address": "شارع 109، بالقرب من المدخل الرئيسي، مدينة رأس البر",
+          "extraInfo": {
+            "emergency24_7": true,
+            "facilities": [
+              "طوارئ شاطئية وبحرية",
+              "عناية مركزة",
+              "قسم أشعة ومعامل"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Ras El Bar Central Hospital",
+          "shortDescription": "Essential seaside emergency healthcare facility catering to residents and summer visitors in Ras El Bar",
+          "description": "<p><strong>Ras El Bar Central Hospital</strong> provides 24/7 urgent medical intervention, coastal resuscitation, intensive care, and seasonal outpatient services accommodating the prominent Mediterranean resort city.</p>",
+          "address": "Street 109, Near Main Gate, Ras El Bar",
+          "extraInfo": {
+            "emergency24_7": true,
+            "facilities": [
+              "Coastal trauma emergency",
+              "Intensive care",
+              "Radiology & lab wing"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQH6QsjKcxSs0a4yhaRKM6ABlJz8S-fiqtvHuiaM2wDhXBHcHP5SN-krVdBTkI8OWkCp_eg_hB3_wiKHAF5G2TjWvNZqxIA473EfzhkHh5lIF6XL195j2MVWM1AF2h24YsUX-oRwvmu4k=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQH6QsjKcxSs0a4yhaRKM6ABlJz8S-fiqtvHuiaM2wDhXBHcHP5SN-krVdBTkI8OWkCp_eg_hB3_wiKHAF5G2TjWvNZqxIA473EfzhkHh5lIF6XL195j2MVWM1AF2h24YsUX-oRwvmu4k=w1600-h1000-k-no",
+          "title": "مستشفى رأس البر المركزي",
+          "caption": "الصرح الطبي لخدمة رواد مدينة رأس البر",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "damietta-furniture-city",
+      "categorySlug": "furniture",
+      "status": "PUBLISHED",
+      "latitude": 31.40089,
+      "longitude": 31.8800143,
+      "phone": "0572290000",
+      "email": "info@dfc.eg",
+      "website": "https://dfc.eg",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B9%D8%B1%D8%B6+%D9%85%D8%AF%D9%8A%D9%86%D8%A9+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7+%D9%84%D9%84%D8%A3%D8%AB%D8%A7%D8%AB%E2%80%AD/@31.40089,31.8800143,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9efe7d976b73d:0xd94418b9e4ae2eef!8m2!3d31.40089!4d31.8800143!16s%2Fg%2F11sgkn6wc2?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "09:00",
+          "close": "21:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "09:00",
+          "close": "21:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "09:00",
+          "close": "21:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "09:00",
+          "close": "21:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "09:00",
+          "close": "21:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "09:00",
+          "close": "21:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "13:00",
+          "close": "21:00",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مدينة دمياط للأثاث (DFC)",
+          "shortDescription": "عاصمة صناعة وتصدير الأثاث في الشرق الأوسط وأكبر مجمع صناعي وتجاري تخصصي على مساحة 331 فداناً",
+          "description": "<p>تعد <strong>مدينة دمياط للأثاث (DFC)</strong> المشروع القومي والصناعي الأضخم في قطاع الأثاث والصناعات الخشبية في مصر والشرق الأوسط. أقيمت المدينة في منطقة شطا على مساحة 331 فداناً لتجمع بين ورش صغار الحرفيين، المصانع الكبرى، مركز تكنولوجيا الأثاث والتدريب المتقدم، ومعارض التسوق العالمية المفتوحة للجمهور.</p><p>تجسد المدينة ملحمة تطوير الحرفة الدمياطية المتوارثة عبر الأجيال نحو التصنيع الذكي، الجودة العالمية، والتصدير الدولي لجميع أنحاء العالم.</p>",
+          "address": "تقاطع الطريق الدولي الساحلي مع طريق بورسعيد، منطقة شطا، دمياط",
+          "extraInfo": {
+            "area": "331 فداناً",
+            "features": [
+              "مركز تكنولوجيا الأثاث الدولي",
+              "أكبر مول ومعارض تسوق أثاث",
+              "معامل فحص الجودة المعتمدة",
+              "ورش تدريب وحرف يدوية"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Damietta Furniture City (DFC)",
+          "shortDescription": "The modern industrial and design capital for furniture manufacturing, testing laboratories, and global exports",
+          "description": "<p><strong>Damietta Furniture City (DFC)</strong> is Egypt’s premier specialized industrial city dedicated to wood manufacturing and design innovation. Spanning 331 acres in Shata, it integrates over 1,500 artisan workshops, large industrial complexes, international showrooms, and certified furniture testing laboratories.</p><p>DFC bridges Damietta’s rich generational woodworking heritage with modern CAD/CAM manufacturing, supporting global export quality.</p>",
+          "address": "International Coastal Rd & Port Said Highway Junction, Shata, Damietta",
+          "extraInfo": {
+            "area": "331 acres",
+            "features": [
+              "International Furniture Tech Center",
+              "Extensive retail showroom mall",
+              "Certified QA testing labs",
+              "Artisan training academies"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcu4f2vLU4Gt7bjIXn2tN4BIun-BkBatHCKVkBm0vTizz1LgZaUEWP08n21RN7uk1PBw5pwzWNC8hkXfKsRAVgGqusB_8PV0RKyasgQEvkz0kjRiPmn8Dyyu7uud-Uj0jIA-qi7=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcu4f2vLU4Gt7bjIXn2tN4BIun-BkBatHCKVkBm0vTizz1LgZaUEWP08n21RN7uk1PBw5pwzWNC8hkXfKsRAVgGqusB_8PV0RKyasgQEvkz0kjRiPmn8Dyyu7uud-Uj0jIA-qi7=w1600-h1000-k-no",
+          "title": "معارض مدينة دمياط للأثاث",
+          "caption": "تصاميم وأثاث راقٍ بمدينة دمياط للأثاث بشطا",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "abdel-rahim-mostafa-furniture-district",
+      "categorySlug": "furniture",
+      "status": "PUBLISHED",
+      "latitude": 31.4224665,
+      "longitude": 31.8132734,
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B7%D8%B9%D9%85+%D9%88+%D8%AD%D8%A7%D8%AA%D9%8A+%D9%85%D8%B5%D8%B7%D9%81%D9%8A+%D9%84%D9%84%D9%85%D8%B4%D9%88%D9%8A%D8%A7%D8%AA%E2%80%AD/@31.4224665,31.8323278,15z/data=!4m10!1m2!2m1!1z2LTYp9ix2Lkg2LnYqNivINin2YTYsdit2YrZhSDZhdi12LfZgdmJINiv2YXZitin2Lc!3m6!1s0x14f9ef8a3239335d:0x30a26af921b2393f!8m2!3d31.4224665!4d31.8132734!15sCjLYtNin2LHYuSDYudio2K8g2KfZhNix2K3ZitmFINmF2LXYt9mB2Ykg2K_ZhdmK2KfYt1o0IjLYtNin2LHYuSDYudio2K8g2KfZhNix2K3ZitmFINmF2LXYt9mB2Ykg2K_ZhdmK2KfYt5IBE2JhcmJlY3VlX3Jlc3RhdXJhbnTgAQA!16s%2Fg%2F11hckdh3_3?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "10:00",
+          "close": "23:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "10:00",
+          "close": "23:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "10:00",
+          "close": "23:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "10:00",
+          "close": "23:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "10:00",
+          "close": "23:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "10:00",
+          "close": "23:30",
+          "closed": false
+        },
+        "friday": {
+          "open": "13:30",
+          "close": "23:30",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "شارع عبد الرحيم مصطفى ومعارض الأثاث الكبرى",
+          "shortDescription": "الشريان التجاري التاريخي لمعارض الأثاث الكلاسيكي والمودرن والمشغولات الخشبية الفاخرة بدمياط",
+          "description": "<p>يعتبر <strong>شارع عبد الرحيم مصطفى</strong> والشوارع المحيطة به (كشارع الجلاء والشارع التجاري) الوجهة الأولى والمفضلة للعرائس والباحثين عن أرقى أطقم الصالونات وغرف النوم والسفرة والأنتيكات المحفورة يدوياً في قلب دمياط.</p><p>يضم الشارع مئات المعارض المرموقة التي تتوارث إتقان خشب الزان الروماني، والتطعيم بالصدف، والأويما الدقيقة التي اشتهرت بها أيادي الحرفيين الدمياطة عالمياً.</p>",
+          "address": "شارع عبد الرحيم مصطفى، متفرع من شارع الجلاء، وسط دمياط",
+          "extraInfo": {
+            "products": [
+              "صالونات كلاسيك وألترا مودرن",
+              "غرف نوم وسفرة",
+              "أويما وحفر يدوي دقيق",
+              "أنتيكات وتحف خشبية"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Abdel Rahim Mostafa Commercial Furniture District",
+          "shortDescription": "Damietta's historic downtown furniture boulevard hosting premier showrooms of classic and contemporary woodwork",
+          "description": "<p>The <strong>Abdel Rahim Mostafa Furniture District</strong> represents the bustling retail soul of Damietta's furniture legacy. Crowded with multi-story showrooms, it is the primary destination for bespoke classic dining suites, modern bedroom sets, and ornate hand-carved salon furniture made from premium natural beechwood.</p>",
+          "address": "Abdel Rahim Mostafa St, Off El-Galaa St, Central Damietta",
+          "extraInfo": {
+            "products": [
+              "Classic French & Ultra-Modern salons",
+              "Bespoke bedroom & dining suites",
+              "Handmade wood carvings",
+              "Artisan wooden artifacts"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe18NeJL7N7Ej7OxsEyvk9EFYOB9zOjf2J85ePGDnGzN3FtdBG_XqV5rn8ZY80wo6Sr9wPBaNP0RLVhYDIAGO40Tp_2vXllPB4FrXGVOvtwu1miTQjyX8kY2jXPmo1vdbW04YFD2Q=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe18NeJL7N7Ej7OxsEyvk9EFYOB9zOjf2J85ePGDnGzN3FtdBG_XqV5rn8ZY80wo6Sr9wPBaNP0RLVhYDIAGO40Tp_2vXllPB4FrXGVOvtwu1miTQjyX8kY2jXPmo1vdbW04YFD2Q=w1600-h1000-k-no",
+          "title": "أفخر صالات عرض الأثاث بدمياط",
+          "caption": "تصميمات دمياطية تجمع الأصالة والمعاصرة",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "ezbet-el-borg-shipbuilding-yards",
+      "categorySlug": "furniture",
+      "status": "PUBLISHED",
+      "latitude": 31.4971158,
+      "longitude": 31.8325406,
+      "googleMapsUrl": "https://www.google.com/maps/place/%D8%B5%D9%84%D8%A7%D8%AD+%D8%A7%D9%84%D8%B3%D9%85%D8%A8%D8%B3%D9%83%D8%A7%D9%86%D9%89+%D9%84%D8%A8%D9%86%D8%A7%D8%A1+%D8%A7%D9%84%D8%B3%D9%81%D9%86+%D9%88%D8%A7%D9%84%D9%8A%D8%AE%D9%88%D8%AA%E2%80%AD/@31.4971158,31.8373042,17z/data=!4m10!1m2!2m1!1z2KrYsdiz2KfZhtipINio2YbYp9ihINin2YTYs9mB2YYg2LnYstio2Kkg2KfZhNio2LHYrCDYr9mF2YrYp9i3!3m6!1s0x14f9ef8a2a4f045d:0x83371c32fa338ac7!8m2!3d31.4971158!4d31.8325406!15sCj_Yqtix2LPYp9mG2Kkg2KjZhtin2KEg2KfZhNiz2YHZhiDYudiy2KjYqSDYp9mE2KjYsdisINiv2YXZitin2LdaQSI_2KrYsdiz2KfZhtipINio2YbYp9ihINin2YTYs9mB2YYg2LnYstio2Kkg2KfZhNio2LHYrCDYr9mF2YrYp9i3kgEIc2hpcHlhcmSaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVUTFiWEoxYzFaUkVBReABAPoBBAgAEDs!16s%2Fg%2F1vk487jg?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "07:00",
+          "close": "18:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "07:00",
+          "close": "18:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "07:00",
+          "close": "18:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "07:00",
+          "close": "18:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "07:00",
+          "close": "18:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "07:00",
+          "close": "18:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "07:00",
+          "close": "12:00",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "ترسانة صناعة السفن واليخوت التراثية بعزبة البرج",
+          "shortDescription": "عاصمة صناعة أساطيل وسفن الصيد واليخوت الخشبية والمعدنية الفاخرة الأكبر في مصر والبحر المتوسط",
+          "description": "<p>تمثل <strong>ترسانة بناء السفن واليخوت بعزبة البرج</strong> قلعة صناعية وتراثية نادرة على مستوى العالم. تشتهر المدينة بامتلاك وتصنيع ما يقارب 60% من أسطول الصيد البحري المصري، وتضم ورشاً وترسانات متوارثة لتشييد أضخم سفن الصيد بالجر والشنشولا واليخوت السياحية الفاخرة المصدرة لمختلف دول العالم.</p><p>تعتمد هذه الصناعة على عبقرية الحرفي الدمياطي في التعامل مع أخشاب التوت والسنط والماهوجني والحديد الصلب دون الحاجة لمخططات رقمية معقدة في تناغم هندسي أسطوري.</p>",
+          "address": "مرسى ترسانة السفن، كورنيش النيل، مدينة عزبة البرج",
+          "extraInfo": {
+            "craftType": "بناء سفن خشبية ومعدنية ويخوت سياحية",
+            "fleetShare": "أكثر من 60% من أسطول الصيد البحري المصري"
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Ezbet El Borg Ship & Yacht Building Yards",
+          "shortDescription": "Egypt’s foremost maritime shipbuilding community crafting ocean trawlers, classic wooden vessels, and luxury yachts",
+          "description": "<p>The <strong>Shipbuilding Yards of Ezbet El Borg</strong> house the legendary maritime artisan force responsible for over 60% of Egypt’s commercial fishing fleet. Master shipwrights craft deep-sea trawlers, sailing vessels, and customized luxury pleasure yachts exported across the Mediterranean and Gulf waters.</p>",
+          "address": "Shipyard Basin, Nile Corniche, Ezbet El Borg",
+          "extraInfo": {
+            "craftType": "Commercial trawlers, wooden schooners & luxury motor yachts",
+            "fleetShare": "Constructs over 60% of Egypt's marine fleet"
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc-srk4hQhb1VwgYVYHcbnxsR3mpwC3KzJir5dlyMSlQTUgyjRKu2AjAoIur4e37cjuEF8kXkXg1Ny8PrLQd-YOtjg2KH9aAdfk8n4vvJL_7hE7c_vsylFz_khTX0k9M6Xjb4Ct=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc-srk4hQhb1VwgYVYHcbnxsR3mpwC3KzJir5dlyMSlQTUgyjRKu2AjAoIur4e37cjuEF8kXkXg1Ny8PrLQd-YOtjg2KH9aAdfk8n4vvJL_7hE7c_vsylFz_khTX0k9M6Xjb4Ct=w1600-h1000-k-no",
+          "title": "ترسانة بناء السفن بعزبة البرج",
+          "caption": "هياكل السفن العملاقة قيد الإنشاء على ضفاف النيل",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "damietta-furniture-syndicate-showroom",
+      "categorySlug": "furniture",
+      "status": "PUBLISHED",
+      "latitude": 31.4057174,
+      "longitude": 31.8184185,
+      "phone": "0572326700",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%84%D8%A3%D8%AB%D8%A7%D8%AB+%D8%A7%D9%84%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%D9%8A%E2%80%AD/@31.4057174,31.8946362,13z/data=!4m10!1m2!2m1!1z2YbZgtin2KjYqSDYtdmG2KfYuSDYp9mE2KPYq9in2Ksg2K_ZhdmK2KfYtw!3m6!1s0x14f9ef9ccc392399:0xad6d7bcdf52b2753!8m2!3d31.4057174!4d31.8184185!15sCivZhtmC2KfYqNipINi12YbYp9i5INin2YTYo9ir2KfYqyDYr9mF2YrYp9i3Wi0iK9mG2YLYp9io2Kkg2LXZhtin2Lkg2KfZhNij2KvYp9irINiv2YXZitin2LeSAQ9mdXJuaXR1cmVfc3RvcmWaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTTVNV0Z4YzBwUkVBReABAPoBBAgAEBM!16s%2Fg%2F11gf95zdg9?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "09:30",
+          "close": "22:30",
+          "closed": false
+        },
+        "sunday": {
+          "open": "09:30",
+          "close": "22:30",
+          "closed": false
+        },
+        "monday": {
+          "open": "09:30",
+          "close": "22:30",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "09:30",
+          "close": "22:30",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "09:30",
+          "close": "22:30",
+          "closed": false
+        },
+        "thursday": {
+          "open": "09:30",
+          "close": "22:30",
+          "closed": false
+        },
+        "friday": {
+          "open": "14:00",
+          "close": "22:30",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "المعرض الدائم لنقابة صناع الأثاث بدمياط",
+          "shortDescription": "منصة عرض رسمية تجمع أرقى إبداعات كبار النجارين الحرفيين والتصاميم اليدوية المعتمدة",
+          "description": "<p>يقدم <strong>المعرض الدائم لنقابة صناع الأثاث</strong> تشكيلة واسعة من الأثاث المصنع بأيدي كبار شيوخ الصنعة بدمياط بأسعار عادلة وبشهادة ضمان معتمدة من النقابة. تهدف هذه المنصة لحماية حقوق المشتري ودعم الورش الصغيرة والحرفيين المستقلين.</p>",
+          "address": "شارع كورنيش النيل، أمام كوبري دمياط القديم، دمياط",
+          "extraInfo": {
+            "features": [
+              "ضمان نقابي معتمد",
+              "أسعار من الصانع للمستهلك مباشرة",
+              "تصاميم خشب طبيعي 100%"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Damietta Furniture Makers Syndicate Showroom",
+          "shortDescription": "Official guild exhibition hall showcasing certified handcrafted joinery and masterpieces by master artisans",
+          "description": "<p>The <strong>Damietta Furniture Makers Syndicate Showroom</strong> exhibits certified woodwork directly from independent master carpenters, offering transparent pricing, genuine natural timber certifications, and artisan provenance.</p>",
+          "address": "Nile Corniche St, Near Old Bridge, Damietta",
+          "extraInfo": {
+            "features": [
+              "Guild quality warranty",
+              "Direct artisan-to-consumer pricing",
+              "100% solid timber"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcroFKbzHFqiNH_Gfan8i3HGs-u_EPRKCino7d4UsbrCzIUAAtsuoK6gsGm33ypH8fdssWpiWA0VNlp0OZJNcdBwIs86Ff_QQSPmw9maE0q9Kx53dMbZ6L9cC4p9bYwAKY6Aek=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcroFKbzHFqiNH_Gfan8i3HGs-u_EPRKCino7d4UsbrCzIUAAtsuoK6gsGm33ypH8fdssWpiWA0VNlp0OZJNcdBwIs86Ff_QQSPmw9maE0q9Kx53dMbZ6L9cC4p9bYwAKY6Aek=w1600-h1000-k-no",
+          "title": "إبداعات نقابة صناع الأثاث",
+          "caption": "أرقى المنتجات الخشبية المعتمدة",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "elbadry-sweets-damietta",
+      "categorySlug": "restaurants-cafes",
+      "status": "PUBLISHED",
+      "latitude": 31.4266376,
+      "longitude": 31.8042813,
+      "phone": "0572322191",
+      "website": "https://elbadrypastry.com",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA+%D8%A7%D9%84%D8%A8%D8%AF%D8%B1%D9%8A+%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4+%D8%A7%D9%84%D9%86%D9%8A%D9%84%E2%80%AD/@31.4266376,31.8042813,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9ef882d71e457:0x1c13188527ff0c94!8m2!3d31.4266376!4d31.8042813!16s%2Fg%2F11cs3g63jq?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "08:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "08:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "08:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "08:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "08:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "08:00",
+          "close": "02:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "08:00",
+          "close": "02:00",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "حلويات البدري (تأسس عام 1910)",
+          "shortDescription": "القلعة التراثية الأشهر لصناعة المشبك الدمياطي الذهبي والحلويات الشرقية الفاخرة منذ أكثر من قرن",
+          "description": "<p>تعتبر <strong>حلويات البدري</strong> العلامة التجارية الأكثر عراقة وشهرة في تاريخ صناعة الحلويات بمحافظة دمياط منذ تأسيسها عام 1910. تشتهر البدري بتقديم <em>المشبك الدمياطي الأصلي</em> بطبقاته الذهبية المقرمشة وتوازنه المتقن، إلى جانب البسبوسة الدمياطية بالقشطة، البقلاوة، الفطير المشلتت، وحلاوة المولد.</p><p>يمثل المحل محطة أساسية وإلزامية لكل زائر ومسافر عبر دمياط لاقتناء هدايا المشبك التراثية الفاخرة.</p>",
+          "address": "شارع ثروت، بجوار مسجد المتبولي والكوبري العلوي، مدينة دمياط",
+          "extraInfo": {
+            "foundedYear": 1910,
+            "signatureProducts": [
+              "المشبك الدمياطي الذهبي المقرمش",
+              "بسبوسة بالمكسرات والقشطة البلدي",
+              "فطير مشلتت دمياطي بالزبد الفلاحي"
+            ],
+            "rating": "4.8/5"
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Elbadry Sweets (Est. 1910)",
+          "shortDescription": "The historic pioneer of authentic crunchy Damietta Meshabbak and premier oriental pastries for over a century",
+          "description": "<p>Founded in 1910, <strong>Elbadry Sweets</strong> stands as the legendary patriarch of Damietta’s confectionery heritage. Revered for its signature <em>Golden Damietta Meshabbak</em>—celebrated for its gossamer crunch, absence of oily residue, and delicate artisanal syrup—as well as cream-topped Basbousa, Baklava, and authentic buttery Feteer Meshaltet.</p>",
+          "address": "Tharwat St, Next to El-Matbouli Mosque, Damietta City",
+          "extraInfo": {
+            "foundedYear": 1910,
+            "signatureProducts": [
+              "Authentic Golden Meshabbak",
+              "Traditional Rich Basbousa",
+              "Egyptian Layered Feteer"
+            ],
+            "rating": "4.8/5"
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLetf-oS2Piz4tkOIAYb587IjfycW7LtH1st0Pndx9oSs_vCu_ITVpnBTvS0PL9uP2KaxtCusDYYeS23IcxVCSLwkTPs3Cnx3XYFebCuk8wTCwFG1YYukC-ONPfMo6dI_sKQQXkJ=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLetf-oS2Piz4tkOIAYb587IjfycW7LtH1st0Pndx9oSs_vCu_ITVpnBTvS0PL9uP2KaxtCusDYYeS23IcxVCSLwkTPs3Cnx3XYFebCuk8wTCwFG1YYukC-ONPfMo6dI_sKQQXkJ=w1600-h1000-k-no",
+          "title": "حلويات دمياط الشرقية والمشبك",
+          "caption": "المشبك والحلويات الشرقية الفاخرة بحلويات البدري",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "nashat-sweets-ras-el-bar",
+      "categorySlug": "restaurants-cafes",
+      "status": "PUBLISHED",
+      "latitude": 31.5131747,
+      "longitude": 31.8363806,
+      "phone": "0572523400",
+      "googleMapsUrl": "https://www.google.com/maps/place/Herat+Sweets/@31.5131747,31.8363806,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9f10e7aa46cdd:0x668caccaa73459c9!8m2!3d31.5131747!4d31.8363806!16s%2Fg%2F11g0lbz5dd?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "09:00",
+          "close": "02:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "09:00",
+          "close": "02:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "09:00",
+          "close": "02:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "09:00",
+          "close": "02:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "09:00",
+          "close": "02:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "09:00",
+          "close": "03:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "09:00",
+          "close": "03:00",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "حلويات ومثلجات نشأت",
+          "shortDescription": "وجهة محبي الحلويات الشرقية والمثلجات والجيلاتي الإيطالي والبقلاوة في رأس البر ودمياط",
+          "description": "<p>تحظى <strong>حلويات نشأت</strong> بمكانة رفيعة في ذاكرة رواد ومصطافي مدينة رأس البر، حيث تشتهر بتشكيلتها الراقية من الجيلاتي الطبيعي، والكنافة النابلسية، وأطباق أم علي بالمكسرات، والأصناف الغربية المبتكرة بجانب الحلويات الشرقية الأصيلة.</p>",
+          "address": "شارع النيل، بالقرب من السوق التجاري، مدينة رأس البر",
+          "extraInfo": {
+            "specialties": [
+              "جيلاتي طبيعي بالفواكه",
+              "كنافة وبسبوسة بالقشطة",
+              "تورت وحلويات غربية"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Nashat Sweets & Confectionery",
+          "shortDescription": "Revered Damietta confectionery icon celebrated for seasonal oriental treats, baklava, and artisanal gelato",
+          "description": "<p><strong>Nashat Sweets</strong> is an iconic dessert destination beloved by visitors to Ras El Bar, famous for its fresh fruit gelato, warm Kunafa with sweet cream, Um Ali with roasted nuts, and classic Damietta pastries.</p>",
+          "address": "Nile Street, Commercial Market District, Ras El Bar",
+          "extraInfo": {
+            "specialties": [
+              "Artisanal natural gelato",
+              "Cream Kunafa & Basbousa",
+              "European patisserie"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLejQlknmF8T3fBJvyA1rxCb02cO32epUSjOekGM-F-v-N-sG7FksgnYBtde_4kL36CtFLdOyR_K3X6GfmlBWLOvgz5XKz4pCa21C8BWs03VloL8UXmIZufRecHQQTjoKM9X4XEpDQ=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLejQlknmF8T3fBJvyA1rxCb02cO32epUSjOekGM-F-v-N-sG7FksgnYBtde_4kL36CtFLdOyR_K3X6GfmlBWLOvgz5XKz4pCa21C8BWs03VloL8UXmIZufRecHQQTjoKM9X4XEpDQ=w1600-h1000-k-no",
+          "title": "حلويات وجيلاتي نشأت",
+          "caption": "تشكيلة الحلويات الشرقية والمثلجات برأس البر",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "ibn-hamido-seafood-damietta",
+      "categorySlug": "restaurants-cafes",
+      "status": "PUBLISHED",
+      "latitude": 31.4394919,
+      "longitude": 31.6785722,
+      "phone": "0572408899",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D8%A7%D8%A8%D9%86+%D8%AD%D9%85%D9%8A%D8%AF%D9%88+%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83+%D9%88%D8%A7%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA+%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%E2%80%AD/@31.4394919,31.6785722,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e3a90b28345d:0x4573839babc49c33!8m2!3d31.4394919!4d31.6785722!16s%2Fg%2F11f08h895w?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "11:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "11:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "11:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "11:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "11:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "11:00",
+          "close": "02:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "11:00",
+          "close": "02:00",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مطعم ابن حميدو سي فود",
+          "shortDescription": "أحد أرقى مطاعم الأسماك والمأكولات البحرية الطازجة وطواجن السي فود وأرز الصيادية الدمياطي",
+          "description": "<p>يقدم <strong>مطعم ابن حميدو</strong> تجربة بحرية راقية تجمع بين صيد البحر المتوسط اليومي الطازج والوصفات الدمياطية التقليدية. يشتهر بطواجن الجمبري والكابوريا بالصوص الأبيض والأحمر، والسمك البوري والوقار السنجاري والمشوي بالردة، وأرز الصيادية الدمياطي بالبصل المكرمل المميز.</p>",
+          "address": "أول طريق بورسعيد، أمام مسجد قباء، مدينة دمياط الجديدة",
+          "extraInfo": {
+            "rating": "4.8/5",
+            "specialties": [
+              "سمك قاروص ودينيس وبوري سنجاري",
+              "طواجن سي فود بالجبنة والموزاريلا",
+              "شوربة سي فود ملوكية كريمة ومخلية"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Ibn Hamido Seafood",
+          "shortDescription": "Premier coastal dining destination acclaimed for freshly landed Mediterranean fish, shellfish tajines, and Sayadiyah rice",
+          "description": "<p><strong>Ibn Hamido Seafood</strong> offers an exceptional coastal dining experience featuring wild Mediterranean catches, oven-baked Singari seabass and mullet, luscious crab and shrimp tajines, and iconic Damietta caramelized Sayadiyah rice.</p>",
+          "address": "Beginning of Port Said Rd, Opposite Quba Mosque, New Damietta",
+          "extraInfo": {
+            "rating": "4.8/5",
+            "specialties": [
+              "Wood-roasted Singari seabass",
+              "Baked seafood cheese tajines",
+              "Royal seafood bisque"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfB6UxkO7hxa309vSe9-GLaZ1sRxUtal-VjwCu7xW9ccJ_n7EeyjYLQsFjQFji0XLVBPly2weWBnQJV2MFFSQjhPGEMUvoFkQv2Ix1QwwLV6D--ORbqmasZsCB2NVQzI25ZS7KA=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfB6UxkO7hxa309vSe9-GLaZ1sRxUtal-VjwCu7xW9ccJ_n7EeyjYLQsFjQFji0XLVBPly2weWBnQJV2MFFSQjhPGEMUvoFkQv2Ix1QwwLV6D--ORbqmasZsCB2NVQzI25ZS7KA=w1600-h1000-k-no",
+          "title": "مأكولات بحرية طازجة بمطعم ابن حميدو",
+          "caption": "أطباق الأسماك والسي فود الطازجة",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "el-hag-sayed-seafood-ras-el-bar",
+      "categorySlug": "restaurants-cafes",
+      "status": "PUBLISHED",
+      "latitude": 31.4919438,
+      "longitude": 31.8236127,
+      "phone": "0572528700",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D8%A7%D9%84%D8%AD%D8%A7%D8%AC+%D8%B3%D9%8A%D8%AF%E2%80%AD/@31.4919438,31.8236127,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9f100230ca609:0xb98516de1768b01a!8m2!3d31.4919438!4d31.8236127!16s%2Fg%2F11nvmrx0by?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "11:30",
+          "close": "01:30",
+          "closed": false
+        },
+        "sunday": {
+          "open": "11:30",
+          "close": "01:30",
+          "closed": false
+        },
+        "monday": {
+          "open": "11:30",
+          "close": "01:30",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "11:30",
+          "close": "01:30",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "11:30",
+          "close": "01:30",
+          "closed": false
+        },
+        "thursday": {
+          "open": "11:30",
+          "close": "02:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "11:30",
+          "close": "02:00",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مطعم الحاج سيد للأسماك (الجربي السياحي)",
+          "shortDescription": "تجربة المأكولات البحرية النيلية الأصيلة مع صيد المراكب اليومي الطازج وإطلالة هادئة على فرع النيل",
+          "description": "<p>يتميز <strong>مطعم الحاج سيد</strong> بموقعه الهادئ على كورنيش الجربي السياحي برأس البر، واعتماده على مراكب صيد خاصة تورد الأسماك والجمبري والسيبيا طازجة مباشرة من بوغاز دمياط والبحر المتوسط إلى المطبخ في نفس اليوم.</p><p>يوفر المطعم جلسات عائلية مريحة تطل على مجرى النيل في أجواء استثنائية مع مذاق الصيادين الأصيل.</p>",
+          "address": "منطقة الجربي السياحي، خلف البنك الأهلي، رأس البر",
+          "extraInfo": {
+            "features": [
+              "إطلالة نيلية مباشرة",
+              "صيد مراكب يومي طازج",
+              "أكلات بحرية دمياطية شعبية فاخرة"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "El-Hag Sayed Seafood (El-Gerbi Promenade)",
+          "shortDescription": "Authentic riverfront dining serving daily catches directly from local boats in the tranquil El-Gerbi district",
+          "description": "<p>Located along the serene El-Gerbi riverfront in Ras El Bar, <strong>El-Hag Sayed Seafood</strong> operates its own fishing boats delivering pristine daily Mediterranean catches straight to the kitchen. Guests enjoy panoramic Nile vistas and classic coastal preparation.</p>",
+          "address": "El-Gerbi Tourist Promenade, Behind NBE, Ras El Bar",
+          "extraInfo": {
+            "features": [
+              "Direct Nile river views",
+              "Daily boat catches",
+              "Traditional fisherman culinary recipes"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLca0Gnqdy__lq8oXuyu0Gt4e98fIcP23Y6xznwPrdfV4dFo7t9eTBOnIQpoTVHsbTdMDWQHqx6IRyPNI1JJ0g6Mvp1qbdNPFJ99C-nvYTeiANFG5s3ohQgByvw3p38XTQyddWmtUWHf6X4=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLca0Gnqdy__lq8oXuyu0Gt4e98fIcP23Y6xznwPrdfV4dFo7t9eTBOnIQpoTVHsbTdMDWQHqx6IRyPNI1JJ0g6Mvp1qbdNPFJ99C-nvYTeiANFG5s3ohQgByvw3p38XTQyddWmtUWHf6X4=w1600-h1000-k-no",
+          "title": "إطلالة مطعم الحاج سيد بالجربي",
+          "caption": "جلسات نيلية مميزة ومأكولات بحرية طازجة",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "el-khabbaz-restaurant-new-damietta",
+      "categorySlug": "restaurants-cafes",
+      "status": "PUBLISHED",
+      "latitude": 31.4379837,
+      "longitude": 31.6814435,
+      "phone": "0572403333",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA+%D8%A7%D9%84%D8%B5%D8%B9%D9%8A%D8%AF%D9%8A%E2%80%AD/@31.4379837,32.835008,9z/data=!4m10!1m2!2m1!1z2YXYt9i52YUg2KfZhNiu2KjYp9iyINiv2YXZitin2Lcg2KfZhNis2K_Zitiv2Kkg2KfZhNi12LnZitiv2Yo!3m6!1s0x14f9e385336deb1b:0xd4bb07614ac3b727!8m2!3d31.4379837!4d31.6814435!15sCj7Zhdi32LnZhSDYp9mE2K7YqNin2LIg2K_ZhdmK2KfYtyDYp9mE2KzYr9mK2K_YqSDYp9mE2LXYudmK2K_ZilpAIj7Zhdi32LnZhSDYp9mE2K7YqNin2LIg2K_ZhdmK2KfYtyDYp9mE2KzYr9mK2K_YqSDYp9mE2LXYudmK2K_ZipIBBmJha2VyeZoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VNeGNrcEVUelJuUlJBQuABAPoBBAgAEB8!16s%2Fg%2F11tb5w191_?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "10:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "10:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "10:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "10:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "10:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "10:00",
+          "close": "02:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "10:00",
+          "close": "02:00",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مطعم الخباز للمأكولات الشرقية والمشويات",
+          "shortDescription": "أحد أشهر مطاعم المشويات والفطير المشلتت الدمياطي والأطباق الشرقية العائلية بدمياط الجديدة",
+          "description": "<p>يعد <strong>مطعم الخباز</strong> مقصداً مفضلاً للعائلات والطلاب في دمياط الجديدة، ويتميز بإعداد الفطير المشلتت الفلاحي بالزبدة الطبيعية، والمشويات الكباب والكفتة على الفحم، والطواجن الشرقية الشهية.</p>",
+          "address": "المنطقة المركزية، المجاورة الثانية، مدينة دمياط الجديدة",
+          "extraInfo": {
+            "specialties": [
+              "فطير حادق وحلو بالسمن البلدي",
+              "مشويات كباب وكفتة وشيش",
+              "طواجن لحوم بالفرن"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "El Khabbaz Oriental Restaurant",
+          "shortDescription": "Highly acclaimed culinary venue noted for traditional grilled meats, authentic Damietta Feteer Meshaltet, and family feasts",
+          "description": "<p><strong>El Khabbaz Restaurant</strong> in New Damietta is celebrated for wood-oven savory and sweet Feteer pastry made with natural butter, charcoal-grilled kebabs, and hearty family platters.</p>",
+          "address": "Central District, 2nd Neighborhood, New Damietta",
+          "extraInfo": {
+            "specialties": [
+              "Artisan flaky layered Feteer",
+              "Charcoal-grilled kebabs",
+              "Oven-braised beef tajines"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLekGHP4VAugKWoJ0M2GhBJ_UqL3ZvNZIAQzyDEt7ZvcLg_qYpFYLVfx81os8GnBjwrGTZT-AG_cSgtyx2rlMZjWJQZTzfMTLhdojr_8XtUlMnK_ak2TyTGYzHta5MsOQSAqgO739A=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLekGHP4VAugKWoJ0M2GhBJ_UqL3ZvNZIAQzyDEt7ZvcLg_qYpFYLVfx81os8GnBjwrGTZT-AG_cSgtyx2rlMZjWJQZTzfMTLhdojr_8XtUlMnK_ak2TyTGYzHta5MsOQSAqgO739A=w1600-h1000-k-no",
+          "title": "أطباق مطعم الخباز",
+          "caption": "المشويات والفطير المشلتت الشرقي",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "el-lessan-waterfront-cafes",
+      "categorySlug": "restaurants-cafes",
+      "status": "PUBLISHED",
+      "latitude": 31.5257564,
+      "longitude": 31.8437091,
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D9%86%D8%B7%D9%82%D8%A9+%D8%A7%D9%84%D9%84%D8%B3%D8%A7%D9%86.%E2%80%AD/@31.5257564,31.8460909,18z/data=!4m10!1m2!2m1!1z2KfZhNmE2LPYp9mGINix2KPYsyDYp9mE2KjYsQ!3m6!1s0x14f9f731de24e695:0xcecf51a9a2c56b83!8m2!3d31.5257564!4d31.8437091!15sChzYp9mE2YTYs9in2YYg2LHYo9izINin2YTYqNixWh4iHNin2YTZhNiz2KfZhiDYsdij2LMg2KfZhNio2LGSARJ0b3VyaXN0X2F0dHJhY3Rpb26aASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTXROMkpsZWxSM0VBReABAPoBBAgAEEU!16s%2Fg%2F1jkxx1sms?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "08:00",
+          "close": "03:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "08:00",
+          "close": "03:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "08:00",
+          "close": "03:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "08:00",
+          "close": "03:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "08:00",
+          "close": "03:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "08:00",
+          "close": "03:30",
+          "closed": false
+        },
+        "friday": {
+          "open": "08:00",
+          "close": "03:30",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مجمع كافيهات وممشى اللسان السياحي",
+          "shortDescription": "الوجهة الترفيهية الاستثنائية للجلوس والاستمتاع بالمشروبات أمام مشهد التقاء النيل بالبحر المتوسط",
+          "description": "<p>يحتضن <strong>ممشى اللسان برأس البر</strong> مجموعة متناغمة من المقاهي العصرية والمطاعم المفتوحة ذات الإطلالة الساحرة المباشرة على ملتقى البحر بالنهر. تقدم الكافيهات قهوة مختصة، عصائر طازجة، وحلويات خفيفة مع نسيم بحري نقي ومشهد بانورامي لغروب الشمس لا ينسى.</p>",
+          "address": "ممشى اللسان السياحي، طرف شبه جزيرة رأس البر",
+          "extraInfo": {
+            "ambiance": "إطلالة بانورامية بحرية نيلية مفتوحة",
+            "features": [
+              "جلسات خارجية هواء طلق",
+              "ممشى ممهد للمشاة",
+              "عصائر وقهوة ومشروبات منعشة"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "El Lessan Waterfront Promenade & Cafes",
+          "shortDescription": "Atmospheric coastal cafe strip offering panoramic views of the sunset at the convergence of the Nile and the Mediterranean",
+          "description": "<p>The <strong>El Lessan Promenade Cafe Strip</strong> offers unmatched seaside and riverfront seating right where the Nile kisses the Mediterranean. Visitors enjoy specialty coffees, fresh fruit cocktails, and desserts against a breathtaking sunset backdrop.</p>",
+          "address": "El Lessan Tourist Walkway, Ras El Bar Tip",
+          "extraInfo": {
+            "ambiance": "Open panoramic marine and river views",
+            "features": [
+              "Open-air outdoor decks",
+              "Pedestrian paved promenade",
+              "Artisan coffees and beverages"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQPO8Ltz-wcVqZ9L8_Kidv4sNMzkVlZ3KmC9ooySN_U5AW6Z18Cm3WzkpeP40il6zJddWSBVgLclk7tATHmzNAioBFkR7AhGaGdd24k1vHs8E2zEXQu3W7KWYcG1WPggK_Pk4ECu-0eW4=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQPO8Ltz-wcVqZ9L8_Kidv4sNMzkVlZ3KmC9ooySN_U5AW6Z18Cm3WzkpeP40il6zJddWSBVgLclk7tATHmzNAioBFkR7AhGaGdd24k1vHs8E2zEXQu3W7KWYcG1WPggK_Pk4ECu-0eW4=w1600-h1000-k-no",
+          "title": "كافيهات ممشى اللسان",
+          "caption": "جلسات المقاهي المطلة على مياه البحر الأبيض المتوسط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "ras-el-bar-lighthouse",
+      "categorySlug": "tourism",
+      "status": "PUBLISHED",
+      "latitude": 31.5273297,
+      "longitude": 31.843853,
+      "phone": "0572520000",
+      "website": "https://damietta.gov.eg",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D9%86%D8%A7%D8%B1%D8%A9+%D8%B1%D8%A7%D8%B3+%D8%A7%D9%84%D8%A8%D8%B1%E2%80%AD/@31.5273297,31.843853,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9f731c21eefc5:0x51d479b3caa739aa!8m2!3d31.5273297!4d31.843853!16s%2Fg%2F11clt7r2v9?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "sunday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "monday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "thursday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "منارة رأس البر (منطقة اللسان)",
+          "shortDescription": "نقطة التقاء نهر النيل العظيم بالبحر الأبيض المتوسط في مشهد طبيعي فريد عالمياً",
+          "description": "<p>تعتبر <strong>منارة رأس البر</strong> الواقعة في منطقة <em>اللسان</em> إحدى أشهر معالم محافظة دمياط وجمهورية مصر العربية، حيث يلتقي فرع دمياط لنهر النيل بمياه البحر الأبيض المتوسط في مشهد طبيعي ساحر يجسد قوله تعالى: <em>\"مرج البحرين يلتقيان بينهما برزخ لا يبغيان\"</em>.</p><p>تضم المنطقة ممشى سياحياً مطوراً، ساحات مفتوحة، ومطاعم ومقاهي تطل مباشرة على المياه الصافية، وتعد مقصداً رئيسياً لزوار المدينة للاستمتاع بغروب الشمس والنسيم العليل.</p>",
+          "address": "ممشى اللسان السياحي، رأس البر، دمياط",
+          "extraInfo": {
+            "admission": "دخول مجاني",
+            "facilities": [
+              "ممشى ممهد",
+              "مقاعد للجلوس",
+              "مقاهي ومطاعم",
+              "مواقف سيارات قريبة"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Ras El Bar Lighthouse (El Lessan)",
+          "shortDescription": "The majestic meeting point where the Nile River converges with the Mediterranean Sea",
+          "description": "<p>The <strong>Ras El Bar Lighthouse</strong> at <em>El Lessan</em> is one of the most iconic geographical and tourist landmarks in Egypt, marking the exact spot where the Nile's Damietta branch flows into the Mediterranean Sea.</p><p>The surrounding promenade features paved walking paths, open viewing decks, and scenic cafes offering panoramic views of the water at sunset.</p>",
+          "address": "El Lessan Promenade, Ras El Bar, Damietta",
+          "extraInfo": {
+            "admission": "Free admission",
+            "facilities": [
+              "Paved walkway",
+              "Public seating",
+              "Cafes & dining",
+              "Nearby parking"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeltHPyluU1MaEa0o06dTK11z4CF6jkkzvgLsgeSV6y0CD5omPXIhcSOX7rORU87sN6Doxlt2mA2qWjH_ZMIj62RdxNi6YH9AbbXw4hQI2RayO4gg2qK6ROIO0UK4c-XX8h-d9MjbT3eVEw=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeltHPyluU1MaEa0o06dTK11z4CF6jkkzvgLsgeSV6y0CD5omPXIhcSOX7rORU87sN6Doxlt2mA2qWjH_ZMIj62RdxNi6YH9AbbXw4hQI2RayO4gg2qK6ROIO0UK4c-XX8h-d9MjbT3eVEw=w1600-h1000-k-no",
+          "title": "بانوراما اللسان والمنارة",
+          "caption": "إطلالة على مياه البحر الأبيض المتوسط وممشى اللسان",
+          "sortOrder": 0
+        },
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=1600&q=80",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=600&q=80",
+          "title": "منظر الغروب عند اللسان",
+          "caption": "غروب الشمس الساحر عند نقطة التقاء البحر والنهر",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "slug": "amr-ibn-al-aas-mosque-damietta",
+      "categorySlug": "tourism",
+      "status": "PUBLISHED",
+      "latitude": 31.4228299,
+      "longitude": 31.818092,
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AC%D8%AF+%D8%B9%D9%85%D8%B1%D9%88+%D8%A8%D9%86+%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%E2%80%AD/@31.4228299,31.818092,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9ef8c5f187b95:0xe4e9104a596530d!8m2!3d31.4228299!4d31.818092!16s%2Fg%2F121qm1cn?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "04:00",
+          "close": "21:30",
+          "closed": false
+        },
+        "sunday": {
+          "open": "04:00",
+          "close": "21:30",
+          "closed": false
+        },
+        "monday": {
+          "open": "04:00",
+          "close": "21:30",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "04:00",
+          "close": "21:30",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "04:00",
+          "close": "21:30",
+          "closed": false
+        },
+        "thursday": {
+          "open": "04:00",
+          "close": "21:30",
+          "closed": false
+        },
+        "friday": {
+          "open": "04:00",
+          "close": "22:00",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "جامع عمرو بن العاص (جامع الفتح وأبو المعاطي)",
+          "shortDescription": "ثاني أقدم مسجد بني في مصر وأفريقيا بعد جامع عمرو بن العاص بالفسطاط شيد عام 21 هجرية",
+          "description": "<p>يعد <strong>جامع عمرو بن العاص بدمياط</strong> (المعروف أيضاً باسم جامع الفتح أو جامع أبو المعاطي) صرحاً إسلامياً وأثرياً فريداً، حيث شُيّد في عام 21 هجرية (642 م) إبان الفتح الإسلامي لمصر بقيادة المقداد بن الأسود في عهد عمرو بن العاص.</p><p>يتميز المسجد بعمارته الإسلامية العريقة، وصحنه المكشوف المحاط بأربعة أروقة مسقوفة بأعمدة رخامية تاريخية، وتعتبر مئذنته وقبته من شواهد الهوية الحضارية لدمياط عبر القرون.</p>",
+          "address": "ميدان أبو المعاطي، مدينة دمياط القديمة",
+          "extraInfo": {
+            "builtYear": "21 هـ / 642 م",
+            "historicalImportance": "ثاني أقدم جامع في أفريقيا",
+            "architecturalStyle": "طراز إسلامي تقليدي مع صحن أوسط مكشوف"
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Amr Ibn Al-Aas Mosque (Al-Fateh Mosque)",
+          "shortDescription": "The second oldest mosque built in Egypt and Africa, founded in 21 AH (642 AD)",
+          "description": "<p>The <strong>Amr Ibn Al-Aas Mosque in Damietta</strong>, also known as Al-Fateh Mosque or Abu El-Maati Mosque, stands as a grand historic landmark built shortly after the Arab conquest of Egypt in 642 AD.</p><p>It features a classic open Islamic courtyard surrounded by colonnaded porticoes with antique marble columns and historic arches.</p>",
+          "address": "Abu El-Maati Square, Old Damietta City",
+          "extraInfo": {
+            "builtYear": "21 AH / 642 AD",
+            "historicalImportance": "Second oldest mosque in Africa",
+            "architecturalStyle": "Early Islamic hypostyle with open courtyard"
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfk9oqsJ3BDEk32P5QVW81ZLHJQeX1ArnQFPQ-UT7U7feqrO8rQgfmG4CX8f4OcfaQnqo_dXocOu4kOYsSLovBR2ypdTq0zGIC2-6EtGCWYJD6KL8iNdZLJQ1QGf7Vw-blxwqbF=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfk9oqsJ3BDEk32P5QVW81ZLHJQeX1ArnQFPQ-UT7U7feqrO8rQgfmG4CX8f4OcfaQnqo_dXocOu4kOYsSLovBR2ypdTq0zGIC2-6EtGCWYJD6KL8iNdZLJQ1QGf7Vw-blxwqbF=w1600-h1000-k-no",
+          "title": "الصحن الداخلي للجامع",
+          "caption": "الأعمدة الرخامية والأروقة التاريخية للمسجد",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "tabiet-orabi-fort-ezbet-el-borg",
+      "categorySlug": "tourism",
+      "status": "PUBLISHED",
+      "latitude": 31.5010316,
+      "longitude": 31.8347654,
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%82%D9%84%D8%B9%D8%A9+%D9%88%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9+%D8%A7%D8%AD%D9%85%D8%AF+%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A%E2%80%AD/@31.5010316,31.8347654,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9f12a05c06005:0xad874c65484b57a3!8m2!3d31.5010316!4d31.8347654!16s%2Fg%2F11hkf8hwr5?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "08:30",
+          "close": "17:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "08:30",
+          "close": "17:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "08:30",
+          "close": "17:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "08:30",
+          "close": "17:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "08:30",
+          "close": "17:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "08:30",
+          "close": "17:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "08:30",
+          "close": "17:00",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "طابية أحمد عرابي الحربية التاريخية",
+          "shortDescription": "القلعة الحربية الساحلية الشامخة بعزبة البرج التي شهدت بطولات المقاومة الوطنية ضد الغزو الاستعماري",
+          "description": "<p>تنتصب <strong>طابية عرابي</strong> على الضفة الشرقية لنهر النيل بمدينة عزبة البرج في مواجهة مصيف رأس البر. بنيت القلعة خلال الحملة الفرنسية وأعاد تحصينها محمد علي باشا والخديوي إسماعيل، ثم تحصن بها الزعيم أحمد عرابي وجنوده البواسل عام 1882 للمرابطة والدفاع عن ثغور الدلتا.</p><p>تضم الطابية أسواراً حجرية منيعة، خنادق، مدافع حربية قديمة، وأبراج مراقبة تطل على بوغاز دمياط ومصب النيل في البحر.</p>",
+          "address": "شاطئ النيل الشرقي، منطقة الطابية، مدينة عزبة البرج",
+          "extraInfo": {
+            "period": "أواخر القرن الثامن عشر وأوائل القرن التاسع عشر",
+            "historicalEvents": "معارك المقاومة في الثورة العرابية 1882",
+            "features": [
+              "خنادق حربية أثرية",
+              "مدافع ساحلية",
+              "أبراج حراسة حجرية"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Tabiet Orabi (Historic Orabi Fort)",
+          "shortDescription": "Majestic coastal defensive fortress in Ezbet El Borg that played a storied role in national defense",
+          "description": "<p>Standing sentinel on the eastern bank of the Nile in Ezbet El Borg, <strong>Tabiet Orabi</strong> is an impressive coastal fortress dating back to the late 18th century, subsequently fortified by Muhammad Ali Pasha and famously held by Egyptian nationalist leader Ahmed Orabi in 1882.</p><p>Features thick masonry ramparts, underground munitions magazines, artillery bastions, and lookout towers commanding the mouth of the Nile.</p>",
+          "address": "East Nile Bank, Al-Tabia Area, Ezbet El Borg",
+          "extraInfo": {
+            "period": "Late 18th to mid-19th century",
+            "historicalEvents": "Orabi Revolt coastal defense 1882",
+            "features": [
+              "Stone ramparts",
+              "Coastline cannons",
+              "Historic watchtowers"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRIaq-7JuujgJK_7rJdxE_iJEpM4vxH6srsGrO8eEH9MlPFJRVnvwG5YNfEoL49W7bXHrt-91aUQo6fTh5qMVGTt3T7XFceSFixWpJezdD4zXgw1hgUz4bpfmJvsC6f8bU9IaTNaSXnMQ=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRIaq-7JuujgJK_7rJdxE_iJEpM4vxH6srsGrO8eEH9MlPFJRVnvwG5YNfEoL49W7bXHrt-91aUQo6fTh5qMVGTt3T7XFceSFixWpJezdD4zXgw1hgUz4bpfmJvsC6f8bU9IaTNaSXnMQ=w1600-h1000-k-no",
+          "title": "أسوار طابية عرابي التاريخية",
+          "caption": "القلعة التاريخية عند مدخل بوغاز دمياط بعزبة البرج",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "historic-damietta-metal-bridge",
+      "categorySlug": "tourism",
+      "status": "PUBLISHED",
+      "latitude": 31.4314916,
+      "longitude": 31.801053,
+      "googleMapsUrl": "https://www.google.com/maps/place/Damietta+Metal+Bridge+%D9%83%D9%88%D8%A8%D8%B1%D9%8A+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7+%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%86%D9%8A+%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85+%D8%A7%D9%84%D9%85%D9%86%D9%82%D9%88%D9%84+%D9%83%D9%85%D8%B2%D8%A7%D8%B1+%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%E2%80%AD/@31.4314916,33.0205354,9z/data=!4m10!1m2!2m1!1z2YPZiNio2LHZiiDYr9mF2YrYp9i3INin2YTZhdi52K_ZhtmKINis2LPYsSDYp9mE2K3Yttin2LHYqQ!3m6!1s0x14f9e500d28a6399:0x83637f044da69a7b!8m2!3d31.4314916!4d31.801053!15sCjrZg9mI2KjYsdmKINiv2YXZitin2Lcg2KfZhNmF2LnYr9mG2Yog2KzYs9ixINin2YTYrdi22KfYsdipWjwiOtmD2YjYqNix2Yog2K_ZhdmK2KfYtyDYp9mE2YXYudiv2YbZiiDYrNiz2LEg2KfZhNit2LbYp9ix2KmSARJ0b3VyaXN0X2F0dHJhY3Rpb26aAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnRhUmxKRE1EUk9WMmN4WlVaQ01WWXlhRXBUVjFGNVRGUmtRazR4UlJBQuABAPoBBAgAECU!16s%2Fg%2F11j7hltrk6?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "sunday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "monday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "thursday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "كوبري دمياط المعدني التاريخي (جسر الحضارة)",
+          "shortDescription": "تحفة معمارية هندسية من طراز شركة إيفل شيدت عام 1890 وتحولت إلى مركز إشعاع ثقافي وفني",
+          "description": "<p>يعد <strong>كوبري دمياط المعدني القديم</strong> (المعروف بـ <em>جسر الحضارة</em>) أحد أندر الجسور المعدنية المتحركة في العالم، حيث شيدته شركة كوف الألمانية بالتعاون مع شركة جوستاف إيفل الفرنسية عام 1890، ونُقل لاحقاً إلى دمياط عام 1927.</p><p>أعيد ترميم الكوبري وتأهيله ليتحول إلى منارة ثقافية وسياحية مفتوحة تحتضن المعارض الفنية والأمسيات الشعرية وورش الحرف التراثية على ضفاف النيل مباشرة.</p>",
+          "address": "شارع كورنيش النيل، أمام مكتبة مصر العامة، مدينة دمياط",
+          "extraInfo": {
+            "constructionYear": 1890,
+            "designerCompany": "شركة إيفل العالمية",
+            "currentUsage": "جسر سياحي وثقافي للمشاة والمعارض"
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Historic Damietta Metal Bridge (Bridge of Civilization)",
+          "shortDescription": "Landmark 1890 swing bridge engineered by the Eiffel firm, restored into a premier cultural and arts venue",
+          "description": "<p>The <strong>Historic Damietta Metal Bridge</strong>, affectionately termed the <em>Bridge of Civilization</em>, is a rare 1890 steel railway swing bridge engineered during the golden age of industrial metalwork alongside the Eiffel Tower. Relocated to Damietta in 1927, it has been lovingly conserved as a pedestrian cultural pavilion, art gallery, and sunset viewing landmark.</p>",
+          "address": "Nile Corniche St, Opposite Misr Public Library, Damietta",
+          "extraInfo": {
+            "constructionYear": 1890,
+            "designerCompany": "Eiffel engineering heritage",
+            "currentUsage": "Pedestrian promenade and open-air cultural gallery"
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeP2h__vbYIHN6JFSqbs3ygXxfcdazPf5BBkOV6N4HOqMhbi9WQ9rUjIIGGKFsBeG-rp_MbnRr2VdBRwjPzIztMFvEPgWCe8LB25aPDRraRWV_0USs5E8-Oh-c8AXzBO9CwRYw=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeP2h__vbYIHN6JFSqbs3ygXxfcdazPf5BBkOV6N4HOqMhbi9WQ9rUjIIGGKFsBeG-rp_MbnRr2VdBRwjPzIztMFvEPgWCe8LB25aPDRraRWV_0USs5E8-Oh-c8AXzBO9CwRYw=w1600-h1000-k-no",
+          "title": "جسر الحضارة المعدني بدمياط",
+          "caption": "كوبري دمياط المعدني التراثي على النيل",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "al-bahr-grand-mosque-damietta",
+      "categorySlug": "tourism",
+      "status": "PUBLISHED",
+      "latitude": 31.4194564,
+      "longitude": 31.8110147,
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AC%D8%AF+%D8%A7%D9%84%D8%A8%D8%AD%D8%B1+%D8%A8%D8%AF%D9%85%D9%8A%D8%A7%D8%B7.%E2%80%AD/@31.4194564,31.8110147,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9ef882a32a8c5:0x4fd544f79834565a!8m2!3d31.4194564!4d31.8110147!16s%2Fg%2F11g_s9hsg?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "04:00",
+          "close": "22:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "04:00",
+          "close": "22:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "04:00",
+          "close": "22:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "04:00",
+          "close": "22:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "04:00",
+          "close": "22:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "04:00",
+          "close": "22:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "04:00",
+          "close": "22:30",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "جامع البحر الكبير بكورنيش النيل",
+          "shortDescription": "أيقونة المساجد الأندلسية على كورنيش النيل بدمياط ومقصد المصلين والزائرين بطرازه المعماري البديع",
+          "description": "<p>يعد <strong>جامع البحر الكبير</strong> أشهر وأجمل مساجد مدينة دمياط على الإطلاق. يقع على الضفة الشرقية لنهر النيل بميدان الساعة، ويتميز بمئذنتيه الشاهقتين وقبابه الخمس المكسوة بالزخارف الإسلامية الموريسكية الأندلسية، وجدرانه المنقوشة بالنقوش الرخامية والآيات القرآنية البديعة.</p><p>جدد المسجد في العصر العثماني ثم أعيد بناؤه على الطراز الأندلسي الفاخر عام 1967 ليصبح الأيقونة البصرية الأولى لمدينة دمياط على نهر النيل.</p>",
+          "address": "ميدان الساعة، شارع كورنيش النيل، مدينة دمياط",
+          "extraInfo": {
+            "architecturalStyle": "إسلامي أندلسي موريسكي",
+            "features": [
+              "مئذنتان رشيقتان بارتفاع شاهق",
+              "5 قباب إسلامية مزخرفة",
+              "موقع نيلى مباشر بميدان الساعة"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Al-Bahr Grand Mosque",
+          "shortDescription": "Iconic Andalusian-style mosque lining Damietta’s Nile Corniche, renowned for elegant minarets and stone arches",
+          "description": "<p>The <strong>Al-Bahr Grand Mosque</strong> is Damietta’s most recognizable religious and architectural landmark, commanding the eastern bank of the Nile at El-Sa’a Square. Featuring twin soaring minarets, five intricately carved Moorish-Andalusian domes, and ornate marble calligraphic bands.</p>",
+          "address": "El-Sa'a Square, Nile Corniche St, Damietta",
+          "extraInfo": {
+            "architecturalStyle": "Moorish-Andalusian Islamic",
+            "features": [
+              "Twin illuminated minarets",
+              "5 ornate domes",
+              "Prominent riverfront plaza"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVwvLzWfeoJ4Jse56c6Z13qbH0quluXR_R0qY9g68pfbRTePMA13y1JIEEI5GQ5j2lMYMHZghLK-YIhnddKFlKDHKORmzKV_2S0jX7DNIQikB_zDkNyjL1UuyU29dA2CWSPu0IXgvlkbs=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVwvLzWfeoJ4Jse56c6Z13qbH0quluXR_R0qY9g68pfbRTePMA13y1JIEEI5GQ5j2lMYMHZghLK-YIhnddKFlKDHKORmzKV_2S0jX7DNIQikB_zDkNyjL1UuyU29dA2CWSPu0IXgvlkbs=w1600-h1000-k-no",
+          "title": "جامع البحر الكبير على كورنيش النيل",
+          "caption": "مآذن وقباب جامع البحر في قلب مدينة دمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "tel-el-deir-archaeological-site",
+      "categorySlug": "tourism",
+      "status": "PUBLISHED",
+      "latitude": 31.4284463,
+      "longitude": 31.6932285,
+      "googleMapsUrl": "https://www.google.com/maps/place/%D8%AA%D9%84+%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%E2%80%AD/@31.4284463,31.6979921,17z/data=!4m10!1m2!2m1!1z2YXZhti32YLYqSDYqtmEINin2YTYr9mK2LEg2KfZhNij2KvYsdmK2Kkg2K_ZhdmK2KfYtyDYp9mE2KzYr9mK2K_YqQ!3m6!1s0x14f9e300702744d7:0x255b38b6cd92b5dd!8m2!3d31.4284463!4d31.6932285!15sCkPZhdmG2LfZgtipINiq2YQg2KfZhNiv2YrYsSDYp9mE2KPYq9ix2YrYqSDYr9mF2YrYp9i3INin2YTYrNiv2YrYr9ipkgESYXBhcnRtZW50X2J1aWxkaW5n4AEA!16s%2Fg%2F11wwz0y50m?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "09:00",
+          "close": "16:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "09:00",
+          "close": "16:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "09:00",
+          "close": "16:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "09:00",
+          "close": "16:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "09:00",
+          "close": "16:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "09:00",
+          "close": "16:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "09:00",
+          "close": "16:00",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "تل الدير الأثري بدمياط الجديدة",
+          "shortDescription": "الموقع الأثري المكتشف الذي يضم جبانات وتوابيت رخامية نادرة وتمائم ذهبية تعود للعصرين اليوناني والروماني",
+          "description": "<p>يعد <strong>تل الدير الأثري</strong> بمدينة دمياط الجديدة كنزاً أثرياً كشف النقاب عن عمق وتاريخ دمياط القديمة عبر العصور المتأخرة والبطلمية والرومانية. عثرت البعثات الأثرية في الموقع على توابيت حجرية جيرية ذات وجوه آدمية بالغة الدقة، ورقائق ذهبية جنائزية، ومقتنيات فخارية وعملات نادرة تؤكد مكانة دمياط التجارية في البحر المتوسط.</p>",
+          "address": "المنطقة الغربية، بجوار الطريق الدولي الساحلي، دمياط الجديدة",
+          "extraInfo": {
+            "period": "العصر البطلمي والروماني القديم",
+            "findings": [
+              "توابيت آدمية من الحجر الجيري",
+              "تمائم ومقتنيات ذهبية جنائزية",
+              "أوانٍ وعملات برونزية وفخارية"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Tel El-Deir Archaeological Site",
+          "shortDescription": "Significant archaeological necropolis in New Damietta uncovering rare Greco-Roman anthropoid sarcophagi",
+          "description": "<p><strong>Tel El-Deir</strong> is a pivotal archaeological discovery in New Damietta highlighting the city's ancient Greco-Roman and Byzantine heritage. Excavations have uncovered magnificent limestone anthropoid coffins, golden funerary foils, imported amphorae, and coin hoards showcasing ancient Damietta’s trade prowess.</p>",
+          "address": "Western Sector, Near International Coastal Rd, New Damietta",
+          "extraInfo": {
+            "period": "Ptolemaic and Roman eras",
+            "findings": [
+              "Human-faced limestone sarcophagi",
+              "Gold funerary amulets",
+              "Greco-Roman coins and pottery"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ras_El_Bar.jpg",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ras_El_Bar.jpg",
+          "title": "موقع تل الدير الأثري",
+          "caption": "شواهد الحضارة الرومانية واليونانية بدمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "damietta-university",
+      "categorySlug": "schools-universities",
+      "status": "PUBLISHED",
+      "latitude": 31.426205,
+      "longitude": 31.6512563,
+      "phone": "0572403980",
+      "website": "https://www.du.edu.eg",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%E2%80%AD/@31.4364576,31.6809207,14z/data=!4m10!1m2!2m1!1z2KzYp9mF2LnYqSDYr9mF2YrYp9i3INin2YTYrNiv2YrYr9ip!3m6!1s0x14f9e23f3e2a7b33:0x60763243c6d6d5ea!8m2!3d31.426205!4d31.6512563!15sCiTYrNin2YXYudipINiv2YXZitin2Lcg2KfZhNis2K_Zitiv2KlaJiIk2KzYp9mF2LnYqSDYr9mF2YrYp9i3INin2YTYrNiv2YrYr9ipkgEKdW5pdmVyc2l0eZoBI0NoWkRTVWhOTUc5blMwVkpRMEZuVFVOSk5YUmlNVXAzRUFF4AEA-gEECAAQTQ!16s%2Fg%2F12mkv3sq1?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "08:00",
+          "close": "17:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "08:00",
+          "close": "17:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "08:00",
+          "close": "17:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "08:00",
+          "close": "17:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "08:00",
+          "close": "17:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "08:00",
+          "close": "17:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "00:00",
+          "closed": true
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "جامعة دمياط",
+          "shortDescription": "الصرح الأكاديمي والبحثي الرائد في محافظة دمياط بمدينة دمياط الجديدة",
+          "description": "<p>تأسست <strong>جامعة دمياط</strong> كجامعة حكومية مستقلة تضم كليات الفنون التطبيقية، العلوم، التربية، الهندسة، التجارة، الزراعة، الحاسبات والذكاء الاصطناعي، والطب البشري، وتتميز بتصميم حرمها الجامعي الحديث بدمياط الجديدة.</p><p>تلعب الجامعة دور القاطرة المعرفية والتنموية للمحافظة عبر مراكز الاستشارات الهندسية ودعم الابتكار في صناعة الأثاث والذكاء الاصطناعي وعلوم البحار.</p>",
+          "address": "الحي الرابع، مدينة دمياط الجديدة",
+          "extraInfo": {
+            "facultiesCount": 14,
+            "facilities": [
+              "مكتبة مركزية رقمية",
+              "مجمع معامل وبحوث النانوتكنولوجي",
+              "ملاعب رياضية ومسارح"
+            ]
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Damietta University",
+          "shortDescription": "The leading public research and academic university in New Damietta",
+          "description": "<p><strong>Damietta University</strong> is a prominent Egyptian public university featuring faculties of Applied Arts, Engineering, Computer Science & AI, Medicine, Science, and Education in a modern campus setting.</p><p>The university spearheads regional research in applied furniture ergonomics, marine biology, and sustainable technology.</p>",
+          "address": "4th District, New Damietta City",
+          "extraInfo": {
+            "facultiesCount": 14,
+            "facilities": [
+              "Digital central library",
+              "Nanotechnology research center",
+              "Sports complex"
+            ]
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkox61H2TAgKoimbkkfd5PKjCy7ISHxOMORKtxraxgiio2scN_C3iF8CDRMaDw_BrJc6EZxXODW0p1OQPU-uM7FWoQUwFdhYcXt2NMOHOX0K2IbhO02hQJboPN_rDh41ujaB17IQ=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkox61H2TAgKoimbkkfd5PKjCy7ISHxOMORKtxraxgiio2scN_C3iF8CDRMaDw_BrJc6EZxXODW0p1OQPU-uM7FWoQUwFdhYcXt2NMOHOX0K2IbhO02hQJboPN_rDh41ujaB17IQ=w1600-h1000-k-no",
+          "title": "حرم جامعة دمياط",
+          "caption": "الحرم الجامعي الحديث بمدينة دمياط الجديدة",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "damietta-railway-station",
+      "categorySlug": "transportation",
+      "status": "PUBLISHED",
+      "latitude": 31.4187479,
+      "longitude": 31.8080119,
+      "phone": "0572223000",
+      "website": "https://enr.gov.eg",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%AD%D8%B7%D8%A9+%D9%82%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%E2%80%AD/@31.4187479,31.8080119,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e562d836b5bb:0xf347f490bab6cd4b!8m2!3d31.4187479!4d31.8080119!16s%2Fg%2F11cmc_rhw0?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "05:00",
+          "close": "23:30",
+          "closed": false
+        },
+        "sunday": {
+          "open": "05:00",
+          "close": "23:30",
+          "closed": false
+        },
+        "monday": {
+          "open": "05:00",
+          "close": "23:30",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "05:00",
+          "close": "23:30",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "05:00",
+          "close": "23:30",
+          "closed": false
+        },
+        "thursday": {
+          "open": "05:00",
+          "close": "23:30",
+          "closed": false
+        },
+        "friday": {
+          "open": "05:00",
+          "close": "23:30",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "محطة قطار دمياط (السكة الحديد)",
+          "shortDescription": "المحطة المركزية لقطارات السكة الحديد الرابطة بين دمياط والمنصورة وطنطا والقاهرة والإسكندرية",
+          "description": "<p>تعتبر <strong>محطة قطار دمياط</strong> شريان النقل السككي الرئيسي للمحافظة، حيث توفر رحلات قطارات يومية مباشرة إلى القاهرة والمنصورة والإسكندرية عبر خط الدلتا، وتضم صالة تذاكر ومرافق استراحة للمسافرين بموقع استراتيجي في قلب المدينة بميدان المحطة.</p>",
+          "address": "ميدان المحطة، شارع التحرير، وسط مدينة دمياط",
+          "extraInfo": {
+            "trainLines": [
+              "خط دمياط - طنطا - القاهرة",
+              "خط دمياط - المنصورة"
+            ],
+            "facilities": [
+              "شبابيك تذاكر",
+              "استراحة ركاب",
+              "أكشاك خدمات",
+              "موقف تاكسي وسيارات أجرة"
+            ],
+            "transportType": "قطارات سكة حديد"
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Damietta Railway Station",
+          "shortDescription": "Central passenger rail terminal connecting Damietta to Mansoura, Tanta, Cairo, and Alexandria",
+          "description": "<p>The <strong>Damietta Railway Station</strong> serves as the primary passenger rail gateway in Damietta Governorate, offering scheduled services to Cairo, Mansoura, and Alexandria with ticketing offices and passenger amenities in downtown Damietta.</p>",
+          "address": "El-Mahatta Square, El-Tahrir St, Downtown Damietta",
+          "extraInfo": {
+            "trainLines": [
+              "Damietta - Tanta - Cairo Express",
+              "Damietta - Mansoura Local"
+            ],
+            "facilities": [
+              "Ticket office",
+              "Waiting lounge",
+              "Taxi rank",
+              "Kiosks"
+            ],
+            "transportType": "Railway"
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVBuIdUEo65TlxIBdEGICgzQQj-rXRyiNAZ7FNbeM20v3a6Mg84PGDHRPDbTqZsBj-36AbBE-sxTP0COnoR7a6ndCwn9ro2ilOHF6rvmwcqPgEpjW_Fq12OWDnFC9-WCVisZhe=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVBuIdUEo65TlxIBdEGICgzQQj-rXRyiNAZ7FNbeM20v3a6Mg84PGDHRPDbTqZsBj-36AbBE-sxTP0COnoR7a6ndCwn9ro2ilOHF6rvmwcqPgEpjW_Fq12OWDnFC9-WCVisZhe=w1600-h1000-k-no",
+          "title": "محطة قطار دمياط",
+          "caption": "ميدان ومحطة قطارات السكة الحديد بدمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "shatta-central-bus-terminal",
+      "categorySlug": "transportation",
+      "status": "PUBLISHED",
+      "latitude": 31.4133382,
+      "longitude": 31.8579617,
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D9%88%D9%82%D9%81+%D8%B4%D8%B7%D8%A7%E2%80%AD/@31.4133382,31.8579617,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9ef6fe312b085:0xeb0de829c8631585!8m2!3d31.4133382!4d31.8579617!16s%2Fg%2F11q97cwyrp?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "sunday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "monday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "thursday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مجمع مواقف شطا العمومي بدمياط",
+          "shortDescription": "أكبر مجمع مواقف بالمحافظة للنقل الداخلي بين المراكز والسفر إلى جميع المحافظات المصرية",
+          "description": "<p>يعد <strong>مجمع مواقف شطا</strong> المركز العصبي لحركة النقل البري في محافظة دمياط. ينطلق منه أسطول الميكروباصات والحافلات إلى القاهرة (عبود ورمسيس والمرج)، الإسكندرية، بورسعيد، الإسماعيلية، السويس، والمنصورة، إلى جانب خطوط مراكز فارسكور والزرقا وكفر سعد.</p>",
+          "address": "طريق دمياط - بورسعيد السريع، منطقة شطا، مدخل مدينة دمياط",
+          "extraInfo": {
+            "routes": [
+              "القاهرة (عبود/المرج)",
+              "الإسكندرية (محرم بك)",
+              "بورسعيد",
+              "المنصورة",
+              "فارسكور والزرقا"
+            ],
+            "facilities": [
+              "أرصفة مغطاة",
+              "محلات وخدمات مسافرين",
+              "نقطة أمنية",
+              "مسجد"
+            ],
+            "transportType": "ميكروباص وأتوبيس بين المحافظات"
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Shatta Central Bus & Microbus Terminal",
+          "shortDescription": "The largest intercity and regional transit hub in Damietta connecting to all major Egyptian cities",
+          "description": "<p>The <strong>Shatta Transport Complex</strong> is Damietta’s foremost passenger interchange, providing 24/7 microbus and regional coach connections to Cairo, Alexandria, Port Said, Mansoura, and all domestic districts.</p>",
+          "address": "Damietta - Port Said Highway, Shatta, Damietta Entrance",
+          "extraInfo": {
+            "routes": [
+              "Cairo (Aboud/Marg)",
+              "Alexandria (Moharam Bek)",
+              "Port Said",
+              "Mansoura",
+              "Faraskour & Zarqa"
+            ],
+            "facilities": [
+              "Covered platforms",
+              "Retail stalls",
+              "Police post",
+              "Mosque"
+            ],
+            "transportType": "Intercity Microbus & Coach"
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVf2Fe3yaR1Ar9Xdz1zh-UkTHmoxIUa5J9VQ5oJmigyK12SjkRxGs7rS5W6CxzJS3cuNzVhsbHRDj97STMAPu6GB1P9gBWcCiKotqOT-j0Yqp8Rf9OMGnSek1ChRRUedIF1ns=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVf2Fe3yaR1Ar9Xdz1zh-UkTHmoxIUa5J9VQ5oJmigyK12SjkRxGs7rS5W6CxzJS3cuNzVhsbHRDj97STMAPu6GB1P9gBWcCiKotqOT-j0Yqp8Rf9OMGnSek1ChRRUedIF1ns=w1600-h1000-k-no",
+          "title": "موقف شطا الإقليمي",
+          "caption": "مجمع مواقف شطا المركزي للنقل بين المحافظات",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "ras-el-bar-central-terminal",
+      "categorySlug": "transportation",
+      "status": "PUBLISHED",
+      "latitude": 31.503,
+      "longitude": 31.821,
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D9%88%D9%82%D9%81+%D8%B1%D8%A7%D8%B3+%D8%A7%D9%84%D8%A8%D8%B1+%D8%A8%D8%A7%D9%84%D8%B3%D9%86%D8%A7%D9%86%D9%8A%D8%A9%E2%80%AD/@31.4228602,32.4118556,10z/data=!4m10!1m2!2m1!1z2YXZiNmC2YEg2LHYo9izINin2YTYqNixINiv2YXZitin2Lc!3m6!1s0x14f9e565ad500861:0x26771aacbec5dbc6!8m2!3d31.4228602!4d31.8021144!15sCiPZhdmI2YLZgSDYsdij2LMg2KfZhNio2LEg2K_ZhdmK2KfYt1olIiPZhdmI2YLZgSDYsdij2LMg2KfZhNio2LEg2K_ZhdmK2KfYt5IBC3BhcmtpbmdfbG90mgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVJpYnpsdE9GaDNFQUXgAQD6AQQIABAv!16s%2Fg%2F11b6swnd98?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "sunday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "monday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "thursday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "موقف رأس البر العمومي (شارع 109)",
+          "shortDescription": "المحطة المركزية لسيارات الميكروباص والأتوبيس الرابطة بين مصيف رأس البر ومدينة دمياط والمحافظات",
+          "description": "<p>المحطة الرئيسية لوصول ومغادرة رواد ومصطافي مدينة رأس البر، حيث تنطلق منها رحلات مكوكية مستمرة على مدار الساعة إلى مدينة دمياط (باب الحرس والمحطة)، فضلاً عن الرحلات المباشرة للمنصورة والقاهرة خلال موسم الصيف.</p>",
+          "address": "شارع 109، بجوار البوابة الرئيسية، مدينة رأس البر",
+          "extraInfo": {
+            "routes": [
+              "رأس البر - دمياط (باب الحرس)",
+              "رأس البر - دمياط (المحطة)",
+              "رأس البر - المنصورة (صيفي)"
+            ],
+            "facilities": [
+              "أرصفة انتظار",
+              "موقف سيارات ملاكي مجاور",
+              "كافتيريات"
+            ],
+            "transportType": "ميكروباص سياحي ومحلي"
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Ras El Bar Central Microbus Terminal",
+          "shortDescription": "Central passenger terminal serving commuters and vacationers between Ras El Bar and Damietta city",
+          "description": "<p>The primary arrival and departure station for the Mediterranean resort town of Ras El Bar, operating high-frequency shuttles to Damietta City and seasonal express lines across the Delta.</p>",
+          "address": "Street 109, Near Main Gate, Ras El Bar, Damietta",
+          "extraInfo": {
+            "routes": [
+              "Ras El Bar - Damietta City Center",
+              "Ras El Bar - Bab El-Haras",
+              "Ras El Bar - Mansoura"
+            ],
+            "facilities": [
+              "Passenger queues",
+              "Adjacent parking",
+              "Cafeterias"
+            ],
+            "transportType": "Resort Shuttle & Microbus"
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqPwnAvdh67FK5-r1-t3blDuqi82vPO4eZ_aMrwiIjWBFzJMzhQHEgOIPnZOzgGGNsvpk-IF7nikpyu0UyjarLq8J5_g3fUuop2i--tXy6A42AjdDHslGGrVFmcqJtQO5zXuOt=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqPwnAvdh67FK5-r1-t3blDuqi82vPO4eZ_aMrwiIjWBFzJMzhQHEgOIPnZOzgGGNsvpk-IF7nikpyu0UyjarLq8J5_g3fUuop2i--tXy6A42AjdDHslGGrVFmcqJtQO5zXuOt=w1600-h1000-k-no",
+          "title": "موقف رأس البر",
+          "caption": "المحطة المركزية برأس البر",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "ras-el-bar-ezbet-el-borg-nile-ferry",
+      "categorySlug": "transportation",
+      "status": "PUBLISHED",
+      "latitude": 31.5075,
+      "longitude": 31.841,
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B9%D8%AF%D9%8A%D8%A9+%D8%B1%D8%A7%D8%B3+%D8%A7%D9%84%D8%A8%D8%B1%D8%8C+%D9%82%D8%B3%D9%85+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%D8%8C+%D8%AB%D8%A7%D9%86+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%D8%8C+%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%E2%80%AD/@31.4248442,31.8043871,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e566a6ec84a5:0x42cffaf32c59b05c!8m2!3d31.4248442!4d31.8043871!16s%2Fg%2F11clyv5b2z?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "05:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "sunday": {
+          "open": "05:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "monday": {
+          "open": "05:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "05:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "05:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "thursday": {
+          "open": "05:00",
+          "close": "01:00",
+          "closed": false
+        },
+        "friday": {
+          "open": "05:00",
+          "close": "01:00",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "معدية رأس البر - عزبة البرج النيلية",
+          "shortDescription": "وسيلة النقل المائي التراثية السريعة لعبور فرع دمياط بنهر النيل بين مدينة عزبة البرج ومدينة رأس البر",
+          "description": "<p>تعتبر <strong>معدية النيل</strong> بين رأس البر وعزبة البرج تجربة نقل استثنائية وتاريخية تختصر زمن التنقل البري بين المدينتين إلى 5 دقائق فقط عبر مياه النيل، وتستوعب مئات الركاب والدراجات وتوفر إطلالة بديعة على أسطول الصيد المصري الأضخم في عزبة البرج.</p>",
+          "address": "مرسى المعدية، شارع النيل، رأس البر (في مواجهة مرسى عزبة البرج)",
+          "extraInfo": {
+            "crossingDuration": "5 دقائق",
+            "ticketPrice": "تعريفة رمزية موحدة",
+            "vehicleAccess": "مشاة ودراجات فقط",
+            "transportType": "نقل نهري"
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "Ras El Bar - Ezbet El Borg Nile Passenger Ferry",
+          "shortDescription": "Historic river ferry providing 5-minute passenger crossings across the Nile between Ezbet El Borg and Ras El Bar",
+          "description": "<p>A classic water transport experience connecting Egypt’s largest fishing port at Ezbet El Borg with the tranquil riverfront of Ras El Bar, bypassing road traffic with a picturesque 5-minute Nile crossing.</p>",
+          "address": "Nile Street Ferry Terminal, Ras El Bar / Opposite Ezbet El Borg Dock",
+          "extraInfo": {
+            "crossingDuration": "5 minutes",
+            "ticketPrice": "Standard nominal fare",
+            "vehicleAccess": "Pedestrians and bicycles only",
+            "transportType": "River Ferry"
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_-_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1.jpg",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_-_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1.jpg",
+          "title": "معدية النيل برأس البر",
+          "caption": "عبور نهر النيل بين رأس البر وعزبة البرج",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "new-damietta-central-terminal",
+      "categorySlug": "transportation",
+      "status": "PUBLISHED",
+      "latitude": 31.432,
+      "longitude": 31.668,
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D9%88%D9%82%D9%81+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%E2%80%AD/@31.4252427,31.7321957,13z/data=!4m10!1m2!2m1!1z2YXZiNmC2YEg2K_ZhdmK2KfYtyDYp9mE2KzYr9mK2K_YqSDYp9mE2YXYsdmD2LLZig!3m6!1s0x14f9ef8e4565f715:0x615c2ca0ccb2de3c!8m2!3d31.4179636!4d31.8200064!15sCjHZhdmI2YLZgSDYr9mF2YrYp9i3INin2YTYrNiv2YrYr9ipINin2YTZhdix2YPYstmKWjMiMdmF2YjZgtmBINiv2YXZitin2Lcg2KfZhNis2K_Zitiv2Kkg2KfZhNmF2LHZg9iy2YqSARZ0cmFuc3BvcnRhdGlvbl9zZXJ2aWNlmgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVVF4YXpWVFlqbG5SUkFC4AEA-gEECAAQOQ!16s%2Fg%2F11cs45yph8?entry=ttu&g_ep=EgoyMDI2MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "saturday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "sunday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "monday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "tuesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "wednesday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "thursday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        },
+        "friday": {
+          "open": "00:00",
+          "close": "23:59",
+          "closed": false
+        }
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "موقف دمياط الجديدة المركزي",
+          "shortDescription": "الموقف الرئيسي لخدمة طلاب جامعة دمياط والمنطقة الصناعية والتنقل بين دمياط الجديدة والمحافظات",
+          "description": "<p>يخدم <strong>موقف دمياط الجديدة المركزي</strong> آلاف الطلاب وسكان المدينة والمنطقة الصناعية، ويوفر خطوطاً دورية ومنتظمة إلى المنصورة، دمياط القديمة، بلطيم، وكفر الشيخ، بالإضافة إلى خطوط النقل الداخلي (السرفيس).</p>",
+          "address": "المنطقة المركزية، المجاورة الأولى، مدينة دمياط الجديدة",
+          "extraInfo": {
+            "routes": [
+              "دمياط الجديدة - المنصورة",
+              "دمياط الجديدة - دمياط القديمة",
+              "دمياط الجديدة - القاهرة",
+              "سرفيس الأحياء الداخلية"
+            ],
+            "facilities": [
+              "تنظيم آلي للمسارات",
+              "مظلات شمسية",
+              "محيط تجاري متكامل"
+            ],
+            "transportType": "ميكروباص ونقل جماعي"
+          }
+        },
+        {
+          "locale": "EN",
+          "name": "New Damietta Central Transport Hub",
+          "shortDescription": "Primary transit terminal serving Damietta University students, the industrial zone, and intercity routes",
+          "description": "<p>Serving university students and residents of New Damietta, this central station provides structured microbus links to Mansoura, Old Damietta City, Cairo, and coastal towns.</p>",
+          "address": "Central Commercial District, 1st Neighborhood, New Damietta",
+          "extraInfo": {
+            "routes": [
+              "New Damietta - Mansoura",
+              "New Damietta - Old Damietta",
+              "New Damietta - Cairo",
+              "Internal City Shuttles"
+            ],
+            "facilities": [
+              "Sheltered platforms",
+              "Commercial services",
+              "Restrooms"
+            ],
+            "transportType": "Urban & Student Transit"
+          }
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "EXTERNAL",
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfs0u25lCUdcKWn9KAErRRgDpIQi3dPlAVvxG6UmVhtzQH7JH7kx9p77i7EmCw4cdhTRHijq1AEYzaLxILPySwvd3b84VxjjFvHTGzke31eJa2FZbCFJopgANbX5AjjxEPPAXtN=w1600-h1000-k-no",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfs0u25lCUdcKWn9KAErRRgDpIQi3dPlAVvxG6UmVhtzQH7JH7kx9p77i7EmCw4cdhTRHijq1AEYzaLxILPySwvd3b84VxjjFvHTGzke31eJa2FZbCFJopgANbX5AjjxEPPAXtN=w1600-h1000-k-no",
+          "title": "موقف دمياط الجديدة",
+          "caption": "الموقف المركزي بمدينة دمياط الجديدة",
+          "sortOrder": 0
+        }
+      ]
+    }
+  ]
+}
