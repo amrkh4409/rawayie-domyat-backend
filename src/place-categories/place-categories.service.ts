@@ -53,6 +53,7 @@ export interface PlaceCategoryFlatView {
   description: string | null;
   isFallbackLocale: boolean;
   placeCount: number;
+  translations?: PlaceCategoryTranslationView[];
 }
 
 export interface PlaceCategoryAdminView {
@@ -152,6 +153,7 @@ export class PlaceCategoriesService {
             description: exact?.description || fallback?.description || null,
             isFallbackLocale: !exact,
             placeCount: dataset.places?.filter((p: any) => p.categorySlug === cat.slug).length || 0,
+            translations: cat.translations || [],
           };
         });
         return {
@@ -409,6 +411,12 @@ export class PlaceCategoriesService {
       };
     }
 
+    const translations = row.translations.map((t) => ({
+      locale: t.locale,
+      name: t.name,
+      description: t.description,
+    }));
+
     const exact = row.translations.find(
       (t) => t.locale.toLowerCase() === locale.toLowerCase(),
     );
@@ -424,6 +432,7 @@ export class PlaceCategoriesService {
         description: exact.description,
         isFallbackLocale: false,
         placeCount,
+        translations,
       };
     }
 
@@ -439,6 +448,7 @@ export class PlaceCategoriesService {
       description: fallback?.description ?? null,
       isFallbackLocale: Boolean(fallback),
       placeCount,
+      translations,
     };
   }
 }
