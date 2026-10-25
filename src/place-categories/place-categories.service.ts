@@ -126,14 +126,20 @@ export class PlaceCategoriesService {
         },
       };
     } catch (err) {
-      this.logger.warn(`Database unreachable, falling back to places-dataset.json: ${(err as any)?.message}`);
+      this.logger.warn(
+        `Database unreachable, falling back to places-dataset.json: ${(err as any)?.message}`,
+      );
       return this.listFromFallback(locale);
     }
   }
 
   private listFromFallback(locale: ResolvedLocale) {
     try {
-      const datasetPath = path.join(process.cwd(), 'prisma', 'places-dataset.json');
+      const datasetPath = path.join(
+        process.cwd(),
+        'prisma',
+        'places-dataset.json',
+      );
       if (fs.existsSync(datasetPath)) {
         const dataset = JSON.parse(fs.readFileSync(datasetPath, 'utf8'));
         const categories = dataset.categories || [];
@@ -152,7 +158,9 @@ export class PlaceCategoriesService {
             name: exact?.name || fallback?.name || cat.slug,
             description: exact?.description || fallback?.description || null,
             isFallbackLocale: !exact,
-            placeCount: dataset.places?.filter((p: any) => p.categorySlug === cat.slug).length || 0,
+            placeCount:
+              dataset.places?.filter((p: any) => p.categorySlug === cat.slug)
+                .length || 0,
             translations: cat.translations || [],
           };
         });
@@ -167,7 +175,10 @@ export class PlaceCategoriesService {
         };
       }
     } catch (e) {
-      this.logger.error('Fallback dataset read error in PlaceCategoriesService', e);
+      this.logger.error(
+        'Fallback dataset read error in PlaceCategoriesService',
+        e,
+      );
     }
     return { data: [], meta: { total: 0, page: 1, limit: 50, totalPages: 1 } };
   }
@@ -197,7 +208,9 @@ export class PlaceCategoriesService {
       const fallbackList = this.listFromFallback(locale);
       const found = fallbackList.data.find((c: any) => c.slug === slug);
       if (found) return found;
-      throw new NotFoundException(`Place category with slug "${slug}" not found`);
+      throw new NotFoundException(
+        `Place category with slug "${slug}" not found`,
+      );
     }
   }
 
