@@ -127,6 +127,24 @@
           "description": "Government headquarters, civic authorities, courthouses, and municipal services"
         }
       ]
+    },
+    {
+      "slug": "hotels",
+      "icon": "hotel",
+      "color": "#8B5CF6",
+      "order": 8,
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "فنادق ومنتجعات",
+          "description": "أفخم الفنادق والمنتجعات السياحية الراقية في دمياط ورأس البر"
+        },
+        {
+          "locale": "EN",
+          "name": "Hotels & Resorts",
+          "description": "Luxury hotels and premium seaside resorts across Damietta and Ras El Bar"
+        }
+      ]
     }
   ],
   "places": [
@@ -214,9 +232,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmpDu6Ds7mO6pdPlwF8OjRaaDjV3ma_Qj5xiTU3j8-5wf0b0e6yxdN3jL_Jfx3NCJrRv17lhQZu51oNIJjRHm1mnnooL3MQKXtHu-9fduHNNqEyMhC74qbtqffOc1fbZJDG1rX=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmpDu6Ds7mO6pdPlwF8OjRaaDjV3ma_Qj5xiTU3j8-5wf0b0e6yxdN3jL_Jfx3NCJrRv17lhQZu51oNIJjRHm1mnnooL3MQKXtHu-9fduHNNqEyMhC74qbtqffOc1fbZJDG1rX=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-governorate-headquarters-09l7ps.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-governorate-headquarters-09l7ps.webp",
           "title": "الواجهة المعمارية لديوان عام محافظة دمياط",
           "caption": "مقر ديوان عام محافظة دمياط المطل على ضفاف النيل",
           "sortOrder": 0
@@ -399,9 +417,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjbUxkwHsEBjO81pfqca1cys8JnLi6vJxGITol0qt3No0Vo3GkyEjz4gvmF7VZ_bLn6rDZLklr29AngY-zj9Tr42VhJj2M_TFlzfgvYExYJGMcmPKoqink7eVIttC9ZHe79yWw=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjbUxkwHsEBjO81pfqca1cys8JnLi6vJxGITol0qt3No0Vo3GkyEjz4gvmF7VZ_bLn6rDZLklr29AngY-zj9Tr42VhJj2M_TFlzfgvYExYJGMcmPKoqink7eVIttC9ZHe79yWw=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-chamber-of-commerce-mk50nh.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-chamber-of-commerce-mk50nh.webp",
           "title": "مقر الغرفة التجارية بميدان سرور",
           "caption": "المقر التاريخي للغرفة التجارية المصرية بدمياط",
           "sortOrder": 0
@@ -491,9 +509,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2cm1YLfRE6wGOpq0orfgx2fzTfbc2vtDyUYcWRh-fe3Tm_VwUS_oLxLSp9a-DTzgOtGAMAbPkCZXSB_EnVUt_DxjOqFh129m59vA9VuKzD8NoDMbO1yjE2Erb8Ff-N9ygzM1eRw=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2cm1YLfRE6wGOpq0orfgx2fzTfbc2vtDyUYcWRh-fe3Tm_VwUS_oLxLSp9a-DTzgOtGAMAbPkCZXSB_EnVUt_DxjOqFh129m59vA9VuKzD8NoDMbO1yjE2Erb8Ff-N9ygzM1eRw=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/new-damietta-development-authority-z5lqyu.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/new-damietta-development-authority-z5lqyu.webp",
           "title": "مقر جهاز تنمية مدينة دمياط الجديدة",
           "caption": "الصرح الإداري والخدمي في قلب مدينة دمياط الجديدة",
           "sortOrder": 0
@@ -580,9 +598,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjfiBwYwrM9Zq9g8SArjCX7CbK9KAYgNxE6_BIWLqGpuE2EqxKWRE2roB3nF-VTlzUyMFKA8MCnRajSpmSD6FNkZO-AqnplYLumm66CI6eeQ9deYnrF1uTwYW7IOwAyA4y47L1=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjfiBwYwrM9Zq9g8SArjCX7CbK9KAYgNxE6_BIWLqGpuE2EqxKWRE2roB3nF-VTlzUyMFKA8MCnRajSpmSD6FNkZO-AqnplYLumm66CI6eeQ9deYnrF1uTwYW7IOwAyA4y47L1=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-passport-office-rcg7zh.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-passport-office-rcg7zh.webp",
           "title": "مكتب جوازات دمياط",
           "caption": "مقر إدارة الجوازات والهجرة والجنسية بدمياط",
           "sortOrder": 0
@@ -675,9 +693,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfD6R3_mIRhV9Lk8E3sIwDY2HraAKLOPsaYg5xZGs02ZDIodxDtxD2MhrYRBpkAQk8oA8BYq01_UledIqiSquSG0Q1wRSU-3fmR0a1Y2mR1wRGgDm3P-DI4SoBzlxlHHCx4BAI=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfD6R3_mIRhV9Lk8E3sIwDY2HraAKLOPsaYg5xZGs02ZDIodxDtxD2MhrYRBpkAQk8oA8BYq01_UledIqiSquSG0Q1wRSU-3fmR0a1Y2mR1wRGgDm3P-DI4SoBzlxlHHCx4BAI=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-specialized-hospital-gnmcq9.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-specialized-hospital-gnmcq9.webp",
           "title": "مستشفى دمياط التخصصي",
           "caption": "الصرح الطبي التخصصي على ضفاف النيل بدمياط",
           "sortOrder": 0
@@ -769,9 +787,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvVVls0r61rMuaoSA-0xhAY9IDyaSNb_F_PlqYUR2H6ve0CYbEPeNxz9ttZNUgMM90pgfB5cSjtBAI2LXapYMK_Epak7FI40XSk0KsNpHyJrbhYfHW4UGaZLKOYzbM-IrijL83=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvVVls0r61rMuaoSA-0xhAY9IDyaSNb_F_PlqYUR2H6ve0CYbEPeNxz9ttZNUgMM90pgfB5cSjtBAI2LXapYMK_Epak7FI40XSk0KsNpHyJrbhYfHW4UGaZLKOYzbM-IrijL83=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-oncology-center-029myj.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-oncology-center-029myj.webp",
           "title": "مركز أورام دمياط",
           "caption": "الصرح التخصصي لعلاج الأورام بدمياط",
           "sortOrder": 0
@@ -862,9 +880,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4-AXc6djUAwFI825M9bxoeJJ5JKVcPSABlwf_ZE_lw7h2UnKgh-714hqCICBs3Hw59_e2UlQYUMwUyaATOuBXgrTNMuDXtVs9DI6Phba-bcHAUcpMPNbQ_m0ZKORAIxe6d37avw=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4-AXc6djUAwFI825M9bxoeJJ5JKVcPSABlwf_ZE_lw7h2UnKgh-714hqCICBs3Hw59_e2UlQYUMwUyaATOuBXgrTNMuDXtVs9DI6Phba-bcHAUcpMPNbQ_m0ZKORAIxe6d37avw=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-general-hospital-7fxmyg.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-general-hospital-7fxmyg.webp",
           "title": "مستشفى دمياط العام",
           "caption": "أحد أعرق الصروح العلاجية العامة في محافظة دمياط",
           "sortOrder": 0
@@ -955,9 +973,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLccU9OUonWqK0P0u5VE9E0vbCZoedvSXw_mvS4H0irmklK41BGdAfAJ1GJSiqvKu9RnPIJikN3nzg_elvXprzjHqPiUQfMLnVXDORIKTvu5ICT1cgQHy4LCsF_d5juORXhkidhD=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLccU9OUonWqK0P0u5VE9E0vbCZoedvSXw_mvS4H0irmklK41BGdAfAJ1GJSiqvKu9RnPIJikN3nzg_elvXprzjHqPiUQfMLnVXDORIKTvu5ICT1cgQHy4LCsF_d5juORXhkidhD=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/al-azhar-university-hospital-damietta-e3kgkk.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/al-azhar-university-hospital-damietta-e3kgkk.webp",
           "title": "مستشفى الأزهر الجامعي بدمياط الجديدة",
           "caption": "الصرح الاستشفائي الجامعي المتقدم",
           "sortOrder": 0
@@ -1046,9 +1064,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQH6QsjKcxSs0a4yhaRKM6ABlJz8S-fiqtvHuiaM2wDhXBHcHP5SN-krVdBTkI8OWkCp_eg_hB3_wiKHAF5G2TjWvNZqxIA473EfzhkHh5lIF6XL195j2MVWM1AF2h24YsUX-oRwvmu4k=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQH6QsjKcxSs0a4yhaRKM6ABlJz8S-fiqtvHuiaM2wDhXBHcHP5SN-krVdBTkI8OWkCp_eg_hB3_wiKHAF5G2TjWvNZqxIA473EfzhkHh5lIF6XL195j2MVWM1AF2h24YsUX-oRwvmu4k=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ras-el-bar-central-hospital-lmknam.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ras-el-bar-central-hospital-lmknam.webp",
           "title": "مستشفى رأس البر المركزي",
           "caption": "الصرح الطبي لخدمة رواد مدينة رأس البر",
           "sortOrder": 0
@@ -1141,9 +1159,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcu4f2vLU4Gt7bjIXn2tN4BIun-BkBatHCKVkBm0vTizz1LgZaUEWP08n21RN7uk1PBw5pwzWNC8hkXfKsRAVgGqusB_8PV0RKyasgQEvkz0kjRiPmn8Dyyu7uud-Uj0jIA-qi7=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcu4f2vLU4Gt7bjIXn2tN4BIun-BkBatHCKVkBm0vTizz1LgZaUEWP08n21RN7uk1PBw5pwzWNC8hkXfKsRAVgGqusB_8PV0RKyasgQEvkz0kjRiPmn8Dyyu7uud-Uj0jIA-qi7=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-furniture-city-r2da1z.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-furniture-city-r2da1z.webp",
           "title": "معارض مدينة دمياط للأثاث",
           "caption": "تصاميم وأثاث راقٍ بمدينة دمياط للأثاث بشطا",
           "sortOrder": 0
@@ -1231,9 +1249,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe18NeJL7N7Ej7OxsEyvk9EFYOB9zOjf2J85ePGDnGzN3FtdBG_XqV5rn8ZY80wo6Sr9wPBaNP0RLVhYDIAGO40Tp_2vXllPB4FrXGVOvtwu1miTQjyX8kY2jXPmo1vdbW04YFD2Q=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe18NeJL7N7Ej7OxsEyvk9EFYOB9zOjf2J85ePGDnGzN3FtdBG_XqV5rn8ZY80wo6Sr9wPBaNP0RLVhYDIAGO40Tp_2vXllPB4FrXGVOvtwu1miTQjyX8kY2jXPmo1vdbW04YFD2Q=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/abdel-rahim-mostafa-furniture-district-t9eel5.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/abdel-rahim-mostafa-furniture-district-t9eel5.webp",
           "title": "أفخر صالات عرض الأثاث بدمياط",
           "caption": "تصميمات دمياطية تجمع الأصالة والمعاصرة",
           "sortOrder": 0
@@ -1313,9 +1331,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc-srk4hQhb1VwgYVYHcbnxsR3mpwC3KzJir5dlyMSlQTUgyjRKu2AjAoIur4e37cjuEF8kXkXg1Ny8PrLQd-YOtjg2KH9aAdfk8n4vvJL_7hE7c_vsylFz_khTX0k9M6Xjb4Ct=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc-srk4hQhb1VwgYVYHcbnxsR3mpwC3KzJir5dlyMSlQTUgyjRKu2AjAoIur4e37cjuEF8kXkXg1Ny8PrLQd-YOtjg2KH9aAdfk8n4vvJL_7hE7c_vsylFz_khTX0k9M6Xjb4Ct=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ezbet-el-borg-shipbuilding-yards-dh3lgu.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ezbet-el-borg-shipbuilding-yards-dh3lgu.webp",
           "title": "ترسانة بناء السفن بعزبة البرج",
           "caption": "هياكل السفن العملاقة قيد الإنشاء على ضفاف النيل",
           "sortOrder": 0
@@ -1402,9 +1420,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcroFKbzHFqiNH_Gfan8i3HGs-u_EPRKCino7d4UsbrCzIUAAtsuoK6gsGm33ypH8fdssWpiWA0VNlp0OZJNcdBwIs86Ff_QQSPmw9maE0q9Kx53dMbZ6L9cC4p9bYwAKY6Aek=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcroFKbzHFqiNH_Gfan8i3HGs-u_EPRKCino7d4UsbrCzIUAAtsuoK6gsGm33ypH8fdssWpiWA0VNlp0OZJNcdBwIs86Ff_QQSPmw9maE0q9Kx53dMbZ6L9cC4p9bYwAKY6Aek=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-furniture-syndicate-showroom-kyskk0.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-furniture-syndicate-showroom-kyskk0.webp",
           "title": "إبداعات نقابة صناع الأثاث",
           "caption": "أرقى المنتجات الخشبية المعتمدة",
           "sortOrder": 0
@@ -1496,9 +1514,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLetf-oS2Piz4tkOIAYb587IjfycW7LtH1st0Pndx9oSs_vCu_ITVpnBTvS0PL9uP2KaxtCusDYYeS23IcxVCSLwkTPs3Cnx3XYFebCuk8wTCwFG1YYukC-ONPfMo6dI_sKQQXkJ=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLetf-oS2Piz4tkOIAYb587IjfycW7LtH1st0Pndx9oSs_vCu_ITVpnBTvS0PL9uP2KaxtCusDYYeS23IcxVCSLwkTPs3Cnx3XYFebCuk8wTCwFG1YYukC-ONPfMo6dI_sKQQXkJ=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/elbadry-sweets-damietta-obkczy.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/elbadry-sweets-damietta-obkczy.webp",
           "title": "حلويات دمياط الشرقية والمشبك",
           "caption": "المشبك والحلويات الشرقية الفاخرة بحلويات البدري",
           "sortOrder": 0
@@ -1585,9 +1603,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLejQlknmF8T3fBJvyA1rxCb02cO32epUSjOekGM-F-v-N-sG7FksgnYBtde_4kL36CtFLdOyR_K3X6GfmlBWLOvgz5XKz4pCa21C8BWs03VloL8UXmIZufRecHQQTjoKM9X4XEpDQ=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLejQlknmF8T3fBJvyA1rxCb02cO32epUSjOekGM-F-v-N-sG7FksgnYBtde_4kL36CtFLdOyR_K3X6GfmlBWLOvgz5XKz4pCa21C8BWs03VloL8UXmIZufRecHQQTjoKM9X4XEpDQ=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/nashat-sweets-ras-el-bar-9p6gyu.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/nashat-sweets-ras-el-bar-9p6gyu.webp",
           "title": "حلويات وجيلاتي نشأت",
           "caption": "تشكيلة الحلويات الشرقية والمثلجات برأس البر",
           "sortOrder": 0
@@ -1676,9 +1694,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfB6UxkO7hxa309vSe9-GLaZ1sRxUtal-VjwCu7xW9ccJ_n7EeyjYLQsFjQFji0XLVBPly2weWBnQJV2MFFSQjhPGEMUvoFkQv2Ix1QwwLV6D--ORbqmasZsCB2NVQzI25ZS7KA=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfB6UxkO7hxa309vSe9-GLaZ1sRxUtal-VjwCu7xW9ccJ_n7EeyjYLQsFjQFji0XLVBPly2weWBnQJV2MFFSQjhPGEMUvoFkQv2Ix1QwwLV6D--ORbqmasZsCB2NVQzI25ZS7KA=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ibn-hamido-seafood-damietta-ujazrk.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ibn-hamido-seafood-damietta-ujazrk.webp",
           "title": "مأكولات بحرية طازجة بمطعم ابن حميدو",
           "caption": "أطباق الأسماك والسي فود الطازجة",
           "sortOrder": 0
@@ -1765,9 +1783,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLca0Gnqdy__lq8oXuyu0Gt4e98fIcP23Y6xznwPrdfV4dFo7t9eTBOnIQpoTVHsbTdMDWQHqx6IRyPNI1JJ0g6Mvp1qbdNPFJ99C-nvYTeiANFG5s3ohQgByvw3p38XTQyddWmtUWHf6X4=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLca0Gnqdy__lq8oXuyu0Gt4e98fIcP23Y6xznwPrdfV4dFo7t9eTBOnIQpoTVHsbTdMDWQHqx6IRyPNI1JJ0g6Mvp1qbdNPFJ99C-nvYTeiANFG5s3ohQgByvw3p38XTQyddWmtUWHf6X4=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/el-hag-sayed-seafood-ras-el-bar-c1yedm.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/el-hag-sayed-seafood-ras-el-bar-c1yedm.webp",
           "title": "إطلالة مطعم الحاج سيد بالجربي",
           "caption": "جلسات نيلية مميزة ومأكولات بحرية طازجة",
           "sortOrder": 0
@@ -1854,9 +1872,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLekGHP4VAugKWoJ0M2GhBJ_UqL3ZvNZIAQzyDEt7ZvcLg_qYpFYLVfx81os8GnBjwrGTZT-AG_cSgtyx2rlMZjWJQZTzfMTLhdojr_8XtUlMnK_ak2TyTGYzHta5MsOQSAqgO739A=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLekGHP4VAugKWoJ0M2GhBJ_UqL3ZvNZIAQzyDEt7ZvcLg_qYpFYLVfx81os8GnBjwrGTZT-AG_cSgtyx2rlMZjWJQZTzfMTLhdojr_8XtUlMnK_ak2TyTGYzHta5MsOQSAqgO739A=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/el-khabbaz-restaurant-new-damietta-5fskht.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/el-khabbaz-restaurant-new-damietta-5fskht.webp",
           "title": "أطباق مطعم الخباز",
           "caption": "المشويات والفطير المشلتت الشرقي",
           "sortOrder": 0
@@ -1944,9 +1962,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQPO8Ltz-wcVqZ9L8_Kidv4sNMzkVlZ3KmC9ooySN_U5AW6Z18Cm3WzkpeP40il6zJddWSBVgLclk7tATHmzNAioBFkR7AhGaGdd24k1vHs8E2zEXQu3W7KWYcG1WPggK_Pk4ECu-0eW4=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQPO8Ltz-wcVqZ9L8_Kidv4sNMzkVlZ3KmC9ooySN_U5AW6Z18Cm3WzkpeP40il6zJddWSBVgLclk7tATHmzNAioBFkR7AhGaGdd24k1vHs8E2zEXQu3W7KWYcG1WPggK_Pk4ECu-0eW4=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/el-lessan-waterfront-cafes-lvrsvo.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/el-lessan-waterfront-cafes-lvrsvo.webp",
           "title": "كافيهات ممشى اللسان",
           "caption": "جلسات المقاهي المطلة على مياه البحر الأبيض المتوسط",
           "sortOrder": 0
@@ -2038,18 +2056,18 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeltHPyluU1MaEa0o06dTK11z4CF6jkkzvgLsgeSV6y0CD5omPXIhcSOX7rORU87sN6Doxlt2mA2qWjH_ZMIj62RdxNi6YH9AbbXw4hQI2RayO4gg2qK6ROIO0UK4c-XX8h-d9MjbT3eVEw=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeltHPyluU1MaEa0o06dTK11z4CF6jkkzvgLsgeSV6y0CD5omPXIhcSOX7rORU87sN6Doxlt2mA2qWjH_ZMIj62RdxNi6YH9AbbXw4hQI2RayO4gg2qK6ROIO0UK4c-XX8h-d9MjbT3eVEw=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ras-el-bar-lighthouse-ngcniu.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ras-el-bar-lighthouse-ngcniu.webp",
           "title": "بانوراما اللسان والمنارة",
           "caption": "إطلالة على مياه البحر الأبيض المتوسط وممشى اللسان",
           "sortOrder": 0
         },
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=1600&q=80",
-          "thumbnailUrl": "https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=600&q=80",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ras-el-bar-lighthouse-23m3zf.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ras-el-bar-lighthouse-23m3zf.webp",
           "title": "منظر الغروب عند اللسان",
           "caption": "غروب الشمس الساحر عند نقطة التقاء البحر والنهر",
           "sortOrder": 1
@@ -2131,9 +2149,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfk9oqsJ3BDEk32P5QVW81ZLHJQeX1ArnQFPQ-UT7U7feqrO8rQgfmG4CX8f4OcfaQnqo_dXocOu4kOYsSLovBR2ypdTq0zGIC2-6EtGCWYJD6KL8iNdZLJQ1QGf7Vw-blxwqbF=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfk9oqsJ3BDEk32P5QVW81ZLHJQeX1ArnQFPQ-UT7U7feqrO8rQgfmG4CX8f4OcfaQnqo_dXocOu4kOYsSLovBR2ypdTq0zGIC2-6EtGCWYJD6KL8iNdZLJQ1QGf7Vw-blxwqbF=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/amr-ibn-al-aas-mosque-damietta-dpcsi9.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/amr-ibn-al-aas-mosque-damietta-dpcsi9.webp",
           "title": "الصحن الداخلي للجامع",
           "caption": "الأعمدة الرخامية والأروقة التاريخية للمسجد",
           "sortOrder": 0
@@ -2223,9 +2241,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRIaq-7JuujgJK_7rJdxE_iJEpM4vxH6srsGrO8eEH9MlPFJRVnvwG5YNfEoL49W7bXHrt-91aUQo6fTh5qMVGTt3T7XFceSFixWpJezdD4zXgw1hgUz4bpfmJvsC6f8bU9IaTNaSXnMQ=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRIaq-7JuujgJK_7rJdxE_iJEpM4vxH6srsGrO8eEH9MlPFJRVnvwG5YNfEoL49W7bXHrt-91aUQo6fTh5qMVGTt3T7XFceSFixWpJezdD4zXgw1hgUz4bpfmJvsC6f8bU9IaTNaSXnMQ=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/tabiet-orabi-fort-ezbet-el-borg-xgg591.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/tabiet-orabi-fort-ezbet-el-borg-xgg591.webp",
           "title": "أسوار طابية عرابي التاريخية",
           "caption": "القلعة التاريخية عند مدخل بوغاز دمياط بعزبة البرج",
           "sortOrder": 0
@@ -2307,9 +2325,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeP2h__vbYIHN6JFSqbs3ygXxfcdazPf5BBkOV6N4HOqMhbi9WQ9rUjIIGGKFsBeG-rp_MbnRr2VdBRwjPzIztMFvEPgWCe8LB25aPDRraRWV_0USs5E8-Oh-c8AXzBO9CwRYw=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeP2h__vbYIHN6JFSqbs3ygXxfcdazPf5BBkOV6N4HOqMhbi9WQ9rUjIIGGKFsBeG-rp_MbnRr2VdBRwjPzIztMFvEPgWCe8LB25aPDRraRWV_0USs5E8-Oh-c8AXzBO9CwRYw=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/historic-damietta-metal-bridge-63pgvb.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/historic-damietta-metal-bridge-63pgvb.webp",
           "title": "جسر الحضارة المعدني بدمياط",
           "caption": "كوبري دمياط المعدني التراثي على النيل",
           "sortOrder": 0
@@ -2397,9 +2415,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVwvLzWfeoJ4Jse56c6Z13qbH0quluXR_R0qY9g68pfbRTePMA13y1JIEEI5GQ5j2lMYMHZghLK-YIhnddKFlKDHKORmzKV_2S0jX7DNIQikB_zDkNyjL1UuyU29dA2CWSPu0IXgvlkbs=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVwvLzWfeoJ4Jse56c6Z13qbH0quluXR_R0qY9g68pfbRTePMA13y1JIEEI5GQ5j2lMYMHZghLK-YIhnddKFlKDHKORmzKV_2S0jX7DNIQikB_zDkNyjL1UuyU29dA2CWSPu0IXgvlkbs=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/al-bahr-grand-mosque-damietta-mein2l.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/al-bahr-grand-mosque-damietta-mein2l.webp",
           "title": "جامع البحر الكبير على كورنيش النيل",
           "caption": "مآذن وقباب جامع البحر في قلب مدينة دمياط",
           "sortOrder": 0
@@ -2579,9 +2597,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkox61H2TAgKoimbkkfd5PKjCy7ISHxOMORKtxraxgiio2scN_C3iF8CDRMaDw_BrJc6EZxXODW0p1OQPU-uM7FWoQUwFdhYcXt2NMOHOX0K2IbhO02hQJboPN_rDh41ujaB17IQ=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkox61H2TAgKoimbkkfd5PKjCy7ISHxOMORKtxraxgiio2scN_C3iF8CDRMaDw_BrJc6EZxXODW0p1OQPU-uM7FWoQUwFdhYcXt2NMOHOX0K2IbhO02hQJboPN_rDh41ujaB17IQ=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-university-eze4bd.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-university-eze4bd.webp",
           "title": "حرم جامعة دمياط",
           "caption": "الحرم الجامعي الحديث بمدينة دمياط الجديدة",
           "sortOrder": 0
@@ -2681,9 +2699,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVBuIdUEo65TlxIBdEGICgzQQj-rXRyiNAZ7FNbeM20v3a6Mg84PGDHRPDbTqZsBj-36AbBE-sxTP0COnoR7a6ndCwn9ro2ilOHF6rvmwcqPgEpjW_Fq12OWDnFC9-WCVisZhe=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVBuIdUEo65TlxIBdEGICgzQQj-rXRyiNAZ7FNbeM20v3a6Mg84PGDHRPDbTqZsBj-36AbBE-sxTP0COnoR7a6ndCwn9ro2ilOHF6rvmwcqPgEpjW_Fq12OWDnFC9-WCVisZhe=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-railway-station-66s4zp.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-railway-station-66s4zp.webp",
           "title": "محطة قطار دمياط",
           "caption": "ميدان ومحطة قطارات السكة الحديد بدمياط",
           "sortOrder": 0
@@ -2787,9 +2805,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVf2Fe3yaR1Ar9Xdz1zh-UkTHmoxIUa5J9VQ5oJmigyK12SjkRxGs7rS5W6CxzJS3cuNzVhsbHRDj97STMAPu6GB1P9gBWcCiKotqOT-j0Yqp8Rf9OMGnSek1ChRRUedIF1ns=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVf2Fe3yaR1Ar9Xdz1zh-UkTHmoxIUa5J9VQ5oJmigyK12SjkRxGs7rS5W6CxzJS3cuNzVhsbHRDj97STMAPu6GB1P9gBWcCiKotqOT-j0Yqp8Rf9OMGnSek1ChRRUedIF1ns=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/shatta-central-bus-terminal-vnev3n.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/shatta-central-bus-terminal-vnev3n.webp",
           "title": "موقف شطا الإقليمي",
           "caption": "مجمع مواقف شطا المركزي للنقل بين المحافظات",
           "sortOrder": 0
@@ -2887,9 +2905,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqPwnAvdh67FK5-r1-t3blDuqi82vPO4eZ_aMrwiIjWBFzJMzhQHEgOIPnZOzgGGNsvpk-IF7nikpyu0UyjarLq8J5_g3fUuop2i--tXy6A42AjdDHslGGrVFmcqJtQO5zXuOt=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqPwnAvdh67FK5-r1-t3blDuqi82vPO4eZ_aMrwiIjWBFzJMzhQHEgOIPnZOzgGGNsvpk-IF7nikpyu0UyjarLq8J5_g3fUuop2i--tXy6A42AjdDHslGGrVFmcqJtQO5zXuOt=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ras-el-bar-central-terminal-a6xxcp.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ras-el-bar-central-terminal-a6xxcp.webp",
           "title": "موقف رأس البر",
           "caption": "المحطة المركزية برأس البر",
           "sortOrder": 0
@@ -2973,9 +2991,9 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_-_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1.jpg",
-          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_-_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1.jpg",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ras-el-bar-ezbet-el-borg-nile-ferry-3zakpq.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/ras-el-bar-ezbet-el-borg-nile-ferry-3zakpq.webp",
           "title": "معدية النيل برأس البر",
           "caption": "عبور نهر النيل بين رأس البر وعزبة البرج",
           "sortOrder": 0
@@ -3075,11 +3093,697 @@
       "media": [
         {
           "type": "IMAGE",
-          "provider": "EXTERNAL",
-          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfs0u25lCUdcKWn9KAErRRgDpIQi3dPlAVvxG6UmVhtzQH7JH7kx9p77i7EmCw4cdhTRHijq1AEYzaLxILPySwvd3b84VxjjFvHTGzke31eJa2FZbCFJopgANbX5AjjxEPPAXtN=w1600-h1000-k-no",
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfs0u25lCUdcKWn9KAErRRgDpIQi3dPlAVvxG6UmVhtzQH7JH7kx9p77i7EmCw4cdhTRHijq1AEYzaLxILPySwvd3b84VxjjFvHTGzke31eJa2FZbCFJopgANbX5AjjxEPPAXtN=w1600-h1000-k-no",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/new-damietta-central-terminal-l8wvs1.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/new-damietta-central-terminal-l8wvs1.webp",
           "title": "موقف دمياط الجديدة",
           "caption": "الموقف المركزي بمدينة دمياط الجديدة",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "steigenberger-hotel-el-lessan",
+      "categorySlug": "hotels",
+      "status": "PUBLISHED",
+      "latitude": 31.5245337,
+      "longitude": 31.8427263,
+      "phone": "0572545555",
+      "email": "info.elessan@steigenberger.com",
+      "website": "https://hrewards.com/en/steigenberger-hotel-el-lessan-ras-el-bar",
+      "googleMapsUrl": "https://www.google.com/maps/place/Steigenberger+Hotel+El+Lessan/@31.5245337,31.8427263,17z/data=!3m1!4b1!4m9!3m8!1s0x14f9f7324e550569:0x1665350d0779bd61!5m2!4m1!1i2!8m2!3d31.5245337!4d31.8427263!16s%2Fg%2F11d_7z6ksj?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "00:00 - 23:59",
+        "tuesday": "00:00 - 23:59",
+        "wednesday": "00:00 - 23:59",
+        "thursday": "00:00 - 23:59",
+        "friday": "00:00 - 23:59",
+        "saturday": "00:00 - 23:59",
+        "sunday": "00:00 - 23:59"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "فندق شتيجنبرجر اللسان رأس البر",
+          "shortDescription": "أفخم فندق 5 نجوم في الدلتا بإطلالة بانورامية ساحرة على ملتقى نهر النيل بالبحر الأبيض المتوسط.",
+          "description": "تحفة معمارية وفندقية عالمية تقع في النقطة الجغرافية الفريدة عند ملتقى النيل بالبحر في رأس البر. يضم الفندق 153 غرفة وجناحاً فاخراً، ومطاعم عالمية راقية، وسبا وحمام سباحة مطل على البحر مباشرة، مع قاعات مؤتمرات واحتفالات كبرى.",
+          "address": "منطقة اللسان، نهاية شارع بورسعيد، رأس البر، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Steigenberger Hotel El Lessan Ras El Bar",
+          "shortDescription": "The premier 5-star luxury hotel in the Nile Delta, located at the iconic meeting point of the Nile and the Mediterranean Sea.",
+          "description": "An architectural and hospitality landmark set at the legendary tip of Ras El Bar where the River Nile meets the Mediterranean Sea. Features 153 luxury rooms and suites, gourmet restaurants, seaside infinity pool and world-class spa facilities.",
+          "address": "El Lessan Peninsula, End of Port Said Street, Ras El Bar, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/steigenberger-hotel-el-lessan-elg5o5.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/steigenberger-hotel-el-lessan-elg5o5.webp",
+          "title": "فندق شتيجنبرجر اللسان برأس البر",
+          "caption": "الواجهة البحرية الفاخرة لفندق شتيجنبرجر اللسان عند ملتقى البحر والنيل",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "dolphin-ras-el-bar-hotel",
+      "categorySlug": "hotels",
+      "status": "PUBLISHED",
+      "latitude": 31.5098266,
+      "longitude": 31.8345829,
+      "phone": "0572528888",
+      "email": "contact@dolphinresort-eg.com",
+      "website": "https://dolphinresort-eg.com",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%81%D9%86%D8%AF%D9%82+%D8%AF%D9%88%D9%84%D9%81%D9%8A%D9%86+%D8%B1%D8%A7%D8%B3+%D8%A7%D9%84%D8%A8%D8%B1+Dolphin+Ras+El+Bar+Hotel%E2%80%AD/@31.5098266,31.8345829,17z/data=!4m9!3m8!1s0x14f9f0c772db5283:0xd0e2bfac85f99935!5m2!4m1!1i2!8m2!3d31.5098266!4d31.8345829!16s%2Fg%2F11b6dpxvq8?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "00:00 - 23:59",
+        "tuesday": "00:00 - 23:59",
+        "wednesday": "00:00 - 23:59",
+        "thursday": "00:00 - 23:59",
+        "friday": "00:00 - 23:59",
+        "saturday": "00:00 - 23:59",
+        "sunday": "00:00 - 23:59"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "فندق دولفين رأس البر",
+          "shortDescription": "فندق 4 نجوم فاخر صف أول على شاطئ البحر الأبيض المتوسط مباشرة برأس البر.",
+          "description": "من أرقى وأشهر منتجعات رأس البر الشاطئية في شارع 109. يوفر غرفاً وأجنحة فندقية عصرية بإطلالات بانورامية مفتوحة على البحر، ومسبحاً خارجياً خاصاً، ومطعماً يقدم أشهى المأكولات البحرية والشرقية.",
+          "address": "شارع 109، الكورنيش الساحلي، رأس البر، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Dolphin Ras El Bar Hotel & Resort",
+          "shortDescription": "Premium 4-star beachfront resort located directly on the Mediterranean coastline in Ras El Bar.",
+          "description": "One of the most acclaimed seaside hotels in Ras El Bar at Street 109, offering modern suites with panoramic Mediterranean views, outdoor swimming pools, private beach access, and fine seafood dining.",
+          "address": "Street 109, Coastal Beach Road, Ras El Bar, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/dolphin-ras-el-bar-hotel-oh8rmm.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/dolphin-ras-el-bar-hotel-oh8rmm.webp",
+          "title": "فندق دولفين رأس البر",
+          "caption": "إطلالة فندق ومنتجع دولفين المواجه لرمال شاطئ رأس البر",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "al-fayrouz-armed-forces-hotel-ras-el-bar",
+      "categorySlug": "hotels",
+      "status": "PUBLISHED",
+      "latitude": 31.5016768,
+      "longitude": 31.8106555,
+      "phone": "0572522201",
+      "email": "info@fayrouz-raselbar.eg",
+      "website": "https://maps.google.com/?q=31.5016768,31.8106555",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%86%D8%A7%D8%AF%D9%8A+%D9%88%D9%81%D9%86%D8%AF%D9%82+%D8%B6%D8%A8%D8%A7%D8%B7+%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9+%D8%A8%D8%B1%D8%A3%D8%B3+%D8%A7%D9%84%D8%A8%D8%B1%E2%80%AD/@31.5016768,31.8106555,17z/data=!4m9!3m8!1s0x14f9fa77d58b7a33:0x49c66ba4c8586785!5m2!4m1!1i2!8m2!3d31.5016768!4d31.8106555!16s%2Fg%2F1tfthkcq?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "00:00 - 23:59",
+        "tuesday": "00:00 - 23:59",
+        "wednesday": "00:00 - 23:59",
+        "thursday": "00:00 - 23:59",
+        "friday": "00:00 - 23:59",
+        "saturday": "00:00 - 23:59",
+        "sunday": "00:00 - 23:59"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "نادي وفندق الفيروز للقوات المسلحة برأس البر",
+          "shortDescription": "فندق ومنتجع سياحي راقٍ يتمتع بمساحات خضراء شاسعة وإطلالة مباشرة على مجرى نهر النيل.",
+          "description": "صرح سياحي عريق يقع في منطقة الجربي الهادئة برأس البر، ويضم شاليهات وغرفاً فندقية مجهزة، حدائق غناء، ملاعب رياضية، ومطاعم وكافيهات تطل مباشرة على النيل واليخوت النيلية.",
+          "address": "منطقة الجربي السياحية، رأس البر، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Al Fayrouz Armed Forces Hotel & Club",
+          "shortDescription": "Distinguished hotel and social resort boasting expansive green landscapes directly along the Nile bank in Ras El Bar.",
+          "description": "Located in the tranquil El Gerby district, featuring well-appointed hotel rooms, lush gardens, sports courts, and waterside dining terraces directly overlooking the Nile waterway.",
+          "address": "El Gerby Tourist District, Ras El Bar, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/al-fayrouz-armed-forces-hotel-ras-el-bar-0rjds8.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/al-fayrouz-armed-forces-hotel-ras-el-bar-0rjds8.webp",
+          "title": "نادي وفندق الفيروز برأس البر",
+          "caption": "الواجهة النيلية والحدائق الغناء لفندق الفيروز في رأس البر",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "grand-hotel-ras-el-bar",
+      "categorySlug": "hotels",
+      "status": "PUBLISHED",
+      "latitude": 31.5210838,
+      "longitude": 31.8404127,
+      "phone": "0572522400",
+      "email": "info@grandhotel-raselbar.com",
+      "website": "https://maps.google.com/?q=31.5210838,31.8404127",
+      "googleMapsUrl": "https://www.google.com/maps/place/GRAND+HOTEL+RAS-ELBAR+%D8%AC%D8%B1%D8%A7%D9%86%D8%AF+%D8%A3%D9%88%D8%AA%D9%8A%D9%84+%D8%B1%D8%A3%D8%B3+%D8%A7%D9%84%D8%A8%D8%B1%E2%80%AD/@31.5210838,31.8404127,17z/data=!4m9!3m8!1s0x14f9f179fef86091:0x8d738659c1368a9c!5m2!4m1!1i2!8m2!3d31.5210838!4d31.8404127!16s%2Fg%2F11j5br8p7r?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "00:00 - 23:59",
+        "tuesday": "00:00 - 23:59",
+        "wednesday": "00:00 - 23:59",
+        "thursday": "00:00 - 23:59",
+        "friday": "00:00 - 23:59",
+        "saturday": "00:00 - 23:59",
+        "sunday": "00:00 - 23:59"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "جراند أوتيل رأس البر",
+          "shortDescription": "أحد أعرق الفنادق التاريخية في رأس البر بتصميم فندقي مجدد وإطلالة مباشرة على النيل.",
+          "description": "يعد جراند أوتيل من المعالم الفندقية الكلاسيكية في شارع بورسعيد برأس البر بالقرب من منطقة اللسان. يتميز بتراثه المعماري الأنيق وخدماته الفندقية المتكاملة وتراسه النيلي المفضل لزوار المدينة.",
+          "address": "شارع بورسعيد، أمام كورنيش النيل، رأس البر، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Grand Hotel Ras El Bar",
+          "shortDescription": "One of Ras El Bar’s most historic hospitality landmarks with modern refined amenities and Nile views.",
+          "description": "A distinguished classic hotel located on Port Said Street facing the Nile promenade near El Lessan. Known for its historical charm, refurbished suites, and scenic waterside restaurant terrace.",
+          "address": "Port Said Street, Nile Waterfront, Ras El Bar, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/grand-hotel-ras-el-bar-evorxg.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/grand-hotel-ras-el-bar-evorxg.webp",
+          "title": "جراند أوتيل رأس البر",
+          "caption": "الواجهة المعمارية المجددة لجراند أوتيل على كورنيش نيل رأس البر",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "beau-rivage-hotel-ras-el-bar",
+      "categorySlug": "hotels",
+      "status": "PUBLISHED",
+      "latitude": 31.5212903,
+      "longitude": 31.8408821,
+      "phone": "0572522045",
+      "email": "info@beaurivage-raselbar.com",
+      "website": "https://maps.google.com/?q=31.5212903,31.8408821",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D8%A8%D9%88%D8%B1%D9%8A%D9%81%D8%A7%D8%AC+%D8%B1%D8%A3%D8%B3+%D8%A7%D9%84%D8%A8%D8%B1%E2%80%AD/@31.5212903,31.8408821,17z/data=!4m9!3m8!1s0x14f9f0ccb23fa427:0x2845c43348f251fa!5m2!4m1!1i2!8m2!3d31.5212903!4d31.8408821!16s%2Fg%2F1tfcql7w?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "00:00 - 23:59",
+        "tuesday": "00:00 - 23:59",
+        "wednesday": "00:00 - 23:59",
+        "thursday": "00:00 - 23:59",
+        "friday": "00:00 - 23:59",
+        "saturday": "00:00 - 23:59",
+        "sunday": "00:00 - 23:59"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "فندق البوريفاج رأس البر",
+          "shortDescription": "فندق عريق يوفر إطلالات ساحرة على النيل وأجواء هادئة بالقرب من اللسان والأسواق.",
+          "description": "فندق ذو طابع متوسطي كلاسيكي في رأس البر يجمع بين الموقع الاستراتيجي الحيوي والهدوء والضيافة الرفيعة، مع صالونات استقبال أنيقة ومطعم يوفر أشهى المأكولات التراثية والحديثة.",
+          "address": "كورنيش النيل، بالقرب من شارع بورسعيد، رأس البر، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Beau Rivage Hotel Ras El Bar",
+          "shortDescription": "A classic Mediterranean-style hotel providing serene Nile views close to El Lessan and downtown markets.",
+          "description": "A cherished classic hotel in Ras El Bar blending ideal proximity to the lively waterfront with serene accommodation, stylish lounges, and authentic culinary offerings.",
+          "address": "Nile Corniche, near Port Said Street, Ras El Bar, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/beau-rivage-hotel-ras-el-bar-u9im51.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/beau-rivage-hotel-ras-el-bar-u9im51.webp",
+          "title": "فندق البوريفاج رأس البر",
+          "caption": "مبنى فندق البوريفاج المطل على النيل برأس البر",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "bon-appetit-lounge-damietta",
+      "categorySlug": "restaurants-cafes",
+      "status": "PUBLISHED",
+      "latitude": 31.4488598,
+      "longitude": 31.6671254,
+      "phone": "01066060011",
+      "email": "contact@bonappetit-eg.com",
+      "website": "https://maps.google.com/?q=31.4488598,31.6671254",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D8%AF%D9%8A%D8%A8%D9%88%D9%8A%D9%86%D8%AA+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9+deepoint%E2%80%AD/@31.4488598,32.8866078,9z/data=!4m10!1m2!2m1!1z2YPYp9mB2YrZhyDYqNmI2YYg2KfYqNmK2KrZitiqINiv2YXZitin2Lcg2KfZhNis2K_Zitiv2Kk!3m6!1s0x14f9e36c3c1df1ff:0x46c929d2c40246ea!8m2!3d31.4488598!4d31.6671254!15sCjjZg9in2YHZitmHINio2YjZhiDYp9io2YrYqtmK2Kog2K_ZhdmK2KfYtyDYp9mE2KzYr9mK2K_YqVo6IjjZg9in2YHZitmHINio2YjZhiDYp9io2YrYqtmK2Kog2K_ZhdmK2KfYtyDYp9mE2KzYr9mK2K_YqZIBDGRlc3NlcnRfc2hvcJoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQycEtORk50ZUZKU1JtTTFVVzFTZFZORVpGWmxSR040VFhwcmRHTllZeEFC4AEA-gEECAAQQg!16s%2Fg%2F11sytlqq0_?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "08:00 - 01:00",
+        "tuesday": "08:00 - 01:00",
+        "wednesday": "08:00 - 01:00",
+        "thursday": "08:00 - 02:00",
+        "friday": "09:00 - 02:00",
+        "saturday": "08:00 - 01:00",
+        "sunday": "08:00 - 01:00"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "بون أبيتيت لاونج وكافيه دمياط الجديدة",
+          "shortDescription": "لاونج وكافيه عصري راقٍ يقدم أرقى المشروبات والحلويات الغربية والأطباق العالمية بديكور فاخر.",
+          "description": "وجهة الضيافة الراقية الأولى في دمياط الجديدة، يتميز بتصميم داخلي أنيق ومساحات جلوس مريحة تناسب العائلات ولقاءات العمل، مع قائمة متكاملة من القهوة المختصة والحلويات الفاخرة.",
+          "address": "المنطقة المركزية، دمياط الجديدة، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Bon Appetit Lounge & Cafe New Damietta",
+          "shortDescription": "Modern luxury lounge and cafe serving specialty coffee, gourmet desserts, and international cuisine in an upscale setting.",
+          "description": "A top-rated luxury hospitality destination in New Damietta, celebrated for its opulent interior design, spacious family booths, and exquisite menu of artisan beverages and fine dining dishes.",
+          "address": "Central District, New Damietta, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/bon-appetit-lounge-damietta-p5dg25.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/bon-appetit-lounge-damietta-p5dg25.webp",
+          "title": "بون أبيتيت لاونج دمياط الجديدة",
+          "caption": "الأجواء والديكورات الداخلية الفاخرة لكافيه بون أبيتيت",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "cilantro-cafe-new-damietta",
+      "categorySlug": "restaurants-cafes",
+      "status": "PUBLISHED",
+      "latitude": 31.4396364,
+      "longitude": 31.6754906,
+      "phone": "0572409900",
+      "email": "info@cilantro.net",
+      "website": "https://cilantro.net",
+      "googleMapsUrl": "https://www.google.com/maps/place/ENTRO+COFFEE/@31.4396364,32.894973,9z/data=!4m10!1m2!2m1!1z2LPZitmE2KfZhtiq2LHZiCDZg9in2YHZitmHINiv2YXZitin2Lcg2KfZhNis2K_Zitiv2Kk!3m6!1s0x14f9e3bdf3ef65c5:0x27b40f98369193c3!8m2!3d31.4396364!4d31.6754906!15sCjXYs9mK2YTYp9mG2KrYsdmIINmD2KfZgdmK2Ycg2K_ZhdmK2KfYtyDYp9mE2KzYr9mK2K_YqSIDiAEBWjciNdiz2YrZhNin2YbYqtix2Ygg2YPYp9mB2YrZhyDYr9mF2YrYp9i3INin2YTYrNiv2YrYr9ipkgELY29mZmVlX3Nob3CaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnMxYVZKVmJEWldSbFpXVXpCck5VOUVRa2xpYkVsNlRVUnNOVlJ1WXhBQuABAPoBBAgAEEo!16s%2Fg%2F11ksbcb0kt?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "08:00 - 01:00",
+        "tuesday": "08:00 - 01:00",
+        "wednesday": "08:00 - 01:00",
+        "thursday": "08:00 - 02:00",
+        "friday": "09:00 - 02:00",
+        "saturday": "08:00 - 01:00",
+        "sunday": "08:00 - 01:00"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "سيلانترو كافيه دمياط الجديدة",
+          "shortDescription": "المقهى العصري الشهير للقهوة المختصة والأجواء الراقية الهادئة على الممشى السياحي.",
+          "description": "يقدم فرع سيلانترو بدمياط الجديدة تجربة قهوة عالمية متميزة في موقع حيوي واستراتيجي، مع تشكيلة واسعة من المخبوزات الطازجة والسندويشات والمشروبات الباردة والساخنة.",
+          "address": "الممشى السياحي، الحي الأول، دمياط الجديدة، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Cilantro Cafe New Damietta",
+          "shortDescription": "Renowned contemporary coffeehouse providing premium specialty roasts, fresh bakery, and a serene ambiance.",
+          "description": "Cilantro in New Damietta offers an upscale European-style coffee experience on the pedestrian boulevard, popular for its handcrafted coffee blends, gourmet pastries, and productive workspace environment.",
+          "address": "Tourist Promenade, First District, New Damietta, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/cilantro-cafe-new-damietta-gczvwy.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/cilantro-cafe-new-damietta-gczvwy.webp",
+          "title": "سيلانترو كافيه دمياط الجديدة",
+          "caption": "الجلسات العصرية والواجهة الأنيقة لسيلانترو كافيه",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "caribbean-cafe-ras-el-bar",
+      "categorySlug": "restaurants-cafes",
+      "status": "PUBLISHED",
+      "latitude": 31.5012781,
+      "longitude": 31.8119099,
+      "phone": "01004505500",
+      "email": "caribbean@raselbar.com",
+      "website": "https://maps.google.com/?q=31.5012781,31.8119099",
+      "googleMapsUrl": "https://www.google.com/maps/place/Caribe+Caf%C3%A9/@30.007579,33.1641772,8z/data=!4m10!1m2!2m1!1z2YPYp9mB2YrZhyDZg9in2LHZitio2YrYp9mGINix2KPYsyDYp9mE2KjYsQ!3m6!1s0x14f9f1d5b832addb:0x68fe5b5cb9b6c8e5!8m2!3d31.5012781!4d31.8119099!15sCivZg9in2YHZitmHINmD2KfYsdmK2KjZitin2YYg2LHYo9izINin2YTYqNixWi0iK9mD2KfZgdmK2Ycg2YPYp9ix2YrYqNmK2KfZhiDYsdij2LMg2KfZhNio2LGSAQRjYWZl4AEA!16s%2Fg%2F11zz0yxhwc?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "08:00 - 01:00",
+        "tuesday": "08:00 - 01:00",
+        "wednesday": "08:00 - 01:00",
+        "thursday": "08:00 - 02:00",
+        "friday": "09:00 - 02:00",
+        "saturday": "08:00 - 01:00",
+        "sunday": "08:00 - 01:00"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "كافيه كاريبيان لاونج رأس البر",
+          "shortDescription": "كافيه ولاونج بإطلالة ساحرة على النيل وأجواء استوائية مميزة في منطقة الجربي السياحية.",
+          "description": "يمتاز كافيه كاريبيان بجلساته المفتوحة مباشرة على صفحة مياه النيل في رأس البر، ويقدم تشكيلة متنوعة من المشروبات والسموذي والوجبات الخفيفة مع نسمات الهواء العليل.",
+          "address": "شارع الجربي السياحي، كورنيش النيل، رأس البر، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Caribbean Lounge & Cafe Ras El Bar",
+          "shortDescription": "Scenic waterside cafe offering direct Nile vistas and tropical ambiance in the El Gerby district.",
+          "description": "Featuring open-air outdoor terraces overlooking the Nile current in Ras El Bar, known for refreshing beverages, artisanal juices, light appetizers, and panoramic sunset seating.",
+          "address": "El Gerby Tourist Promenade, Ras El Bar, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/caribbean-cafe-ras-el-bar-ehq3sz.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/caribbean-cafe-ras-el-bar-ehq3sz.webp",
+          "title": "كافيه كاريبيان رأس البر",
+          "caption": "الجلسات النيلية الهادئة لكافيه كاريبيان في الجربي برأس البر",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "moods-cafe-damietta-corniche",
+      "categorySlug": "restaurants-cafes",
+      "status": "PUBLISHED",
+      "latitude": 31.4151138,
+      "longitude": 31.8093911,
+      "phone": "0572240011",
+      "email": "info@moodsdamietta.com",
+      "website": "https://maps.google.com/?q=31.4151138,31.8093911",
+      "googleMapsUrl": "https://www.google.com/maps/place/Mela+Rossa/@31.4151138,36.6873208,7z/data=!4m10!1m2!2m1!1z2YPYp9mB2YrZhyDZhdmI2K_YsiDZg9mI2LHZhtmK2LQg2KfZhNmG2YrZhCDYr9mF2YrYp9i3INio2KzZiNin2LEg2K_ZitmI2KfZhiDYp9mE2YXYrdin2YHYuNip!3m6!1s0x14f9e5b07221b549:0xd7c8bd0d4c1a3b24!8m2!3d31.4151138!4d31.8093911!15sCl3Zg9in2YHZitmHINmF2YjYr9iyINmD2YjYsdmG2YrYtCDYp9mE2YbZitmEINiv2YXZitin2Lcg2KjYrNmI2KfYsSDYr9mK2YjYp9mGINin2YTZhdit2KfZgdi42KlaXyJd2YPYp9mB2YrZhyDZhdmI2K_YsiDZg9mI2LHZhtmK2LQg2KfZhNmG2YrZhCDYr9mF2YrYp9i3INio2KzZiNin2LEg2K_ZitmI2KfZhiDYp9mE2YXYrdin2YHYuNipkgERZmFtaWx5X3Jlc3RhdXJhbnSaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTndiRmt0U2twQkVBReABAPoBBAgAEEA!16s%2Fg%2F11h282mjbz?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "08:00 - 01:00",
+        "tuesday": "08:00 - 01:00",
+        "wednesday": "08:00 - 01:00",
+        "thursday": "08:00 - 02:00",
+        "friday": "09:00 - 02:00",
+        "saturday": "08:00 - 01:00",
+        "sunday": "08:00 - 01:00"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مودز لاونج وكافيه كورنيش النيل بدمياط",
+          "shortDescription": "كافيه ومطعم عائلي فاخر مطل مباشرة على كورنيش النيل بجوار ديوان عام المحافظة والغرفة التجارية.",
+          "description": "من أرقى المقاهي العائلية في قلب مدينة دمياط، يوفر إطلالة ساحرة على مجرى النيل وسفن الصيد التراثية، ويتميز بديكور داخلي عصري وأطباق شهية من المطبخ الشرقي والغربي.",
+          "address": "كورنيش النيل، بجوار ديوان عام المحافظة، مدينة دمياط، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Moods Lounge & Cafe Damietta Corniche",
+          "shortDescription": "Upscale family lounge and restaurant boasting direct Nile promenade views near the Governorate Headquarters.",
+          "description": "An elegant dining and cafe landmark on the Damietta Nile Corniche, celebrated for panoramic views of river craft, contemporary decor, and a comprehensive gourmet menu of hot roasts, cold mocktails, and fresh desserts.",
+          "address": "Nile Corniche, adjacent to Governorate Headquarters, Damietta City, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/moods-cafe-damietta-corniche-hwzj8a.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/moods-cafe-damietta-corniche-hwzj8a.webp",
+          "title": "مودز لاونج كورنيش النيل دمياط",
+          "caption": "إطلالة كافيه مودز الساحرة على كورنيش نيل مدينة دمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "trianon-cafe-damietta-corniche",
+      "categorySlug": "restaurants-cafes",
+      "status": "PUBLISHED",
+      "latitude": 31.4168214,
+      "longitude": 31.8105423,
+      "phone": "0572221234",
+      "email": "trianon.damietta@gmail.com",
+      "website": "https://maps.google.com/?q=31.4168214,31.8105423",
+      "googleMapsUrl": "https://www.google.com/maps/place/Trianon+Cafe+Damietta/@31.4168214,31.8105423,17z",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "08:00 - 01:00",
+        "tuesday": "08:00 - 01:00",
+        "wednesday": "08:00 - 01:00",
+        "thursday": "08:00 - 02:00",
+        "friday": "09:00 - 02:00",
+        "saturday": "08:00 - 01:00",
+        "sunday": "08:00 - 01:00"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "تريانون كافيه ومطعم كورنيش دمياط",
+          "shortDescription": "صالون شاي وكافيه عريق على ضفاف النيل يقدم أرقى الحلويات والمأكولات على الطراز الفرنسي العريق.",
+          "description": "امتداد لاسم تريانون التاريخي العريق، يقع على كورنيش دمياط مباشرة ويوفر جلسات راقية وهادئة لتناول القهوة الصباحية وألذ أصناف الحلويات الغربية والشرقية والمخبوزات الفرنسية الفاخرة.",
+          "address": "كورنيش النيل، أمام كوبري دمياط المعدني، مدينة دمياط، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Trianon Cafe & Restaurant Damietta Corniche",
+          "shortDescription": "Heritage tea salon and cafe on the Nile bank serving French-style pastries and refined beverages.",
+          "description": "Carrying forward the storied Trianon tradition, positioned on Damietta’s Nile riverbank facing the historic bridge. Features elegant indoor seating, French patisserie specialties, and panoramic Nile vistas.",
+          "address": "Nile Corniche, opposite the Historic Damietta Bridge, Damietta City, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/trianon-cafe-damietta-corniche-9a4jms.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/trianon-cafe-damietta-corniche-9a4jms.webp",
+          "title": "تريانون كافيه كورنيش دمياط",
+          "caption": "الواجهة الأنيقة والجلسات النيلية لكافيه تريانون دمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "dar-el-shefaa-hospital-damietta",
+      "categorySlug": "hospitals",
+      "status": "PUBLISHED",
+      "latitude": 31.4134251,
+      "longitude": 31.8051469,
+      "phone": "0572228800",
+      "email": "info@darelshifaa-damietta.com",
+      "website": "https://maps.google.com/?q=31.4134251,31.8051469",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89+%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D8%B4%D9%81%D8%A7%D8%A1%E2%80%AD/@31.4134251,31.8051469,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e57eab7ad3bd:0xae79e6b6f127e7a3!8m2!3d31.4134251!4d31.8051469!16s%2Fg%2F11g6xqlljb?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "00:00 - 23:59",
+        "tuesday": "00:00 - 23:59",
+        "wednesday": "00:00 - 23:59",
+        "thursday": "00:00 - 23:59",
+        "friday": "00:00 - 23:59",
+        "saturday": "00:00 - 23:59",
+        "sunday": "00:00 - 23:59"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مستشفى دار الشفاء التخصصي بدمياط",
+          "shortDescription": "مستشفى خاص متكامل مجهز بأحدث غرف العمليات والعناية المركزة وأرقى أجنحة الإقامة الفندقية.",
+          "description": "أحد أكبر الصروح الطبية الخاصة في محافظة دمياط، يقدم رعاية صحية متطورة وفق أعلى المعايير الطبية الدولية، مع وحدات متخصصة في الجراحة العامة وجراحة المناظير، القسطرة القلبية، الرعاية المركزة وطوارئ على مدار 24 ساعة.",
+          "address": "شارع صلاح سالم، خلف مديرية الأمن القديمة، مدينة دمياط، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Dar El Shefaa Specialized Hospital Damietta",
+          "shortDescription": "Leading private multi-specialty hospital featuring state-of-the-art operating theaters, ICUs, and hotel-grade suites.",
+          "description": "One of Damietta Governorate’s premier private medical facilities, delivering comprehensive tertiary care with cutting-edge laparoscopic surgical suites, cardiac catheterization labs, 24/7 emergency response, and premium patient wards.",
+          "address": "Salah Salem Street, Damietta City, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/dar-el-shefaa-hospital-damietta-vcbi99.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/dar-el-shefaa-hospital-damietta-vcbi99.webp",
+          "title": "مستشفى دار الشفاء التخصصي بدمياط",
+          "caption": "المبنى الطبي المتكامل لمستشفى دار الشفاء التخصصي بدمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "al-shorouk-hospital-new-damietta",
+      "categorySlug": "hospitals",
+      "status": "PUBLISHED",
+      "latitude": 31.4381167,
+      "longitude": 31.6793725,
+      "phone": "0572403000",
+      "email": "alshoroukhospital2000@gmail.com",
+      "website": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89+%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82+2000%E2%80%AD/@31.4381167,31.6793725,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e3ac000a422d:0x3d5726e4c2e503fe!8m2!3d31.4381167!4d31.6793725!16s%2Fg%2F11bx45774h?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89+%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82+2000%E2%80%AD/@31.4381167,31.6793725,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9e3ac000a422d:0x3d5726e4c2e503fe!8m2!3d31.4381167!4d31.6793725!16s%2Fg%2F11bx45774h?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "00:00 - 23:59",
+        "tuesday": "00:00 - 23:59",
+        "wednesday": "00:00 - 23:59",
+        "thursday": "00:00 - 23:59",
+        "friday": "00:00 - 23:59",
+        "saturday": "00:00 - 23:59",
+        "sunday": "00:00 - 23:59"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مستشفى الشروق للجراحات التخصصية بدمياط الجديدة",
+          "shortDescription": "صرح طبي خاص متقدم للجراحات التخصصية والمناظير ورعاية الطوارئ على مدار 24 ساعة.",
+          "description": "مستشفى الشروق 2000 بدمياط الجديدة يعد من أهم وأبرز المستشفيات الاستثمارية في المدينة، حيث يضم غرف عمليات بنظام الكبسولة المعقمة، ووحدات مناظير متطورة للجهاز الهضمي، وحضانات للأطفال المبتسرين، وقسم أشعة ومعامل متكاملة.",
+          "address": "المنطقة المركزية، المجاورة الأولى، دمياط الجديدة، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Al Shorouk Specialized Hospital New Damietta",
+          "shortDescription": "Advanced private medical hospital offering surgical specialties, laparoscopic procedures, and 24/7 critical care.",
+          "description": "A major private healthcare institution in New Damietta, Al Shorouk 2000 features laminar-airflow surgical theaters, endoscopy units, neonatal intensive care units (NICU), and comprehensive diagnostic imaging services.",
+          "address": "Central District, First Neighborhood, New Damietta, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/al-shorouk-hospital-new-damietta-0zla39.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/al-shorouk-hospital-new-damietta-0zla39.webp",
+          "title": "مستشفى الشروق بدمياط الجديدة",
+          "caption": "الواجهة الرئيسية لمستشفى الشروق للجراحات بدمياط الجديدة",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "al-safwa-specialized-hospital-damietta",
+      "categorySlug": "hospitals",
+      "status": "PUBLISHED",
+      "latitude": 31.4245568,
+      "longitude": 31.8019143,
+      "phone": "0572242200",
+      "email": "info@alsafwahospital-eg.com",
+      "website": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89+%D8%A7%D9%84%D8%B5%D9%81%D8%A7+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%E2%80%AD/@31.4245568,33.0213967,9z/data=!4m10!1m2!2m1!1z2YXYs9iq2LTZgdmJINin2YTYtdmB2YjYqSDYp9mE2KrYrti12LXZiiDYr9mF2YrYp9i3!3m6!1s0x14f9e565d14adbc5:0x7ea7c8fa04e321c2!8m2!3d31.4245568!4d31.8019143!15sCjPZhdiz2KrYtNmB2Ykg2KfZhNi12YHZiNipINin2YTYqtiu2LXYtdmKINiv2YXZitin2LdaNSIz2YXYs9iq2LTZgdmJINin2YTYtdmB2YjYqSDYp9mE2KrYrti12LXZiiDYr9mF2YrYp9i3kgEQcHJpdmF0ZV9ob3NwaXRhbJoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VRMWFVOXBWVkJSRUFF4AEA-gEECAAQSA!16s%2Fg%2F11b8_hc44j?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89+%D8%A7%D9%84%D8%B5%D9%81%D8%A7+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%E2%80%AD/@31.4245568,33.0213967,9z/data=!4m10!1m2!2m1!1z2YXYs9iq2LTZgdmJINin2YTYtdmB2YjYqSDYp9mE2KrYrti12LXZiiDYr9mF2YrYp9i3!3m6!1s0x14f9e565d14adbc5:0x7ea7c8fa04e321c2!8m2!3d31.4245568!4d31.8019143!15sCjPZhdiz2KrYtNmB2Ykg2KfZhNi12YHZiNipINin2YTYqtiu2LXYtdmKINiv2YXZitin2LdaNSIz2YXYs9iq2LTZgdmJINin2YTYtdmB2YjYqSDYp9mE2KrYrti12LXZiiDYr9mF2YrYp9i3kgEQcHJpdmF0ZV9ob3NwaXRhbJoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VRMWFVOXBWVkJSRUFF4AEA-gEECAAQSA!16s%2Fg%2F11b8_hc44j?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": false,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "00:00 - 23:59",
+        "tuesday": "00:00 - 23:59",
+        "wednesday": "00:00 - 23:59",
+        "thursday": "00:00 - 23:59",
+        "friday": "00:00 - 23:59",
+        "saturday": "00:00 - 23:59",
+        "sunday": "00:00 - 23:59"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مستشفى الصفوة التخصصي بدمياط",
+          "shortDescription": "مستشفى خاص فخم يضم نخبة من كبار الاستشاريين وأحدث أجهزة التشخيص والأشعة التخصصية.",
+          "description": "يقدم مستشفى الصفوة منظومة رعاية علاجية وجراحية متطورة بمدينة دمياط، تشمل جراحات العظام والمفاصل، وجراحة المخ والأعصاب، والنساء والتوليد، مع قسم طوارئ واستقبال على مدار الساعة.",
+          "address": "شارع الأعصر، مدينة دمياط، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Al Safwa Specialized Hospital Damietta",
+          "shortDescription": "Premier private hospital staffed by top medical consultants, providing modern diagnostics and specialized surgery.",
+          "description": "Al Safwa Hospital provides advanced clinical care in Damietta City, covering orthopedic surgery, neurosurgery, maternity and neonatal care, backed by 24-hour emergency and pharmacy services.",
+          "address": "Al Aaser Street, Damietta City, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/al-safwa-specialized-hospital-damietta-f2lnxs.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/al-safwa-specialized-hospital-damietta-f2lnxs.webp",
+          "title": "مستشفى الصفوة التخصصي بدمياط",
+          "caption": "المدخل والواجهة الحديثة لمستشفى الصفوة التخصصي في دمياط",
+          "sortOrder": 0
+        }
+      ]
+    },
+    {
+      "slug": "damietta-eye-hospital-new-damietta",
+      "categorySlug": "hospitals",
+      "status": "PUBLISHED",
+      "latitude": 31.4370989,
+      "longitude": 31.6816148,
+      "phone": "0572408800",
+      "email": "contact@dar-eloyoun.com",
+      "website": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89+%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%E2%80%AD/@31.4370989,32.9010972,9z/data=!4m10!1m2!2m1!1z2YXYs9iq2LTZgdmJINin2YTYudmK2YjZhiDYp9mE2K_ZiNmE2Yog2K_ZhdmK2KfYtw!3m6!1s0x14f9e3aecc366831:0xaf491e085bf84b2b!8m2!3d31.4370989!4d31.6816148!15sCjHZhdiz2KrYtNmB2Ykg2KfZhNi52YrZiNmGINin2YTYr9mI2YTZiiDYr9mF2YrYp9i3WjMiMdmF2LPYqti02YHZiSDYp9mE2LnZitmI2YYg2KfZhNiv2YjZhNmKINiv2YXZitin2LeSAQhob3NwaXRhbJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VSd2NtOTZRWFJSUlJBQuABAPoBBAgAEEo!16s%2Fg%2F11c0rhcjqr?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "googleMapsUrl": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89+%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%E2%80%AD/@31.4370989,32.9010972,9z/data=!4m10!1m2!2m1!1z2YXYs9iq2LTZgdmJINin2YTYudmK2YjZhiDYp9mE2K_ZiNmE2Yog2K_ZhdmK2KfYtw!3m6!1s0x14f9e3aecc366831:0xaf491e085bf84b2b!8m2!3d31.4370989!4d31.6816148!15sCjHZhdiz2KrYtNmB2Ykg2KfZhNi52YrZiNmGINin2YTYr9mI2YTZiiDYr9mF2YrYp9i3WjMiMdmF2LPYqti02YHZiSDYp9mE2LnZitmI2YYg2KfZhNiv2YjZhNmKINiv2YXZitin2LeSAQhob3NwaXRhbJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VSd2NtOTZRWFJSUlJBQuABAPoBBAgAEEo!16s%2Fg%2F11c0rhcjqr?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "isFeatured": true,
+      "isVerified": true,
+      "openingHours": {
+        "monday": "00:00 - 23:59",
+        "tuesday": "00:00 - 23:59",
+        "wednesday": "00:00 - 23:59",
+        "thursday": "00:00 - 23:59",
+        "friday": "00:00 - 23:59",
+        "saturday": "00:00 - 23:59",
+        "sunday": "00:00 - 23:59"
+      },
+      "translations": [
+        {
+          "locale": "AR",
+          "name": "مستشفى دار العيون التخصصي بدمياط الجديدة",
+          "shortDescription": "أكبر صرح طبي تخصصي لجراحات العيون والليزك وعلاج الشبكية والمياه البيضاء بأحدث التقنيات العالمية.",
+          "description": "مستشفى رائد متخصص في طب وجراحة العيون يخدم محافظة دمياط ومنطقة الدلتا بالكامل، يضم أحدث أجهزة الفيمتو ليزك وفحص قاع العين وجراحات تصحيح الإبصار وزراعة العدسات تحت إشراف نخبة من أساتذة طب وجراحة العيون.",
+          "address": "المنطقة المركزية، أمام الحديقة المركزية، دمياط الجديدة، محافظة دمياط"
+        },
+        {
+          "locale": "EN",
+          "name": "Dar El Oyoun Specialized Eye Hospital New Damietta",
+          "shortDescription": "Top specialized eye hospital providing state-of-the-art LASIK, corneal surgery, and vitreoretinal treatments.",
+          "description": "A leading ophthalmic center serving Damietta Governorate and the wider Delta region, equipped with cutting-edge Femto-LASIK technology, cataract phacoemulsification systems, and advanced diagnostic retina suites.",
+          "address": "Central District, Facing Central Park, New Damietta, Damietta Governorate"
+        }
+      ],
+      "media": [
+        {
+          "type": "IMAGE",
+          "provider": "UPLOAD",
+          "url": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-eye-hospital-new-damietta-g6jg9l.webp",
+          "thumbnailUrl": "https://pub-94b045f60c684aceaf33eac281b8eb20.r2.dev/places/damietta-eye-hospital-new-damietta-g6jg9l.webp",
+          "title": "مستشفى دار العيون بدمياط الجديدة",
+          "caption": "مبنى مستشفى دار العيون التخصصي في دمياط الجديدة",
           "sortOrder": 0
         }
       ]
