@@ -629,3 +629,41 @@ model MenuItemTranslation {
   @@map("menu_item_translations")
 }
 
+model CommunityGroup {
+  id          String   @id @default(cuid())
+  name        String
+  description String?
+  platform    String   // FACEBOOK, WHATSAPP, TELEGRAM, DISCORD, OTHER
+  url         String
+  isPrimary   Boolean  @default(false) @map("is_primary")
+  isActive    Boolean  @default(true) @map("is_active")
+  order       Int      @default(0)
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  @@map("community_groups")
+}
+
+model SocialLink {
+  id        String   @id @default(cuid())
+  platform  String   @unique // FACEBOOK, INSTAGRAM, X, YOUTUBE, TIKTOK, LINKEDIN, WHATSAPP, OTHER
+  url       String
+  isActive  Boolean  @default(true) @map("is_active")
+  order     Int      @default(0)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("social_links")
+}
+
+model SiteSetting {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  value     Json
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("site_settings")
+}
+
+
