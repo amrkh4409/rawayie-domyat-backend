@@ -85,6 +85,12 @@ enum PlaceMediaProvider {
   EXTERNAL
 }
 
+enum MenuLocation {
+  NAVBAR
+  FOOTER_PRIMARY
+  FOOTER_SECONDARY
+}
+
 // ─────────────────────────────────────────────────────────────────────────
 // Auth / Users
 // ─────────────────────────────────────────────────────────────────────────
@@ -573,3 +579,53 @@ model RouteStop {
   @@index([placeId])
   @@map("route_stops")
 }
+
+// ─────────────────────────────────────────────────────────────────────────
+// Menus & Navigation
+// ─────────────────────────────────────────────────────────────────────────
+
+model Menu {
+  id          String        @id @default(cuid())
+  name        String
+  location    MenuLocation? @unique
+  isPublished Boolean       @default(true) @map("is_published")
+  createdAt   DateTime      @default(now()) @map("created_at")
+  updatedAt   DateTime      @updatedAt @map("updated_at")
+
+  items       MenuItem[]
+
+  @@map("menus")
+}
+
+model MenuItem {
+  id        String     @id @default(cuid())
+  menuId    String     @map("menu_id")
+  menu      Menu       @relation(fields: [menuId], references: [id], onDelete: Cascade)
+  parentId  String?    @map("parent_id")
+  parent    MenuItem?  @relation("MenuItemHierarchy", fields: [parentId], references: [id], onDelete: Cascade)
+  children  MenuItem[] @relation("MenuItemHierarchy")
+  order     Int        @default(0)
+  url       String
+  target    String     @default("_self")
+  icon      String?
+  createdAt DateTime   @default(now()) @map("created_at")
+  updatedAt DateTime   @updatedAt @map("updated_at")
+
+  translations MenuItemTranslation[]
+
+  @@index([menuId])
+  @@index([parentId])
+  @@map("menu_items")
+}
+
+model MenuItemTranslation {
+  id         String   @id @default(cuid())
+  menuItemId String   @map("menu_item_id")
+  menuItem   MenuItem @relation(fields: [menuItemId], references: [id], onDelete: Cascade)
+  locale     Locale
+  label      String
+
+  @@unique([menuItemId, locale])
+  @@map("menu_item_translations")
+}
+
